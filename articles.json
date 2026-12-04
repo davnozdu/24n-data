@@ -1,8 +1,205 @@
 {
- "updated_at": "2026-12-04T06:58:05+00:00",
+ "updated_at": "2026-12-04T07:27:45+00:00",
  "count": 300,
  "generated_by": "autopost",
  "articles": [
+  {
+   "id": "n9902",
+   "slug": "pozhar-v-dome-dlia-pozhilykh-v-rymarzhove-unes-zhizn-odnogo-cheloveka",
+   "source": "novinky.cz",
+   "original_url": "https://www.novinky.cz/clanek/krimi-hori-dum-pro-seniory-probiha-evakuace-40612009",
+   "top": true,
+   "tags": [
+    "cesko",
+    "kriminal"
+   ],
+   "published_at": "2026-12-04T08:27:44.728259+01:00",
+   "time": {
+    "ru": "только что",
+    "uk": "щойно"
+   },
+   "date": {
+    "ru": "4 декабря 2026, 08:27",
+    "uk": "4 грудня 2026, 08:27"
+   },
+   "ru": {
+    "title": "Пожар в доме для пожилых в Рымаржове унёс жизнь одного человека",
+    "lede": "В Рымаржове на Брунтальщине рано утром 4 декабря загорелся легковой автомобиль, и огонь перекинулся на дом для пожилых. Погиб один человек, четверо спасены, часть здания обрушилась.",
+    "meta_description": "В Рымаржове (округ Брунталь) 4 декабря загорелся автомобиль, огонь перекинулся на дом для пожилых. Один погиб, четверо спасены, часть здания обрушилась.",
+    "paras": [
+     "<p>В Рымаржове, что в округе Брунталь, в ночь на 4 декабря вспыхнул пожар. Было незадолго до пяти утра. По данным полиции, сначала загорелась личная машина, а потом пламя перекинулось на соседний дом для пожилых под названием Вилой Гардение.</p>",
+     "<p>На место приехали все службы интегрированной спасательной системы. Из-за размаха бедствия объявили <b>вторую степень пожарной тревоги</b>. Один человек погиб: его нашли без признаков жизни. Четверых жильцов удалось спасти. Данные пока предварительные.</p>",
+     "<h3>Часть здания обрушилась</h3>",
+     "<p>Сильнее всего пострадала сама постройка: часть объекта вилла Gardénie обрушилась. На место выехали кинологи спасательного подразделения с собаками и тяжелая техника, в частности гусеничный экскаватор CAT 330. Спасатели ищут возможных пропавших без вести и параллельно разбирают завалы.</p>",
+     "<blockquote>«В Рымаржове на Брунтальщине мы сейчас работаем на пожаре в многоквартирном доме для пожилых. Часть объекта обрушилась. Объявлена вторая степень пожарной тревоги. Четыре человека спасены, один найден без признаков жизни. Ищем еще людей. Операция продолжается», сообщил Петр Андрашко.</blockquote>",
+     "<blockquote>«Часть здания обрушилась, объявлена вторая степень пожарной тревоги. Четыре человека спасены, один найден без признаков жизни. Мы продолжаем поиски других людей», заявила пресс-секретарь пожарно-спасательной службы Яна Урбанцова.</blockquote>",
+     "<p>О происшествии сообщили в социальной сети X, передает моравскосилезская полиция. Спасательные и восстановительные работы на месте продолжаются.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Где произошел пожар?",
+      "a": "В Рымаржове в округе Брунталь."
+     },
+     {
+      "q": "Что стало причиной возгорания?",
+      "a": "Сначала загорелся личный автомобиль, от которого огонь перекинулся на здание дома для пожилых."
+     },
+     {
+      "q": "Есть ли жертвы и пострадавшие?",
+      "a": "Один человек погиб, четверо спасены. Спасатели ведут поиски возможных пропавших без вести."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Пожар начался незадолго до пяти утра 4 декабря: сначала загорелась личная машина, затем огонь перекинулся на соседний дом для пожилых.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Погиб один человек, четверых жильцов удалось спасти, данные пока предварительные.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Часть здания обрушилась, спасатели с собаками и тяжёлой техникой ищут возможных пропавших без вести и разбирают завалы.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [
+      {
+       "term": "интегрированной спасательной системы",
+       "definition": "Единая система, объединяющая пожарных, полицию и другие службы, которые выезжают на место происшествия.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "term": "Рымаржове",
+       "definition": "Рымаржов — город в районе Брунталь Моравско-Силезского края, самый западный город района.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      }
+     ],
+     "checklist": null,
+     "body_sha256": "3278498062313af3e50686bda31934021d1df152af2208348f1bd1a5216425ac"
+    }
+   },
+   "uk": {
+    "title": "Пожежа в будинку для людей похилого віку в Римуржові забрала життя однієї людини",
+    "lede": "У Римуржові на Брунтальщині рано вранці 4 грудня загорівся легковий автомобіль, і вогонь перекинувся на будинок для людей похилого віку. Одна людина загинула, чотирьох врятували, частина будівлі обвалилася.",
+    "meta_description": "У Римуржові (округ Брунталь) 4 грудня загорівся автомобіль, вогонь перекинувся на будинок для людей похилого віку.",
+    "paras": [
+     "<p>У Римуржові, що в окрузі Брунталь, у ніч на 4 грудня спалахнула пожежа. Було незадовго до п'ятої ранку. За даними поліції, спочатку загорівся особистий автомобіль, а потім полум'я перекинулося на сусідній будинок для людей похилого віку під назвою Вілла Гарденіє.</p>",
+     "<p>На місце приїхали всі служби інтегрованої рятувальної системи. Через масштаб лиха оголосили <b>другий ступінь пожежної тривоги</b>. Одна людина загинула: її знайшли без ознак життя. Чотирьох мешканців вдалося врятувати. Дані поки попередні.</p>",
+     "<h3>Частина будівлі обвалилася</h3>",
+     "<p>Найбільше постраждала сама будівля: частина об'єкта вілла Gardénie обвалилася. На місце виїхали кінологи рятувального підрозділу з собаками та важка техніка, зокрема гусеничний екскаватор CAT 330. Рятувальники шукають можливих зниклих безвісти і паралельно розбирають завали.</p>",
+     "<blockquote>«У Римуржові на Брунтальщині ми зараз працюємо на пожежі в багатоквартирному будинку для людей похилого віку. Частина об'єкта обвалилася. Оголошено другий ступінь пожежної тривоги. Чотири людини врятовані, одну знайдено без ознак життя. Шукаємо ще людей. Операція триває», повідомив Петр Андрашко.</blockquote>",
+     "<blockquote>«Частина будівлі обвалилася, оголошено другий ступінь пожежної тривоги. Чотири людини врятовані, одну знайдено без ознак життя. Ми продовжуємо пошуки інших людей», заявила речниця пожежно-рятувальної служби Яна Урбанцова.</blockquote>",
+     "<p>Про подію повідомили в соціальній мережі X, передає моравськосілезька поліція. Рятувальні та відновлювальні роботи на місці тривають.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Де сталася пожежа?",
+      "a": "У Римуржові в окрузі Брунталь."
+     },
+     {
+      "q": "Що стало причиною займання?",
+      "a": "Спочатку загорівся особистий автомобіль, від якого вогонь перекинувся на будівлю будинку для людей похилого віку."
+     },
+     {
+      "q": "Чи є жертви та постраждалі?",
+      "a": "Одна людина загинула, чотирьох врятували. Рятувальники ведуть пошуки можливих зниклих безвісти."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Пожежа почалася незадовго до п'ятої ранку 4 грудня з особистого автомобіля, а потім перекинулася на сусідній будинок для людей похилого віку.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Через масштаб лиха оголосили другий ступінь пожежної тривоги; одна людина загинула, чотирьох мешканців врятували, дані попередні.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Частина будівлі вілли обвалилася, на місці працюють кінологи з собаками та важка техніка, рятувальники шукають можливих зниклих безвісти.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [
+      {
+       "term": "другий ступінь пожежної тривоги",
+       "definition": "Рівень пожежної тривоги, оголошений через масштаб лиха.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "term": "кінологи",
+       "definition": "Фахівці, які працюють із собаками; на місце виїхали кінологи рятувального підрозділу з собаками.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      }
+     ],
+     "checklist": null,
+     "body_sha256": "5751e425438888279507cc82c7f4045dda856ce60d6e7c204cb71d3ec095260a"
+    }
+   },
+   "rank": 127.0,
+   "sources": [
+    {
+     "domain": "ct24.ceskatelevize.cz",
+     "official": false,
+     "url": "https://ct24.ceskatelevize.cz/clanek/regiony/v-rymarove-hori-dum-pro-seniory-jeden-clovek-zemrel-380197",
+     "title": "V Rýmařově hoří dům pro seniory, jeden člověk zemřel"
+    },
+    {
+     "domain": "policie.gov.cz",
+     "official": true,
+     "url": "https://policie.gov.cz/vysocina-kraj/muz-celi-obvineni-z-kradeze-a-porusovani-domovni-svobody",
+     "title": "Muž čelí obvinění z krádeže a porušování domovní svobody - Policie České republiky"
+    },
+    {
+     "domain": "ustecky.denik.cz",
+     "official": false,
+     "url": "https://ustecky.denik.cz/zpravy-region/posledni-rozlouceni-usti-hrbitov-strekov-umrti-jmena",
+     "title": "Poslední rozloučení. Tito lidé z Ústecka nás navždy opustili v minulých dnech – Ústecký deník"
+    }
+   ],
+   "show_sources": true,
+   "corroboration": 1,
+   "official_url": "https://policie.gov.cz/vysocina-kraj/muz-celi-obvineni-z-kradeze-a-porusovani-domovni-svobody",
+   "image_url": "https://img.24n.cz/p/2026/12/pozhar-v-dome-dlia-pozhilykh-v-rymarzhove-unes-zhizn-odnogo-02e72d36253c8742.webp",
+   "image_w": 1200,
+   "image_h": 675
+  },
   {
    "id": "n9901",
    "slug": "praga-4-provedet-aktsiiu-s-koliadkami-na-branitskoi-ulitse-5-dekabria",
@@ -15,8 +212,8 @@
    ],
    "published_at": "2026-12-04T07:58:04.419341+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "29 минут назад",
+    "uk": "29 хвилин тому"
    },
    "date": {
     "ru": "4 декабря 2026, 07:58",
@@ -1333,8 +1530,8 @@
    ],
    "published_at": "2026-12-04T06:19:51.812025+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "4 декабря 2026, 06:19",
@@ -1935,8 +2132,8 @@
    ],
    "published_at": "2026-12-04T05:15:26.722948+01:00",
    "time": {
-    "ru": "2 часа назад",
-    "uk": "2 години тому"
+    "ru": "3 часа назад",
+    "uk": "3 години тому"
    },
    "date": {
     "ru": "4 декабря 2026, 05:15",
@@ -2317,7 +2514,7 @@
      ]
     }
    },
-   "rank": 115.0,
+   "rank": 114.659,
    "thread": {
     "slug": "bonusy-i-vychety-cheshskikh-medstrakhovok",
     "title": {
@@ -2745,7 +2942,7 @@
      ]
     }
    },
-   "rank": 72.462,
+   "rank": 71.926,
    "thread": {
     "slug": "platnaia-parkovka-v-prage-4",
     "title": {
@@ -2785,7 +2982,7 @@
    "slug": "rekonstruktsiia-novoi-stseny-v-prage-oboidetsia-v-2-3-mlrd-kron",
    "source": "novinky.cz",
    "original_url": "https://www.novinky.cz/clanek/domaci-zpravy-hlavni-mesto-praha-roboticke-sbijecky-drti-piazzettu-u-narodniho-divadla-40611817",
-   "top": true,
+   "top": false,
    "tags": [
     "praha",
     "cesko",
@@ -2793,8 +2990,8 @@
    ],
    "published_at": "2026-12-04T02:03:25.767042+01:00",
    "time": {
-    "ru": "5 часов назад",
-    "uk": "5 годин тому"
+    "ru": "6 часов назад",
+    "uk": "6 годин тому"
    },
    "date": {
     "ru": "4 декабря 2026, 02:03",
@@ -3150,7 +3347,7 @@
      ]
     }
    },
-   "rank": 123.576,
+   "rank": 122.654,
    "story": [
     {
      "slug": "asbest-v-novoi-stsene-natsionalnogo-teatra-rekonstruktsiia-zatiagivaet",
@@ -3372,7 +3569,7 @@
      "body_sha256": "ea732e3ecac24359faa6e1131bfe5d99783d119de25e16f95e1eb2e8da601f30"
     }
    },
-   "rank": 80.863,
+   "rank": 80.256,
    "sources": [
     {
      "domain": "mpolicie.c-budejovice.cz",
@@ -3678,7 +3875,7 @@
      ]
     }
    },
-   "rank": 114.159,
+   "rank": 113.302,
    "story": [
     {
      "slug": "top-09-i-piraty-predlozhili-zapretit-prodazhu-zhivykh-karpov",
@@ -4013,7 +4210,7 @@
      ]
     }
    },
-   "rank": 114.159,
+   "rank": 113.302,
    "sources": [
     {
      "domain": "theintelligent.cz",
@@ -4069,8 +4266,8 @@
    ],
    "published_at": "2026-12-04T01:01:24.785581+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "4 декабря 2026, 01:01",
@@ -4474,7 +4671,7 @@
      ]
     }
    },
-   "rank": 116.935,
+   "rank": 116.049,
    "thread": {
     "slug": "spor-o-biudzhete-es-na-2028-2034-gody",
     "title": {
@@ -4834,7 +5031,7 @@
      ]
     }
    },
-   "rank": 88.913,
+   "rank": 88.234,
    "story": [
     {
      "slug": "v-prage-trebuiut-spasti-125-letnii-zheleznodorozhnyi-most-na-vytoni",
@@ -5232,7 +5429,7 @@
      ]
     }
    },
-   "rank": 116.055,
+   "rank": 115.169,
    "thread": {
     "slug": "proryvy-v-kvantovykh-vychisleniiakh",
     "title": {
@@ -5610,7 +5807,7 @@
      ]
     }
    },
-   "rank": 84.233,
+   "rank": 83.59,
    "image_url": "https://img.24n.cz/p/2026/12/ii-redaktory-raw-dlia-linuksa-obrabatyvaiut-90-snimkov-za-mi-378f1947d3278f90.webp",
    "image_w": 1600,
    "image_h": 900
@@ -6152,8 +6349,8 @@
    ],
    "published_at": "2026-12-03T22:15:51.000805+01:00",
    "time": {
-    "ru": "9 часов назад",
-    "uk": "9 годин тому"
+    "ru": "10 часов назад",
+    "uk": "10 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 22:15",
@@ -6365,7 +6562,7 @@
      "body_sha256": "6fe7b698c164ee9e07afdc70ec64541346f755ae84fe05221b93147d1a7d61e3"
     }
    },
-   "rank": 99.348,
+   "rank": 98.562,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -6403,8 +6600,8 @@
    ],
    "published_at": "2026-12-03T21:01:01.140010+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 21:01",
@@ -6462,7 +6659,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 74.353
+   "rank": 73.753
   },
   {
    "id": "n9882",
@@ -6476,8 +6673,8 @@
    ],
    "published_at": "2026-12-03T20:03:37.384917+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 20:03",
@@ -6656,7 +6853,7 @@
      "body_sha256": "bcdc8ea7f611b5c92976238462c82ef5e51ee7538214eaadfdd6294f6e6c6b26"
     }
    },
-   "rank": 101.946,
+   "rank": 101.11,
    "sources": [
     {
      "domain": "reznicek.com",
@@ -7067,7 +7264,7 @@
      ]
     }
    },
-   "rank": 107.873,
+   "rank": 106.98,
    "thread": {
     "slug": "prazdnovanie-dnia-sviatogo-nikolaia-v-prage",
     "title": {
@@ -7125,8 +7322,8 @@
    ],
    "published_at": "2026-12-03T18:59:05.117990+01:00",
    "time": {
-    "ru": "12 часов назад",
-    "uk": "12 годин тому"
+    "ru": "13 часов назад",
+    "uk": "13 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 18:59",
@@ -7389,7 +7586,7 @@
      ]
     }
    },
-   "rank": 94.138,
+   "rank": 93.352,
    "image_url": "https://img.24n.cz/p/2026/12/minprosveshcheniia-chekhii-pereneslo-reformu-shkol-na-sentia-cc3f61bbd753bf76.webp",
    "image_w": 1200,
    "image_h": 675
@@ -7407,8 +7604,8 @@
    ],
    "published_at": "2026-12-03T18:59:05.117990+01:00",
    "time": {
-    "ru": "12 часов назад",
-    "uk": "12 годин тому"
+    "ru": "13 часов назад",
+    "uk": "13 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 18:59",
@@ -7588,7 +7785,7 @@
      "body_sha256": "a96fc1420620c42eb849eb90129ac79ba8f4ae9ec3b2fab7600e537b898b0069"
     }
    },
-   "rank": 64.185,
+   "rank": 63.649,
    "sources": [
     {
      "domain": "rockandpop.eu",
@@ -7668,7 +7865,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 69.66,
+   "rank": 69.074,
    "forecast": true
   },
   {
@@ -7682,8 +7879,8 @@
    ],
    "published_at": "2026-12-03T18:24:01.663539+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 18:24",
@@ -8032,7 +8229,7 @@
      ]
     }
    },
-   "rank": 69.483,
+   "rank": 68.897,
    "sources": [
     {
      "domain": "praha7.cz",
@@ -8346,7 +8543,7 @@
      ]
     }
    },
-   "rank": 117.488,
+   "rank": 116.488,
    "story": [
     {
      "slug": "pozhar-v-pardubice-egipetskii-student-zaiavil-o-davlenii",
@@ -8398,8 +8595,8 @@
    ],
    "published_at": "2026-12-03T17:15:36.534347+01:00",
    "time": {
-    "ru": "14 часов назад",
-    "uk": "14 годин тому"
+    "ru": "15 часов назад",
+    "uk": "15 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 17:15",
@@ -8772,7 +8969,7 @@
      ]
     }
    },
-   "rank": 87.243,
+   "rank": 86.493,
    "thread": {
     "slug": "moshennichestvo-v-predrozhdestvenskikh-internet-magazinakh",
     "title": {
@@ -8826,8 +9023,8 @@
    ],
    "published_at": "2026-12-03T17:15:36.534347+01:00",
    "time": {
-    "ru": "14 часов назад",
-    "uk": "14 годин тому"
+    "ru": "15 часов назад",
+    "uk": "15 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 17:15",
@@ -9061,7 +9258,7 @@
      ]
     }
    },
-   "rank": 66.471,
+   "rank": 65.899,
    "image_url": "https://img.24n.cz/p/2026/12/v-dubae-8-dekabria-otkroetsia-gitex-s-robotom-krolikom-i-din-fae9d0b5e83a25cf.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -9308,7 +9505,7 @@
      ]
     }
    },
-   "rank": 61.75,
+   "rank": 61.214,
    "sources": [
     {
      "domain": "spejbl-hurvinek.cz",
@@ -9821,7 +10018,7 @@
      ]
     }
    },
-   "rank": 94.684,
+   "rank": 93.862,
    "thread": {
     "slug": "edinoe-sotsialnoe-posobie-v-chekhii",
     "title": {
@@ -10178,7 +10375,7 @@
      ]
     }
    },
-   "rank": 94.684,
+   "rank": 93.862,
    "thread": {
     "slug": "skandal-s-dopuskom-i-sokrashcheniia-v-ceske-drahy",
     "title": {
@@ -10247,8 +10444,8 @@
    ],
    "published_at": "2026-12-03T16:10:13.535018+01:00",
    "time": {
-    "ru": "15 часов назад",
-    "uk": "15 годин тому"
+    "ru": "16 часов назад",
+    "uk": "16 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 16:10",
@@ -10455,7 +10652,7 @@
      "also": []
     }
    },
-   "rank": 52.984,
+   "rank": 52.52,
    "story": [
     {
      "slug": "ocherednoi-auktsion-po-prodazhe-zamka-stirin-zavershilsia-neudachno",
@@ -10506,8 +10703,8 @@
    ],
    "published_at": "2026-12-03T16:10:13.535018+01:00",
    "time": {
-    "ru": "15 часов назад",
-    "uk": "15 годин тому"
+    "ru": "16 часов назад",
+    "uk": "16 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 16:10",
@@ -10700,7 +10897,7 @@
      ]
     }
    },
-   "rank": 88.851,
+   "rank": 88.072,
    "sources": [
     {
      "domain": "media24.cz",
@@ -10980,7 +11177,7 @@
      ]
     }
    },
-   "rank": 72.651,
+   "rank": 72.008,
    "video": {
     "kind": "iframe",
     "url": "https://www.youtube-nocookie.com/embed/vQOnf6SQLXg"
@@ -11264,7 +11461,7 @@
      ]
     }
    },
-   "rank": 108.977,
+   "rank": 108.012,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -11303,8 +11500,8 @@
    ],
    "published_at": "2026-12-03T15:04:40.010518+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 15:04",
@@ -11545,7 +11742,7 @@
      ]
     }
    },
-   "rank": 77.538,
+   "rank": 76.845,
    "sources": [
     {
      "domain": "jihlavska.drbna.cz",
@@ -11569,8 +11766,8 @@
    ],
    "published_at": "2026-12-03T15:04:40.010518+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 15:04",
@@ -11700,7 +11897,7 @@
      "body_sha256": "d25a6b5dfca5e79e5a4151377bdf1c0d7ba1b88f7cbb8cf5951404dff81fe0d0"
     }
    },
-   "rank": 91.927,
+   "rank": 91.105,
    "sources": [
     {
      "domain": "policie.gov.cz",
@@ -11737,8 +11934,8 @@
    ],
    "published_at": "2026-12-03T15:04:40.010518+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 15:04",
@@ -11973,7 +12170,7 @@
      ]
     }
    },
-   "rank": 63.949,
+   "rank": 63.377,
    "sources": [
     {
      "domain": "idnes.cz",
@@ -12016,8 +12213,8 @@
    ],
    "published_at": "2026-12-03T15:04:40.010518+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 15:04",
@@ -12220,7 +12417,7 @@
      ]
     }
    },
-   "rank": 99.92,
+   "rank": 99.027,
    "sources": [
     {
      "domain": "praha.eu",
@@ -12426,7 +12623,7 @@
      "body_sha256": "9cbb11a82a1bace88fff566c1bc9ffc2afd73ec39e3b796d465190d02d617fb6"
     }
    },
-   "rank": 71.277,
+   "rank": 70.634,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskie-vagonovozhatye-pobedili-na-chempionate-v-varshave-2b9713fff016f99c.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/prazhskie-vagonovozhatye-pobedili-na-chempionate-v-varshave-c647e386d9ea6264.webp"
@@ -12776,7 +12973,7 @@
      ]
     }
    },
-   "rank": 83.157,
+   "rank": 82.407,
    "sources": [
     {
      "domain": "fxstreet.cz",
@@ -13048,7 +13245,7 @@
      ]
     }
    },
-   "rank": 72.861,
+   "rank": 72.204,
    "sources": [
     {
      "domain": "policie.gov.cz",
@@ -13074,8 +13271,8 @@
    ],
    "published_at": "2026-12-03T14:03:12.516384+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 14:03",
@@ -13285,7 +13482,7 @@
      ]
     }
    },
-   "rank": 68.257,
+   "rank": 67.636,
    "sources": [
     {
      "domain": "narodni-divadlo.cz",
@@ -13352,8 +13549,8 @@
    ],
    "published_at": "2026-12-03T14:03:12.516384+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 14:03",
@@ -13603,7 +13800,7 @@
      ]
     }
    },
-   "rank": 86.302,
+   "rank": 85.516,
    "sources": [
     {
      "domain": "e15.cz",
@@ -13642,8 +13839,8 @@
    ],
    "published_at": "2026-12-03T14:03:12.516384+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 14:03",
@@ -13880,7 +14077,7 @@
      "also": []
     }
    },
-   "rank": 86.302,
+   "rank": 85.516,
    "sources": [
     {
      "domain": "policie.gov.cz",
@@ -13920,8 +14117,8 @@
    ],
    "published_at": "2026-12-03T14:03:12.516384+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 14:03",
@@ -14123,7 +14320,7 @@
      "body_sha256": "1487b1aad71cc08bd704d1098085c4233738e8b8f5b8cdfb84d91fd47a3ab374"
     }
    },
-   "rank": 76.103,
+   "rank": 75.41,
    "sources": [
     {
      "domain": "svetmyslivosti.cz",
@@ -14402,7 +14599,7 @@
      ]
     }
    },
-   "rank": 69.901,
+   "rank": 69.258,
    "story": [
     {
      "slug": "politsiia-snemovnia-intsident-proverka-deistviia-silovikov",
@@ -14857,7 +15054,7 @@
      ]
     }
    },
-   "rank": 83.253,
+   "rank": 82.966,
    "thread": {
     "slug": "semki-seriala-netflix-v-prage",
     "title": {
@@ -15379,7 +15576,7 @@
      ]
     }
    },
-   "rank": 69.901,
+   "rank": 69.258,
    "thread": {
     "slug": "novye-pravila-ipoteki-v-chekhii",
     "title": {
@@ -15614,7 +15811,7 @@
      "body_sha256": "6f9884cac0ce71112a846d8e7564cb857b2dc4469e3440582b97680627f0e676"
     }
    },
-   "rank": 79.907,
+   "rank": 79.164,
    "sources": [
     {
      "domain": "vlada.gov.cz",
@@ -15856,7 +16053,7 @@
      ]
     }
    },
-   "rank": 88.358,
+   "rank": 87.537,
    "thread": {
     "slug": "prazhskaia-koltsevaia-doroga-i-novaia-zastroika",
     "title": {
@@ -16108,7 +16305,7 @@
      "body_sha256": "84f0a33e0c1617b249d745ec841cf575822a26522588cf46321c7e75eff5fc9f"
     }
    },
-   "rank": 99.115,
+   "rank": 98.194,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -16156,8 +16353,8 @@
    ],
    "published_at": "2026-12-03T12:01:05.914592+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 12:01",
@@ -16199,7 +16396,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 66.455
+   "rank": 65.826
   },
   {
    "id": "n9848",
@@ -16213,8 +16410,8 @@
    ],
    "published_at": "2026-12-03T11:19:39.855497+01:00",
    "time": {
-    "ru": "20 часов назад",
-    "uk": "20 годин тому"
+    "ru": "21 час назад",
+    "uk": "21 годину тому"
    },
    "date": {
     "ru": "3 декабря 2026, 11:19",
@@ -16412,7 +16609,7 @@
      ]
     }
    },
-   "rank": 85.697
+   "rank": 84.876
   },
   {
    "id": "n9847",
@@ -16427,8 +16624,8 @@
    ],
    "published_at": "2026-12-03T11:19:39.855497+01:00",
    "time": {
-    "ru": "20 часов назад",
-    "uk": "20 годин тому"
+    "ru": "21 час назад",
+    "uk": "21 годину тому"
    },
    "date": {
     "ru": "3 декабря 2026, 11:19",
@@ -16758,7 +16955,7 @@
      ]
     }
    },
-   "rank": 81.226,
+   "rank": 80.448,
    "thread": {
     "slug": "spory-o-naloge-na-neftepererabotku-v-chekhii",
     "title": {
@@ -17171,7 +17368,7 @@
      ]
     }
    },
-   "rank": 82.659,
+   "rank": 81.859,
    "sources": [
     {
      "domain": "mujrozhlas.cz",
@@ -17427,7 +17624,7 @@
      ]
     }
    },
-   "rank": 82.659,
+   "rank": 81.859,
    "sources": [
     {
      "domain": "stavbaweb.cz",
@@ -17702,7 +17899,7 @@
      "body_sha256": "e410ad2c3d222fd4ee6788b4a6e4a12b315654a1faa492ad64d7e6ddbc04f63b"
     }
    },
-   "rank": 51.662,
+   "rank": 51.162,
    "sources": [
     {
      "domain": "seznamzpravy.cz",
@@ -17946,7 +18143,7 @@
      ]
     }
    },
-   "rank": 88.563,
+   "rank": 87.706,
    "sources": [
     {
      "domain": "archiv.hn.cz",
@@ -17982,8 +18179,8 @@
    ],
    "published_at": "2026-12-03T10:18:00.992335+01:00",
    "time": {
-    "ru": "21 час назад",
-    "uk": "21 годину тому"
+    "ru": "22 часа назад",
+    "uk": "22 години тому"
    },
    "date": {
     "ru": "3 декабря 2026, 10:18",
@@ -18313,7 +18510,7 @@
      ]
     }
    },
-   "rank": 83.991,
+   "rank": 83.169,
    "story": [
     {
      "slug": "superdavka-v-chekhii-klienty-sotszhilia-mogut-poteriat-zhile",
@@ -18363,8 +18560,8 @@
    ],
    "published_at": "2026-12-03T10:18:00.992335+01:00",
    "time": {
-    "ru": "21 час назад",
-    "uk": "21 годину тому"
+    "ru": "22 часа назад",
+    "uk": "22 години тому"
    },
    "date": {
     "ru": "3 декабря 2026, 10:18",
@@ -18702,7 +18899,7 @@
      ]
     }
    },
-   "rank": 81.8,
+   "rank": 80.999,
    "thread": {
     "slug": "spor-o-biudzhete-es-na-2028-2034-gody",
     "title": {
@@ -19242,7 +19439,7 @@
      ]
     }
    },
-   "rank": 81.007,
+   "rank": 80.207,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -19352,8 +19549,8 @@
    ],
    "published_at": "2026-12-03T09:14:52.231315+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "3 декабря 2026, 09:14",
@@ -19701,7 +19898,7 @@
      "also": []
     }
    },
-   "rank": 69.37,
+   "rank": 68.677,
    "thread": {
     "slug": "proryvy-v-kvantovykh-vychisleniiakh",
     "title": {
@@ -19795,8 +19992,8 @@
    ],
    "published_at": "2026-12-03T09:14:52.231315+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "3 декабря 2026, 09:14",
@@ -20024,7 +20221,7 @@
      ]
     }
    },
-   "rank": 85.103,
+   "rank": 84.253,
    "story": [
     {
      "slug": "v-chekhii-zaderzhali-kurera-investitsionnykh-moshennikov",
@@ -20067,8 +20264,8 @@
    ],
    "published_at": "2026-12-03T09:14:52.231315+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "3 декабря 2026, 09:14",
@@ -20235,7 +20432,7 @@
      "also": []
     }
    },
-   "rank": 85.103,
+   "rank": 84.253,
    "story": [
     {
      "slug": "v-plzni-sudiat-muzhchinu-za-napadenie-s-kislotoi-na-byvshuiu",
@@ -20599,7 +20796,7 @@
      ]
     }
    },
-   "rank": 74.206,
+   "rank": 73.456,
    "official_url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/nejmensim-podnikatelum-k-eet-2-0-postaci-mobil-tab-65994"
   },
   {
@@ -20973,7 +21170,7 @@
      ]
     }
    },
-   "rank": 79.153,
+   "rank": 78.353,
    "story": [
     {
      "slug": "ministr-shebestyan-uvolil-ves-sovet-vinarzhskogo-fonda",
@@ -21011,8 +21208,8 @@
    ],
    "published_at": "2026-12-03T08:12:45.940476+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "3 декабря 2026, 08:12",
@@ -21222,7 +21419,7 @@
      ]
     }
    },
-   "rank": 52.515,
+   "rank": 51.979,
    "image_url": "https://img.24n.cz/p/2026/12/borovoi-lade-pered-rozhdestvom-ne-khvataet-vody-iz-za-zasukh-331006097698cb1b.webp",
    "image_w": 620,
    "image_h": 349
@@ -21240,8 +21437,8 @@
    ],
    "published_at": "2026-12-03T08:12:45.940476+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "3 декабря 2026, 08:12",
@@ -21518,7 +21715,7 @@
      ]
     }
    },
-   "rank": 73.521,
+   "rank": 72.771,
    "story": [
     {
      "slug": "prazhskie-pozharnye-sniali-zhenshchinu-s-kryshi-tramvaia-posle-padenii",
@@ -21544,8 +21741,8 @@
    ],
    "published_at": "2026-12-03T08:12:45.940476+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "3 декабря 2026, 08:12",
@@ -21787,7 +21984,7 @@
      ]
     }
    },
-   "rank": 66.519,
+   "rank": 65.84,
    "sources": [
     {
      "domain": "vltava.rozhlas.cz",
@@ -21827,8 +22024,8 @@
    ],
    "published_at": "2026-12-03T08:12:45.940476+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "3 декабря 2026, 08:12",
@@ -22128,7 +22325,7 @@
      ]
     }
    },
-   "rank": 83.324,
+   "rank": 82.474,
    "story": [
     {
      "slug": "v-prazhskom-botanicheskom-sadu-vysadili-derevo-v-chest-uchenogo-petra",
@@ -22210,8 +22407,8 @@
    ],
    "published_at": "2026-12-03T08:12:45.940476+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "3 декабря 2026, 08:12",
@@ -22440,7 +22637,7 @@
      ]
     }
    },
-   "rank": 56.016,
+   "rank": 55.445,
    "image_url": "https://img.24n.cz/p/2026/12/spektakl-o-smerti-podrugi-pokazhut-v-prage-v-dekabre-62dfc804eacbd24e.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/spektakl-o-smerti-podrugi-pokazhut-v-prage-v-dekabre-f305a0d589e6135c.webp"
@@ -22473,8 +22670,8 @@
    ],
    "published_at": "2026-12-03T08:12:45.940476+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "3 декабря 2026, 08:12",
@@ -22783,7 +22980,7 @@
      ]
     }
    },
-   "rank": 73.521,
+   "rank": 72.771,
    "official_url": "https://mzd.gov.cz/vyhlaseni-vyberoveho-rizeni-pred-uzavrenim-smlouvy-o-poskytovani-a-uhrade-hrazenych-sluzeb-jednodenni-pece-v-oboru-urologie-pro-uzemi-moravskoslezskeho-kraje"
   },
   {
@@ -23029,7 +23226,7 @@
      "body_sha256": "9f5ce5b9c88217db4884f44cadef200590dc45e882973b8ff1c5eb422b3a2beb"
     }
    },
-   "rank": 68.414,
+   "rank": 67.7,
    "image_url": "https://img.24n.cz/p/2026/12/dollarovye-millionery-chekhii-nazvali-sposoby-zashchity-kapi-f3f2a1bd3bb2917b.webp",
    "image_w": 1200,
    "image_h": 660
@@ -23232,7 +23429,7 @@
      "body_sha256": "c73d92e228debdbc0df0e33327d565f9c3f01e53b4f923dceb0f14c5e37f3897"
     }
    },
-   "rank": 61.573,
+   "rank": 60.93,
    "sources": [
     {
      "domain": "seznamzpravy.cz",
@@ -23453,7 +23650,7 @@
      ]
     }
    },
-   "rank": 74.423,
+   "rank": 73.637,
    "sources": [
     {
      "domain": "seznamzpravy.cz",
@@ -23737,7 +23934,7 @@
      ]
     }
    },
-   "rank": 80.512,
+   "rank": 79.662,
    "story": [
     {
      "slug": "lidl-otozval-345-kg-kurinogo-file-iz-za-salmonelly",
@@ -24099,7 +24296,7 @@
      "also": []
     }
    },
-   "rank": 79.159,
+   "rank": 78.323,
    "thread": {
     "slug": "uvelichenie-kvot-dlia-inostrannykh-rabotnikov",
     "title": {
@@ -24394,7 +24591,7 @@
      ]
     }
    },
-   "rank": 58.084,
+   "rank": 57.463,
    "sources": [
     {
      "domain": "bizinet.cz",
@@ -24682,7 +24879,7 @@
      ]
     }
    },
-   "rank": 69.262
+   "rank": 68.512
   },
   {
    "id": "n9821",
@@ -24976,7 +25173,7 @@
      ]
     }
    },
-   "rank": 82.455,
+   "rank": 81.562,
    "sources": [
     {
      "domain": "lidovky.cz",
@@ -25368,7 +25565,7 @@
      ]
     }
    },
-   "rank": 62.666,
+   "rank": 61.987,
    "thread": {
     "slug": "konflikt-vokrug-rukovodstva-krkonoshskogo-parka",
     "title": {
@@ -25660,7 +25857,7 @@
      ]
     }
    },
-   "rank": 55.33,
+   "rank": 54.709,
    "sources": [
     {
      "domain": "mujrozhlas.cz",
@@ -25986,7 +26183,7 @@
      ]
     }
    },
-   "rank": 68.494,
+   "rank": 67.715,
    "sources": [
     {
      "domain": "ceskolipsky.denik.cz",
@@ -26273,7 +26470,7 @@
      ]
     }
    },
-   "rank": 69.556,
+   "rank": 68.756,
    "thread": {
     "slug": "snegopady-i-gololed-v-chekhii",
     "title": {
@@ -26702,7 +26899,7 @@
      ]
     }
    },
-   "rank": 65.209,
+   "rank": 64.459,
    "sources": [
     {
      "domain": "pestrytyden.cz",
@@ -27123,7 +27320,7 @@
      ]
     }
    },
-   "rank": 75.656,
+   "rank": 74.763,
    "thread": {
     "slug": "biudzhetnyi-defitsit-i-rost-gosdolga-chekhii",
     "title": {
@@ -27506,7 +27703,7 @@
      "body_sha256": "30e3a01b1120ee70b9ef443f908d306be866d78aaa7217260f1ccd09aaeb48ed"
     }
    },
-   "rank": 54.473,
+   "rank": 53.83,
    "sources": [
     {
      "domain": "seznamzpravy.cz",
@@ -27943,7 +28140,7 @@
      ]
     }
    },
-   "rank": 75.656,
+   "rank": 74.763,
    "thread": {
     "slug": "rozhdestvenskie-iarmarki-v-prage-2026",
     "title": {
@@ -28327,7 +28524,7 @@
      "also": []
     }
    },
-   "rank": 38.848,
+   "rank": 38.384,
    "sources": [
     {
      "domain": "kromerizsky.denik.cz",
@@ -28591,7 +28788,7 @@
      ]
     }
    },
-   "rank": 44.825,
+   "rank": 44.289,
    "official_url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis/tiskove-zpravy/statni-zemedelsky-intervencni-fond-povede-katerina-adamcova",
    "image_url": "https://img.24n.cz/p/2026/12/alt-j-vystupiat-v-prazhskom-o2-universume-22-iiunia-770c4a8c008dd6e6.jpeg",
    "image_w": 630,
@@ -28925,7 +29122,7 @@
      "also": []
     }
    },
-   "rank": 56.778,
+   "rank": 56.099,
    "story": [
     {
      "slug": "pytgon-softvare-foundation-vypustila-python-3-15-9-oktiabria-2026-goda",
@@ -29203,7 +29400,7 @@
      ]
     }
    },
-   "rank": 47.813,
+   "rank": 47.241,
    "image_url": "https://img.24n.cz/p/2026/12/cheshskaia-altron-sobiraet-data-tsentry-v-konteinerakh-za-tr-8724bd815585daca.webp",
    "image_w": 1551,
    "image_h": 1168
@@ -29407,7 +29604,7 @@
      "body_sha256": "872d8198273326db9ed7fbab528c8c1a4ff0809e262f4ab492b5fcdae0d2523c"
     }
    },
-   "rank": 64.814,
+   "rank": 64.028,
    "sources": [
     {
      "domain": "plus.rozhlas.cz",
@@ -29744,7 +29941,7 @@
      ]
     }
    },
-   "rank": 47.138,
+   "rank": 46.566,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -29968,7 +30165,7 @@
      ]
     }
    },
-   "rank": 51.131,
+   "rank": 50.495,
    "sources": [
     {
      "domain": "tv.idnes.cz",
@@ -30381,7 +30578,7 @@
      ]
     }
    },
-   "rank": 57.239,
+   "rank": 56.507,
    "thread": {
     "slug": "spory-o-finansirovanii-cheshskogo-zdravookhraneniia",
     "title": {
@@ -30723,7 +30920,7 @@
      ]
     }
    },
-   "rank": 57.259,
+   "rank": 56.516,
    "sources": [
     {
      "domain": "mv.gov.cz",
@@ -31171,7 +31368,7 @@
      ]
     }
    },
-   "rank": 56.158,
+   "rank": 55.429,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -31496,7 +31693,7 @@
      ]
     }
    },
-   "rank": 68.821,
+   "rank": 67.928,
    "sources": [
     {
      "domain": "idnes.cz",
@@ -31945,7 +32142,7 @@
      ]
     }
    },
-   "rank": 35.279,
+   "rank": 34.814,
    "thread": {
     "slug": "rozhdestvenskie-iarmarki-v-prage-2026",
     "title": {
@@ -32244,7 +32441,7 @@
      "also": []
     }
    },
-   "rank": 51.561
+   "rank": 50.882
   },
   {
    "id": "n9799",
@@ -32441,7 +32638,7 @@
      "body_sha256": "908d28730b899a9512a6fe735b394f30d9c39a3e06d495ef6bd74783f64f7360"
     }
    },
-   "rank": 56.989
+   "rank": 56.238
   },
   {
    "id": "n9797",
@@ -32689,7 +32886,7 @@
      ]
     }
    },
-   "rank": 58.811,
+   "rank": 58.025,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -33114,7 +33311,7 @@
      ]
     }
    },
-   "rank": 50.024,
+   "rank": 49.345,
    "thread": {
     "slug": "spory-o-naloge-na-neftepererabotku-v-chekhii",
     "title": {
@@ -33543,7 +33740,7 @@
      ]
     }
    },
-   "rank": 51.409,
+   "rank": 50.701,
    "sources": [
     {
      "domain": "expats.cz",
@@ -33895,7 +34092,7 @@
      ]
     }
    },
-   "rank": 63.951,
+   "rank": 63.058,
    "thread": {
     "slug": "rost-tsen-na-gaz-v-evrope",
     "title": {
@@ -34224,7 +34421,7 @@
      ]
     }
    },
-   "rank": 53.98,
+   "rank": 53.215,
    "thread": {
     "slug": "uvelichenie-kvot-dlia-inostrannykh-rabotnikov",
     "title": {
@@ -34580,7 +34777,7 @@
      ]
     }
    },
-   "rank": 54.989,
+   "rank": 54.21,
    "thread": {
     "slug": "konflikt-vokrug-rukovodstva-krkonoshskogo-parka",
     "title": {
@@ -34941,7 +35138,7 @@
      ]
     }
    },
-   "rank": 41.368,
+   "rank": 40.782,
    "sources": [
     {
      "domain": "prahatv.eu",
@@ -35012,7 +35209,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 41.231,
+   "rank": 40.645,
    "forecast": true
   },
   {
@@ -35216,7 +35413,7 @@
      ]
     }
    },
-   "rank": 51.645,
+   "rank": 50.902,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -35442,7 +35639,7 @@
      "body_sha256": "38270778dde45eff9f70a7b4145255e0631c05ee3d47958b7c72cc1092cc4da7"
     }
    },
-   "rank": 40.12,
+   "rank": 39.535,
    "sources": [
     {
      "domain": "metro.cz",
@@ -35769,7 +35966,7 @@
      ]
     }
    },
-   "rank": 53.331,
+   "rank": 52.552,
    "thread": {
     "slug": "prazhskii-turizm-v-kontse-2026-goda",
     "title": {
@@ -36056,7 +36253,7 @@
      ]
     }
    },
-   "rank": 53.82,
+   "rank": 53.034,
    "image_url": "https://img.24n.cz/p/2026/12/ks-chekhii-osudil-vlasti-za-uslovnyi-vypusk-nasilnika-ceb4357a8a2e531d.webp",
    "image_w": 768,
    "image_h": 432
@@ -36324,7 +36521,7 @@
      ]
     }
    },
-   "rank": 58.769,
+   "rank": 57.897,
    "sources": [
     {
      "domain": "vodarenstvi.cz",
@@ -36621,7 +36818,7 @@
      ]
     }
    },
-   "rank": 50.58,
+   "rank": 49.829,
    "story": [
     {
      "slug": "cheshskaia-politsiia-fiksiruet-zneuziti-ai-pornografie-policie",
@@ -36904,7 +37101,7 @@
      ]
     }
    },
-   "rank": 56.354,
+   "rank": 55.504,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -37175,7 +37372,7 @@
      ]
     }
    },
-   "rank": 48.872
+   "rank": 48.122
   },
   {
    "id": "n9781",
@@ -37473,7 +37670,7 @@
      ]
     }
    },
-   "rank": 57.23,
+   "rank": 56.337,
    "thread": {
     "slug": "rozhdaemost-v-chekhii-na-istoricheskom-minimume",
     "title": {
@@ -37790,7 +37987,7 @@
      ]
     }
    },
-   "rank": 42.254,
+   "rank": 41.583,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -38026,7 +38223,7 @@
      ]
     }
    },
-   "rank": 55.284,
+   "rank": 54.391,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -38308,7 +38505,7 @@
      ]
     }
    },
-   "rank": 46.439
+   "rank": 45.689
   },
   {
    "id": "n9777",
@@ -38558,7 +38755,7 @@
      "also": []
     }
    },
-   "rank": 55.284,
+   "rank": 54.391,
    "story": [
     {
      "slug": "nejvyssi-soud-prezkouma-tresty-za-vrazdu-v-prazskem-parku",
@@ -38927,7 +39124,7 @@
      ]
     }
    },
-   "rank": 48.593,
+   "rank": 47.793,
    "thread": {
     "slug": "prazhskie-stroiki-i-vybory",
     "title": {
@@ -39244,7 +39441,7 @@
      ]
     }
    },
-   "rank": 41.218,
+   "rank": 40.539,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -39437,7 +39634,7 @@
      "body_sha256": "ce438ec904c765b2ca01d8c04736f709d5dd9fc559dcebcc0fb001eadcb9e285"
     }
    },
-   "rank": 19.524,
+   "rank": 19.203,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -39831,7 +40028,7 @@
      ]
     }
    },
-   "rank": 102.57,
+   "rank": 102.145,
    "thread": {
     "slug": "prazhskie-stroiki-i-vybory",
     "title": {
@@ -40143,7 +40340,7 @@
      ]
     }
    },
-   "rank": 46.01,
+   "rank": 45.224,
    "sources": [
     {
      "domain": "variety.com",
@@ -40431,7 +40628,7 @@
      ]
     }
    },
-   "rank": 45.592,
+   "rank": 44.813,
    "sources": [
     {
      "domain": "centrum.cz",
@@ -40684,7 +40881,7 @@
      ]
     }
    },
-   "rank": 44.755,
+   "rank": 43.991,
    "sources": [
     {
      "domain": "conven.org",
@@ -41098,7 +41295,7 @@
      ]
     }
    },
-   "rank": 58.558,
+   "rank": 57.558,
    "thread": {
     "slug": "izmeneniia-pensionnykh-pravil-v-chekhii",
     "title": {
@@ -41446,7 +41643,7 @@
      ]
     }
    },
-   "rank": 44.639,
+   "rank": 43.86,
    "sources": [
     {
      "domain": "plzenska.drbna.cz",
@@ -41732,7 +41929,7 @@
      "body_sha256": "93ce3c6823cfee726332ad5b20bd7fe86ff2759cb644729bf1af4d0fb6b2d572"
     }
    },
-   "rank": 49.826,
+   "rank": 48.94,
    "sources": [
     {
      "domain": "media24.cz",
@@ -41947,7 +42144,7 @@
      ]
     }
    },
-   "rank": 42.191
+   "rank": 41.441
   },
   {
    "id": "n9764",
@@ -42168,7 +42365,7 @@
      ]
     }
    },
-   "rank": 25.154,
+   "rank": 24.689,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskaia-politsiia-zaderzhala-nelegalnogo-taksista-na-klar-bfe44e93008ec5ea.webp",
    "image_w": 1366,
    "image_h": 910
@@ -42386,7 +42583,7 @@
      ]
     }
    },
-   "rank": 51.856,
+   "rank": 50.898,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -42606,7 +42803,7 @@
      "body_sha256": "015520078ea4ca61cf1c5acae33223628050c1155386067100746af8d495b073"
     }
    },
-   "rank": 85.074,
+   "rank": 84.711,
    "sources": [
     {
      "domain": "tv.idnes.cz",
@@ -42937,7 +43134,7 @@
      ]
     }
    },
-   "rank": 39.798,
+   "rank": 39.048,
    "official_url": "https://mzd.gov.cz/tydenni-monitoring-zdravotnich-hrozeb-46-48-tyden-2026",
    "image_url": "https://img.24n.cz/p/2026/12/praga-sovetuet-gorozhanam-gasit-lishnii-svet-radi-sosedei-c72ad8587d239fa6.webp",
    "image_w": 750,
@@ -43143,7 +43340,7 @@
      "body_sha256": "524427f092e31ceccbc9075ce6312e69e57600c49de54dcbbdd2375d685feed9"
     }
    },
-   "rank": 35.234,
+   "rank": 34.556,
    "sources": [
     {
      "domain": "udalosti24.cz",
@@ -43350,7 +43547,7 @@
      "body_sha256": "48f57f518465db5d6d174a1e21ac564cf8085b1f4996c56f0d39c1c83810c255"
     }
    },
-   "rank": 26.167,
+   "rank": 25.653,
    "sources": [
     {
      "domain": "brnensky.denik.cz",
@@ -43723,7 +43920,7 @@
      ]
     }
    },
-   "rank": 41.794,
+   "rank": 40.973,
    "thread": {
     "slug": "delo-viktorii-i-proverka-ekspertiz",
     "title": {
@@ -43767,8 +43964,8 @@
    ],
    "published_at": "2026-12-02T08:20:45.112640+01:00",
    "time": {
-    "ru": "1 день назад",
-    "uk": "1 день тому"
+    "ru": "2 дня назад",
+    "uk": "2 дні тому"
    },
    "date": {
     "ru": "2 декабря 2026, 08:20",
@@ -44078,7 +44275,7 @@
      "also": []
     }
    },
-   "rank": 28.437,
+   "rank": 28.0,
    "story": [
     {
      "slug": "remont-mosta-benesha-v-usti-nad-labem-prodlitsia-do-maia",
@@ -47266,7 +47463,7 @@
      ]
     }
    },
-   "rank": 51.633,
+   "rank": 51.402,
    "sources": [
     {
      "domain": "media24.cz",
@@ -51978,7 +52175,7 @@
      ]
     }
    },
-   "rank": 75.036,
+   "rank": 74.682,
    "sources": [
     {
      "domain": "bizinet.cz",
@@ -56520,7 +56717,7 @@
      ]
     }
    },
-   "rank": 53.503,
+   "rank": 53.233,
    "story": [
     {
      "slug": "tv-nova-i-tv-markiza-zapustiat-shou-gvezdy-na-lede-v-priamom-efire",
@@ -61985,8 +62182,8 @@
    ],
    "published_at": "2026-12-01T08:15:03.534609+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "1 декабря 2026, 08:15",
@@ -62373,8 +62570,8 @@
    ],
    "published_at": "2026-12-01T08:15:03.534609+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "1 декабря 2026, 08:15",
@@ -62664,8 +62861,8 @@
    ],
    "published_at": "2026-12-01T08:15:03.534609+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "1 декабря 2026, 08:15",
@@ -62888,8 +63085,8 @@
    ],
    "published_at": "2026-12-01T08:15:03.534609+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "1 декабря 2026, 08:15",
@@ -88573,172 +88770,6 @@
    "image_url": "https://img.24n.cz/p/2026/11/dominika-podgraska-postroila-igrushechnyi-biznes-na-70-mln-k-e4e317e00fa6ff32.webp",
    "image_w": 1600,
    "image_h": 1000
-  },
-  {
-   "id": "n9598",
-   "slug": "raiony-pragi-vybrali-novykh-starost-na-uchreditelnykh-zasedaniiakh",
-   "source": "prazskypatriot.cz",
-   "original_url": "https://www.prazskypatriot.cz/praha-14-ma-nove-vedeni/",
-   "top": false,
-   "tags": [
-    "praha",
-    "zakon"
-   ],
-   "published_at": "2026-11-29T14:01:31.264268+01:00",
-   "time": {
-    "ru": "4 дня назад",
-    "uk": "4 дні тому"
-   },
-   "date": {
-    "ru": "29 ноября 2026, 14:01",
-    "uk": "29 листопада 2026, 14:01"
-   },
-   "ru": {
-    "title": "Районы Праги выбрали новых старост на учредительных заседаниях",
-    "lede": "В нескольких районах Праги после выборов сформировали новые органы управления и выбрали руководителей. На учредительных заседаниях муниципальные депутаты распределили ключевые посты в ратушах.",
-    "meta_description": "В районах Праги после выборов прошли учредительные заседания. Муниципальные депутаты выбрали новых руководителей и распределили посты в администрациях.",
-    "paras": [
-     "Район Прага 14 получил новое руководство по итогам выборов в местное самоуправление. Состав ратуши утвердили депутаты на учредительном заседании 24 ноября.",
-     "Администрацией района будет руководить коалиция в составе объединения SPOLU, куда входят партии ODS, TOP 09 и движение Sousedé pro Prahu 14, а также политического движения ANO 2011. Должность старосты сохранил за собой Иржи Заяц. В состав нового совета из девяти человек вошли Иржи Заяц как староста, Мария Шевчикова от движения ANO 2011 в качестве первого заместителя старосты и Ирена Кольманова от партии TOP 09 на посту заместителя старосты.",
-     "Новым старостой района Прага 5 депутаты выбрали Давид Душек. В прошлом избирательном периоде он занимал должность заместителя старосты, курирующего стратегические инвестиции, спорт, развитие предпринимательства и открытую работу ратуши. Бывший староста Лукаш Герольд стал первым заместителем старосты и теперь сосредоточится на вопросах территориального развития.",
-     "В районе Прага 1 муниципальные депутаты на учредительном заседании 19 ноября в здании музея Národní muzeum избрали старостой района Терезия Радомержска. Первым заместителем старосты стал Михал Мюллер. Участники заседания также определили состав совета, создали финансовый и контрольный комитеты.",
-     "Совет района Прага 4 на своем первом заседании 18 ноября распределил сферы ответственности между членами совета. Распределение прошло по аналогии с прошлым избирательным периодом между представителями партий ODS, TOP 09 и движения ANO.",
-     "Старостой района Прага 15 стал Марцел Пенцак из объединения Patnáctka náš domov. За него проголосовали депутаты муниципального собрания. На этом посту он сменил Михал Фисхер. Коалицию в пятнадцатом районе сформировало объединение Patnáctka náš domov, получившее 17 мандатов в собрании из 31 депутата, совместно с ассоциацией Пиратов."
-    ],
-    "faq": [
-     {
-      "q": "Кто возглавил район Прага 14?",
-      "a": "Старостой района остался Иржи Заяц."
-     },
-     {
-      "q": "Кто стал новым старостой Праги 5?",
-      "a": "Депутаты выбрали Давид Душек."
-     },
-     {
-      "q": "Кто занял пост старосты в Праге 1?",
-      "a": "Старостой избрана Терезия Радомержска."
-     },
-     {
-      "q": "Кто руководит районом Прага 15?",
-      "a": "Старостой назначен Марцел Пенцак."
-     }
-    ],
-    "impact": "Жители упомянутых пражских районов получили новые составы местных администраций, которые будут управлять районами в новом избирательном периоде.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Район Прага 14 получил новое руководство по итогам выборов, а должность старосты сохранил Иржи Заяц.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Новым старостой района Прага 5 депутаты выбрали Давида Душека.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "В районе Прага 1 муниципальные депутаты избрали старостой района Терезию Радомержска.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Старостой района Прага 15 стал Марцел Пенцак из объединения Patnáctka náš domov.",
-       "target": {
-        "block": 6,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [
-      {
-       "term": "Терезия Радомержска",
-       "definition": "Чешский политик, писательница и переводчик, а также староста района Прага 1.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      }
-     ],
-     "checklist": null,
-     "body_sha256": "86687d2618e77b89ab4042a378bd4d43cb484baafd371b5d374f7c71b403b582"
-    }
-   },
-   "uk": {
-    "title": "Райони Праги обрали нових старост на установчих засіданнях",
-    "lede": "У кількох районах Праги після виборів сформували нові органи управління та обрали керівників. На установчих засіданнях муніципальні депутати розподілили ключові пости в ратушах.",
-    "meta_description": "У районах Праги після виборів пройшли установчі засідання. Муніципальні депутати обрали нових керівників і розподілили пости в адміністраціях.",
-    "paras": [
-     "Район Прага 14 отримав нове керівництво за підсумками виборів до місцевого самоврядування. Склад ратуші затвердили депутати на установчому засіданні 24 листопада.",
-     "Адміністрацією району керуватиме коаліція у складі об'єднання SPOLU, куди входять партії ODS, TOP 09 і рух Sousedé pro Prahu 14, а також політичного руху ANO 2011. Посаду старости зберіг за собою Іржи Заяц. До складу нової ради з дев'яти осіб увійшли Іржи Заяц як староста, Марія Шевчикова від руху ANO 2011 як перший заступник старости та Ірена Кольманова від партії TOP 09 на посаді заступника старости.",
-     "Новим старостою району Прага 5 депутати обрали Давид Душек. У минулому виборчому періоді він обіймав посаду заступника старости, який курує стратегічні інвестиції, спорт, розвиток підприємництва та відкриту роботу ратуші. Колишній староста Лукаш Герольд став першим заступником старости і тепер зосередиться на питаннях територіального розвитку.",
-     "У районі Прага 1 муніципальні депутати на установчому засіданні 19 листопада в будівлі музею Národní muzeum обрали старостою району Терезія Радомержска. Першим заступником старости став Міхал Мюллер. Учасники засідання також визначили склад ради, створили фінансовий та контрольний комітети.",
-     "Рада району Прага 4 на своєму першому засіданні 18 листопада розподілила сфери відповідальності між членами ради. Розподіл пройшов за аналогією з минулим виборчим періодом між представниками партій ODS, TOP 09 і руху ANO.",
-     "Старостою району Прага 15 став Марцел Пенцак з об'єднання Patnáctka náš domov. За нього проголосували депутати муніципальних зборів. На цій посаді він змінив Міхал Фісхер. Коаліцію в п'ятнадцятому районі сформувало об'єднання Patnáctka náš domov, що отримало 17 мандатів у зборах із 31 депутата, спільно з асоціацією Піратів."
-    ],
-    "faq": [
-     {
-      "q": "Хто очолив район Прага 14?",
-      "a": "Старостою району залишився Іржи Заяц."
-     },
-     {
-      "q": "Хто став новим старостою Праги 5?",
-      "a": "Депутати обрали Давид Душек."
-     },
-     {
-      "q": "Хто обійняв пост старости в Празі 1?",
-      "a": "Старостою обрано Терезія Радомержска."
-     },
-     {
-      "q": "Хто керує районом Прага 15?",
-      "a": "Старостою призначено Марцел Пенцак."
-     }
-    ],
-    "impact": "Жители упомянутых пражских районов получили новые составы местных администраций, которые будут управлять районами в новом избирательном периоде.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Склад ратуші району Прага 14 затвердили депутати на установчому засіданні 24 листопада.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Посаду старости району Прага 14 зберіг за собою Іржи Заяц.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Новим старостою району Прага 5 депутати обрали Давид Душек.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "У районі Прага 1 муніципальні депутати на установчому засіданні 19 листопада обрали старостою району Терезія Радомержска.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [],
-     "checklist": null,
-     "body_sha256": "7c7fc0a834337965feccbed8d6f161bb963a6eed26cb22a4291b835f74d4c7e7"
-    }
-   },
-   "rank": 36.75
   }
  ],
  "stories": [
