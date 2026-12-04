@@ -1,8 +1,238 @@
 {
- "updated_at": "2026-12-04T09:09:39+00:00",
+ "updated_at": "2026-12-04T09:43:53+00:00",
  "count": 300,
  "generated_by": "autopost",
  "articles": [
+  {
+   "id": "n9907",
+   "slug": "politseiskie-v-plzeni-ugovorili-devushku-ne-prygat-iz-okna",
+   "source": "tydenikpolicie.cz",
+   "original_url": "https://tydenikpolicie.cz/zena-v-plzni-vyhazovala-veci-z-okna-a-pote-vyhrozovala-sebevrazdou/",
+   "top": false,
+   "tags": [
+    "kriminal",
+    "cesko",
+    "praha"
+   ],
+   "published_at": "2026-12-04T10:43:52.324397+01:00",
+   "time": {
+    "ru": "только что",
+    "uk": "щойно"
+   },
+   "date": {
+    "ru": "4 декабря 2026, 10:43",
+    "uk": "4 грудня 2026, 10:43"
+   },
+   "ru": {
+    "title": "Полицейские в Плзени уговорили девушку не прыгать из окна",
+    "lede": "Патрульные муниципальной полиции в Пльзне предотвратили трагедию, уговорив 25-летнюю девушку не прыгать из окна второго этажа.",
+    "meta_description": "В Пльзне патрульные спасли 25-летнюю девушку, которая грозила выброситься из окна второго этажа. Подробности операции.",
+    "paras": [
+     "<p>Днем в четверг, 3 ноября, патрульный экипаж из отделения Бор выехал по экстренному вызову на улицу Добровскего улице, расположенную в Плзенью. На горячую линию обратился очевидец, заметивший, как из окна дома на тротуар летят различные предметы.</p>",
+     "<p>Еще по дороге к месту происшествия стражи порядка получили тревожные сведения о том, что местная жительница намерена свести счеты с жизнью и угрожает прыжком.</p>",
+     "<h3>Ход спасательной операции</h3>",
+     "<p>Приехав по вызову, полицейские увидели на широком подоконнике открытого окна на втором этаже 25-летнюю девушку. Стражи порядка сразу узнали ее по прошлым вызовам.</p>",
+     "<p>Она громко кричала на всю улицу, что переживает тяжелый личный кризис. Пока одна из сотрудниц муниципальной полиции вела с ней переговоры и отвлекала внимание, ее напарник бросился искать способ проникнуть внутрь здания.</p>",
+     "<p>В этот момент одна из жительниц дома наблюдала за происходящим из окна, догадалась по жестам полицейского и сразу открыла ему входную дверь. На лестничной площадке у квартиры страж порядка встретил мать девушки, которая сильно переживала за дочь и немедленно впустила его внутрь.</p>",
+     "<h3>Кризис закончился благополучно</h3>",
+     "<p>Тем временем сотрудница полиции уговорила девушку вернуться с подоконника в комнату. По данным мпплзен.цз, коллега тут же отвлекла её от оконного проёма, а окно после этого надёжно заблокировали.</p>",
+     "<p>Спасённую передали сотрудникам государственной полиции. Девушку направили под наблюдение медиков скорой помощи. В ведомстве отдельно поблагодарили прохожего, который вовремя вызвал экстренные службы.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Где произошел этот инцидент?",
+      "a": "На улице Добровскего улице в городе Плзень."
+     },
+     {
+      "q": "Как полицейские смогли остановить девушку?",
+      "a": "Одна из патрульных вела с ней переговоры и убедила слезть с окна, а ее напарник попал в квартиру через мать пострадавшей."
+     }
+    ],
+    "impact": "Событие носит частный характер и не влияет на общие правила или законы для жителей Чехии.",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Патрульные выехали по вызову очевидца, который заметил, как из окна дома на тротуар летят различные предметы.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Ещё по дороге полицейские узнали, что местная жительница угрожает прыжком из окна.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Сотрудница полиции уговорила девушку вернуться с подоконника, после чего окно надёжно заблокировали.",
+       "target": {
+        "block": 8,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Спасённую передали государственной полиции и направили под наблюдение медиков скорой помощи.",
+       "target": {
+        "block": 9,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [
+      {
+       "term": "отделения Бор",
+       "definition": "Обводное отделение полиции Плзень-Боры — подразделение полиции Чешской Республики, расположенное в Плзне на улице Немочничной; его возглавляет Томаш Бечваржик.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "term": "Добровскего улице",
+       "definition": "Улица Добровскего — улица в Пльзене, на которой находится остановка общественного транспорта (троллейбусы, автобусы, трамваи).",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "term": "мпплзен.цз",
+       "definition": "Городская полиция Пльзеня — орган местного самоуправления, обеспечивающий общественный порядок и безопасность в городе Пльзень.",
+       "target": {
+        "block": 8,
+        "paragraph": 1
+       }
+      }
+     ],
+     "checklist": null,
+     "body_sha256": "6e21f5fe1c5526401eb76fad3847db20fb3db59a05c5634fb3d71024c983943d"
+    },
+    "context": {
+     "v": 1,
+     "before": "",
+     "assessment": "",
+     "refs": [],
+     "links": [],
+     "also": [
+      {
+       "slug": "politsiia-v-vimperke-spasla-pianogo-parnia-pered-pryzhkom-s-mosta",
+       "title": "Полиция в Вимперке спасла пьяного парня перед прыжком с моста",
+       "desc": "В воскресенье вечером полиция в городе Вимперке спасла молодого человека, который хотел спрыгнуть с моста над улицей Pražská после расставания с девушкой.",
+       "date": "23 ноября 2026, 16:02",
+       "img": ""
+      }
+     ]
+    }
+   },
+   "uk": {
+    "title": "Поліцейські в Плзні умовили дівчину не стрибати з вікна",
+    "lede": "Патрульні муніципальної поліції в Плзні відвернули трагедію, умовивши 25-річну дівчину не стрибати з вікна другого поверху.",
+    "meta_description": "У Плзні патрульні врятували 25-річну дівчину, яка погрожувала викинутися з вікна другого поверху. Подробиці операції.",
+    "paras": [
+     "<p>Удень у четвер, 3 листопада, патрульний екіпаж із відділення Бор виїхав за екстреним викликом на вулицю Dobrovského в Плзні. На гарячу лінію звернувся очевидець, який помітив, як із вікна будинку на тротуар летять різні предмети.</p>",
+     "<p>Ще дорогою до місця події охоронці порядку отримали тривожні відомості про те, що місцева мешканка має намір звести рахунки з життям і погрожує стрибнути.</p>",
+     "<h3>Хід рятувальної операції</h3>",
+     "<p>Прибувши за викликом, поліцейські побачили на широкому підвіконні відчиненого вікна на другому поверсі 25-річну дівчину. Охоронці порядку одразу впізнали її за минулими викликами.</p>",
+     "<p>Вона гучно кричала на всю вулицю, що переживає важку особисту кризу. Поки одна зі співробітниць муніципальної поліції вела з нею переговори й відволікала увагу, її напарник кинувся шукати спосіб потрапити всередину будівлі.</p>",
+     "<p>У цей момент одна з мешканок будинку спостерігала за подіями з вікна, здогадалася за жестами поліцейського і одразу відчинила йому вхідні двері. На сходовому майданчику біля квартири охоронець порядку зустрів матір дівчини, яка сильно переживала за доньку і негайно впустила його всередину.</p>",
+     "<h3>Криза закінчилася благополучно</h3>",
+     "<p>Тим часом співробітниця поліції умовила дівчину повернутися з підвіконня до кімнати. За даними mpplzen.cz, колега одразу відволікла її від віконного отвору, а вікно після цього надійно заблокували.</p>",
+     "<p>Врятовану передали співробітникам державної поліції. Дівчину направили під нагляд медиків швидкої допомоги. У відомстві окремо подякували перехожому, який вчасно викликав екстрені служби.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Де стався цей інцидент?",
+      "a": "На вулиці Dobrovského у місті Плзень."
+     },
+     {
+      "q": "Як поліцейським вдалося зупинити дівчину?",
+      "a": "Одна з патрульних вела з нею переговори й переконала злізти з вікна, а її напарник потрапив до квартири через матір постраждалої."
+     }
+    ],
+    "impact": "Событие носит частный характер и не влияет на общие правила или законы для жителей Чехии.",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Очевидець повідомив на гарячу лінію, що з вікна будинку на вулиці Dobrovského в Плзні летять різні предмети.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Дорогою поліцейські дізналися, що місцева мешканка погрожує стрибнути з вікна.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "На підвіконні другого поверху поліцейські побачили 25-річну дівчину, яку впізнали за минулими викликами.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Врятовану передали державній поліції та направили під нагляд медиків швидкої допомоги.",
+       "target": {
+        "block": 9,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [],
+     "checklist": null,
+     "body_sha256": "c9ec967edf462fdee465a808e2ea3b8a25c8fb33396dc53c411a66297c7bb759"
+    },
+    "context": {
+     "v": 1,
+     "before": "",
+     "assessment": "",
+     "refs": [],
+     "links": [],
+     "also": [
+      {
+       "slug": "politsiia-v-vimperke-spasla-pianogo-parnia-pered-pryzhkom-s-mosta",
+       "title": "Поліція у Вімперку врятувала п'яного хлопця перед стрибком з мосту",
+       "desc": "У неділю ввечері поліція в місті Вімперк врятувала молодого чоловіка, який хотів стрибнути з мосту над вулицею Pražská після розставання з дівчиною.",
+       "date": "23 листопада 2026, 16:02",
+       "img": ""
+      }
+     ]
+    }
+   },
+   "rank": 102.0,
+   "sources": [
+    {
+     "domain": "mpplzen.cz",
+     "official": false,
+     "url": "https://mpplzen.cz/aktuality/straznici-zasahovali-u-mlade-zeny-ktera-vyhazovala-veci-z-okna-a-pote-hrozila-skokem-z-druheho-patra/",
+     "title": "Strážníci zasahovali u mladé ženy, která vyhazovala věci z okna a poté hrozila skokem z druhého patra | Městská policie Plzeň"
+    },
+    {
+     "domain": "irozhlas.cz",
+     "official": false,
+     "url": "https://irozhlas.cz/zpravy-domov/obet-znasilneni-nevedela-o-podminecnem-propusteni-pachatele-ustavni-soud_2612021714_adn",
+     "title": "Oběť znásilnění nevěděla o podmínečném propuštění pachatele. Ústavní soud upozornil na porušení práv"
+    },
+    {
+     "domain": "seznamzpravy.cz",
+     "official": false,
+     "url": "https://seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ustavni-soud-se-zastal-obeti-znasilneni-o-propusteni-pachatele-se-dozvedela-pozde-322046",
+     "title": "Ústavní soud se zastal oběti znásilnění. O propuštění pachatele se dozvěděla pozdě - Seznam Zprávy"
+    }
+   ],
+   "show_sources": true,
+   "corroboration": 1,
+   "image_url": "https://img.24n.cz/p/2026/12/politseiskie-v-plzeni-ugovorili-devushku-ne-prygat-iz-okna-03c5ca458734d732.webp",
+   "image_w": 1200,
+   "image_h": 719
+  },
   {
    "id": "n9906",
    "slug": "infliatsiia-v-chekhii-v-noiabre-zamedlilas-do-2-4",
@@ -15,8 +245,8 @@
    ],
    "published_at": "2026-12-04T10:09:38.191064+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "34 минуты назад",
+    "uk": "34 хвилини тому"
    },
    "date": {
     "ru": "4 декабря 2026, 10:09",
@@ -497,8 +727,8 @@
    ],
    "published_at": "2026-12-04T09:40:54.959099+01:00",
    "time": {
-    "ru": "28 минут назад",
-    "uk": "28 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "4 декабря 2026, 09:40",
@@ -737,8 +967,8 @@
    ],
    "published_at": "2026-12-04T09:40:54.959099+01:00",
    "time": {
-    "ru": "28 минут назад",
-    "uk": "28 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "4 декабря 2026, 09:40",
@@ -1312,8 +1542,8 @@
    ],
    "published_at": "2026-12-04T08:27:44.728259+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "4 декабря 2026, 08:27",
@@ -2177,7 +2407,7 @@
      ]
     }
    },
-   "rank": 94.637,
+   "rank": 93.854,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -2460,7 +2690,7 @@
      "body_sha256": "fb88d37311f0039eb28ddecf906ff67ee14d8872f92eaf6afee9ade2820b37c1"
     }
    },
-   "rank": 114.56,
+   "rank": 113.613,
    "sources": [
     {
      "domain": "clubic.com",
@@ -2788,7 +3018,7 @@
      ]
     }
    },
-   "rank": 66.744,
+   "rank": 66.192,
    "sources": [
     {
      "domain": "daily-ninja.com",
@@ -2827,8 +3057,8 @@
    ],
    "published_at": "2026-12-04T06:19:51.812025+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "4 декабря 2026, 06:19",
@@ -3114,7 +3344,7 @@
      ]
     }
    },
-   "rank": 79.041,
+   "rank": 78.382,
    "thread": {
     "slug": "prazdnovanie-dnia-sviatogo-nikolaia-v-prage",
     "title": {
@@ -3380,7 +3610,7 @@
      ]
     }
    },
-   "rank": 77.472,
+   "rank": 76.821,
    "sources": [
     {
      "domain": "cvf.cz",
@@ -3429,8 +3659,8 @@
    ],
    "published_at": "2026-12-04T05:15:26.722948+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "4 декабря 2026, 05:15",
@@ -3811,7 +4041,7 @@
      ]
     }
    },
-   "rank": 111.838,
+   "rank": 110.89,
    "thread": {
     "slug": "bonusy-i-vychety-cheshskikh-medstrakhovok",
     "title": {
@@ -3854,8 +4084,8 @@
    ],
    "published_at": "2026-12-04T02:37:29.801394+01:00",
    "time": {
-    "ru": "7 часов назад",
-    "uk": "7 годин тому"
+    "ru": "8 часов назад",
+    "uk": "8 годин тому"
    },
    "date": {
     "ru": "4 декабря 2026, 02:37",
@@ -4239,7 +4469,7 @@
      ]
     }
    },
-   "rank": 70.086,
+   "rank": 69.468,
    "thread": {
     "slug": "platnaia-parkovka-v-prage-4",
     "title": {
@@ -4644,7 +4874,7 @@
      ]
     }
    },
-   "rank": 119.49,
+   "rank": 118.427,
    "story": [
     {
      "slug": "asbest-v-novoi-stsene-natsionalnogo-teatra-rekonstruktsiia-zatiagivaet",
@@ -4689,8 +4919,8 @@
    ],
    "published_at": "2026-12-04T01:35:54.409203+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "4 декабря 2026, 01:35",
@@ -4866,7 +5096,7 @@
      "body_sha256": "ea732e3ecac24359faa6e1131bfe5d99783d119de25e16f95e1eb2e8da601f30"
     }
    },
-   "rank": 78.171,
+   "rank": 77.47,
    "sources": [
     {
      "domain": "mpolicie.c-budejovice.cz",
@@ -4906,8 +5136,8 @@
    ],
    "published_at": "2026-12-04T01:35:54.409203+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "4 декабря 2026, 01:35",
@@ -5172,7 +5402,7 @@
      ]
     }
    },
-   "rank": 110.359,
+   "rank": 109.37,
    "story": [
     {
      "slug": "top-09-i-piraty-predlozhili-zapretit-prodazhu-zhivykh-karpov",
@@ -5239,8 +5469,8 @@
    ],
    "published_at": "2026-12-04T01:35:54.409203+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "4 декабря 2026, 01:35",
@@ -5507,7 +5737,7 @@
      ]
     }
    },
-   "rank": 110.359,
+   "rank": 109.37,
    "sources": [
     {
      "domain": "theintelligent.cz",
@@ -5968,7 +6198,7 @@
      ]
     }
    },
-   "rank": 113.008,
+   "rank": 111.986,
    "thread": {
     "slug": "spor-o-biudzhete-es-na-2028-2034-gody",
     "title": {
@@ -6074,8 +6304,8 @@
    ],
    "published_at": "2026-12-04T00:31:55.960827+01:00",
    "time": {
-    "ru": "9 часов назад",
-    "uk": "9 годин тому"
+    "ru": "10 часов назад",
+    "uk": "10 годин тому"
    },
    "date": {
     "ru": "4 декабря 2026, 00:31",
@@ -6328,7 +6558,7 @@
      ]
     }
    },
-   "rank": 85.904,
+   "rank": 85.121,
    "story": [
     {
      "slug": "v-prage-trebuiut-spasti-125-letnii-zheleznodorozhnyi-most-na-vytoni",
@@ -6358,8 +6588,8 @@
    ],
    "published_at": "2026-12-04T00:31:55.960827+01:00",
    "time": {
-    "ru": "9 часов назад",
-    "uk": "9 годин тому"
+    "ru": "10 часов назад",
+    "uk": "10 годин тому"
    },
    "date": {
     "ru": "4 декабря 2026, 00:31",
@@ -6726,7 +6956,7 @@
      ]
     }
    },
-   "rank": 112.127,
+   "rank": 111.105,
    "thread": {
     "slug": "proryvy-v-kvantovykh-vychisleniiakh",
     "title": {
@@ -6835,8 +7065,8 @@
    ],
    "published_at": "2026-12-04T00:31:55.960827+01:00",
    "time": {
-    "ru": "9 часов назад",
-    "uk": "9 годин тому"
+    "ru": "10 часов назад",
+    "uk": "10 годин тому"
    },
    "date": {
     "ru": "4 декабря 2026, 00:31",
@@ -7104,7 +7334,7 @@
      ]
     }
    },
-   "rank": 81.383,
+   "rank": 80.641,
    "image_url": "https://img.24n.cz/p/2026/12/ii-redaktory-raw-dlia-linuksa-obrabatyvaiut-90-snimkov-za-mi-378f1947d3278f90.webp",
    "image_w": 1600,
    "image_h": 900
@@ -7646,8 +7876,8 @@
    ],
    "published_at": "2026-12-03T22:15:51.000805+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 22:15",
@@ -7859,7 +8089,7 @@
      "body_sha256": "6fe7b698c164ee9e07afdc70ec64541346f755ae84fe05221b93147d1a7d61e3"
     }
    },
-   "rank": 95.864,
+   "rank": 94.958,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -7956,7 +8186,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 71.692
+   "rank": 71.0
   },
   {
    "id": "n9882",
@@ -8150,7 +8380,7 @@
      "body_sha256": "bcdc8ea7f611b5c92976238462c82ef5e51ee7538214eaadfdd6294f6e6c6b26"
     }
    },
-   "rank": 98.24,
+   "rank": 97.276,
    "sources": [
     {
      "domain": "reznicek.com",
@@ -8193,8 +8423,8 @@
    ],
    "published_at": "2026-12-03T19:28:55.860079+01:00",
    "time": {
-    "ru": "14 часов назад",
-    "uk": "14 годин тому"
+    "ru": "15 часов назад",
+    "uk": "15 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 19:28",
@@ -8561,7 +8791,7 @@
      ]
     }
    },
-   "rank": 103.914,
+   "rank": 102.883,
    "thread": {
     "slug": "prazdnovanie-dnia-sviatogo-nikolaia-v-prage",
     "title": {
@@ -8883,7 +9113,7 @@
      ]
     }
    },
-   "rank": 90.654,
+   "rank": 89.747,
    "image_url": "https://img.24n.cz/p/2026/12/minprosveshcheniia-chekhii-pereneslo-reformu-shkol-na-sentia-cc3f61bbd753bf76.webp",
    "image_w": 1200,
    "image_h": 675
@@ -9082,7 +9312,7 @@
      "body_sha256": "a96fc1420620c42eb849eb90129ac79ba8f4ae9ec3b2fab7600e537b898b0069"
     }
    },
-   "rank": 61.809,
+   "rank": 61.191,
    "sources": [
     {
      "domain": "rockandpop.eu",
@@ -9117,8 +9347,8 @@
    ],
    "published_at": "2026-12-03T18:32:58.198026+01:00",
    "time": {
-    "ru": "15 часов назад",
-    "uk": "15 годин тому"
+    "ru": "16 часов назад",
+    "uk": "16 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 18:32",
@@ -9162,7 +9392,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 67.063,
+   "rank": 66.387,
    "forecast": true
   },
   {
@@ -9176,8 +9406,8 @@
    ],
    "published_at": "2026-12-03T18:24:01.663539+01:00",
    "time": {
-    "ru": "15 часов назад",
-    "uk": "15 годин тому"
+    "ru": "16 часов назад",
+    "uk": "16 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 18:24",
@@ -9526,7 +9756,7 @@
      ]
     }
    },
-   "rank": 66.886,
+   "rank": 66.21,
    "sources": [
     {
      "domain": "praha7.cz",
@@ -9840,7 +10070,7 @@
      ]
     }
    },
-   "rank": 113.054,
+   "rank": 111.9,
    "story": [
     {
      "slug": "pozhar-v-pardubice-egipetskii-student-zaiavil-o-davlenii",
@@ -9892,8 +10122,8 @@
    ],
    "published_at": "2026-12-03T17:15:36.534347+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 17:15",
@@ -10266,7 +10496,7 @@
      ]
     }
    },
-   "rank": 83.917,
+   "rank": 83.052,
    "thread": {
     "slug": "moshennichestvo-v-predrozhdestvenskikh-internet-magazinakh",
     "title": {
@@ -10320,8 +10550,8 @@
    ],
    "published_at": "2026-12-03T17:15:36.534347+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 17:15",
@@ -10555,7 +10785,7 @@
      ]
     }
    },
-   "rank": 63.937,
+   "rank": 63.278,
    "image_url": "https://img.24n.cz/p/2026/12/v-dubae-8-dekabria-otkroetsia-gitex-s-robotom-krolikom-i-din-fae9d0b5e83a25cf.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -10802,7 +11032,7 @@
      ]
     }
    },
-   "rank": 59.375,
+   "rank": 58.757,
    "sources": [
     {
      "domain": "spejbl-hurvinek.cz",
@@ -11315,7 +11545,7 @@
      ]
     }
    },
-   "rank": 91.041,
+   "rank": 90.093,
    "thread": {
     "slug": "edinoe-sotsialnoe-posobie-v-chekhii",
     "title": {
@@ -11672,7 +11902,7 @@
      ]
     }
    },
-   "rank": 91.041,
+   "rank": 90.093,
    "thread": {
     "slug": "skandal-s-dopuskom-i-sokrashcheniia-v-ceske-drahy",
     "title": {
@@ -11741,8 +11971,8 @@
    ],
    "published_at": "2026-12-03T16:10:13.535018+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 16:10",
@@ -11949,7 +12179,7 @@
      "also": []
     }
    },
-   "rank": 50.926,
+   "rank": 50.39,
    "story": [
     {
      "slug": "ocherednoi-auktsion-po-prodazhe-zamka-stirin-zavershilsia-neudachno",
@@ -12000,8 +12230,8 @@
    ],
    "published_at": "2026-12-03T16:10:13.535018+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 16:10",
@@ -12194,7 +12424,7 @@
      ]
     }
    },
-   "rank": 85.398,
+   "rank": 84.5,
    "sources": [
     {
      "domain": "media24.cz",
@@ -12227,8 +12457,8 @@
    ],
    "published_at": "2026-12-03T15:37:22.329966+01:00",
    "time": {
-    "ru": "18 часов назад",
-    "uk": "18 годин тому"
+    "ru": "19 часов назад",
+    "uk": "19 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 15:37",
@@ -12474,7 +12704,7 @@
      ]
     }
    },
-   "rank": 69.801,
+   "rank": 69.059,
    "video": {
     "kind": "iframe",
     "url": "https://www.youtube-nocookie.com/embed/vQOnf6SQLXg"
@@ -12493,8 +12723,8 @@
    ],
    "published_at": "2026-12-03T15:37:22.329966+01:00",
    "time": {
-    "ru": "18 часов назад",
-    "uk": "18 годин тому"
+    "ru": "19 часов назад",
+    "uk": "19 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 15:37",
@@ -12758,7 +12988,7 @@
      ]
     }
    },
-   "rank": 104.701,
+   "rank": 103.588,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -13039,7 +13269,7 @@
      ]
     }
    },
-   "rank": 74.466,
+   "rank": 73.666,
    "sources": [
     {
      "domain": "jihlavska.drbna.cz",
@@ -13194,7 +13424,7 @@
      "body_sha256": "d25a6b5dfca5e79e5a4151377bdf1c0d7ba1b88f7cbb8cf5951404dff81fe0d0"
     }
    },
-   "rank": 88.284,
+   "rank": 87.337,
    "sources": [
     {
      "domain": "policie.gov.cz",
@@ -13467,7 +13697,7 @@
      ]
     }
    },
-   "rank": 61.415,
+   "rank": 60.756,
    "sources": [
     {
      "domain": "idnes.cz",
@@ -13714,7 +13944,7 @@
      ]
     }
    },
-   "rank": 95.961,
+   "rank": 94.931,
    "sources": [
     {
      "domain": "praha.eu",
@@ -13771,8 +14001,8 @@
    ],
    "published_at": "2026-12-03T14:33:57.710980+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 14:33",
@@ -13920,7 +14150,7 @@
      "body_sha256": "9cbb11a82a1bace88fff566c1bc9ffc2afd73ec39e3b796d465190d02d617fb6"
     }
    },
-   "rank": 68.427,
+   "rank": 67.685,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskie-vagonovozhatye-pobedili-na-chempionate-v-varshave-2b9713fff016f99c.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/prazhskie-vagonovozhatye-pobedili-na-chempionate-v-varshave-c647e386d9ea6264.webp"
@@ -13953,8 +14183,8 @@
    ],
    "published_at": "2026-12-03T14:33:57.710980+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 14:33",
@@ -14270,7 +14500,7 @@
      ]
     }
    },
-   "rank": 79.831,
+   "rank": 78.966,
    "sources": [
     {
      "domain": "fxstreet.cz",
@@ -14309,8 +14539,8 @@
    ],
    "published_at": "2026-12-03T14:33:57.710980+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "3 декабря 2026, 14:33",
@@ -14542,7 +14772,7 @@
      ]
     }
    },
-   "rank": 69.947,
+   "rank": 69.189,
    "sources": [
     {
      "domain": "policie.gov.cz",
@@ -14779,7 +15009,7 @@
      ]
     }
    },
-   "rank": 65.502,
+   "rank": 64.785,
    "sources": [
     {
      "domain": "narodni-divadlo.cz",
@@ -15097,7 +15327,7 @@
      ]
     }
    },
-   "rank": 82.818,
+   "rank": 81.912,
    "sources": [
     {
      "domain": "e15.cz",
@@ -15374,7 +15604,7 @@
      "also": []
     }
    },
-   "rank": 82.818,
+   "rank": 81.912,
    "sources": [
     {
      "domain": "policie.gov.cz",
@@ -15617,7 +15847,7 @@
      "body_sha256": "1487b1aad71cc08bd704d1098085c4233738e8b8f5b8cdfb84d91fd47a3ab374"
     }
    },
-   "rank": 73.031,
+   "rank": 72.231,
    "sources": [
     {
      "domain": "svetmyslivosti.cz",
@@ -15641,8 +15871,8 @@
    ],
    "published_at": "2026-12-03T13:30:26.538240+01:00",
    "time": {
-    "ru": "20 часов назад",
-    "uk": "20 годин тому"
+    "ru": "21 час назад",
+    "uk": "21 годину тому"
    },
    "date": {
     "ru": "3 декабря 2026, 13:30",
@@ -15896,7 +16126,7 @@
      ]
     }
    },
-   "rank": 67.051,
+   "rank": 66.309,
    "story": [
     {
      "slug": "politsiia-snemovnia-intsident-proverka-deistviia-silovikov",
@@ -15951,8 +16181,8 @@
    ],
    "published_at": "2026-12-03T13:30:26.538240+01:00",
    "time": {
-    "ru": "20 часов назад",
-    "uk": "20 годин тому"
+    "ru": "21 час назад",
+    "uk": "21 годину тому"
    },
    "date": {
     "ru": "3 декабря 2026, 13:30",
@@ -16351,7 +16581,7 @@
      ]
     }
    },
-   "rank": 81.981,
+   "rank": 81.65,
    "thread": {
     "slug": "semki-seriala-netflix-v-prage",
     "title": {
@@ -16446,8 +16676,8 @@
    ],
    "published_at": "2026-12-03T13:30:26.538240+01:00",
    "time": {
-    "ru": "20 часов назад",
-    "uk": "20 годин тому"
+    "ru": "21 час назад",
+    "uk": "21 годину тому"
    },
    "date": {
     "ru": "3 декабря 2026, 13:30",
@@ -16873,7 +17103,7 @@
      ]
     }
    },
-   "rank": 67.051,
+   "rank": 66.309,
    "thread": {
     "slug": "novye-pravila-ipoteki-v-chekhii",
     "title": {
@@ -17108,7 +17338,7 @@
      "body_sha256": "6f9884cac0ce71112a846d8e7564cb857b2dc4469e3440582b97680627f0e676"
     }
    },
-   "rank": 76.613,
+   "rank": 75.756,
    "sources": [
     {
      "domain": "vlada.gov.cz",
@@ -17350,7 +17580,7 @@
      ]
     }
    },
-   "rank": 84.716,
+   "rank": 83.768,
    "thread": {
     "slug": "prazhskaia-koltsevaia-doroga-i-novaia-zastroika",
     "title": {
@@ -17602,7 +17832,7 @@
      "body_sha256": "84f0a33e0c1617b249d745ec841cf575822a26522588cf46321c7e75eff5fc9f"
     }
    },
-   "rank": 95.029,
+   "rank": 93.966,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -17693,7 +17923,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 63.668
+   "rank": 62.942
   },
   {
    "id": "n9848",
@@ -17707,8 +17937,8 @@
    ],
    "published_at": "2026-12-03T11:19:39.855497+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "3 декабря 2026, 11:19",
@@ -17906,7 +18136,7 @@
      ]
     }
    },
-   "rank": 82.055
+   "rank": 81.107
   },
   {
    "id": "n9847",
@@ -17921,8 +18151,8 @@
    ],
    "published_at": "2026-12-03T11:19:39.855497+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "3 декабря 2026, 11:19",
@@ -18252,7 +18482,7 @@
      ]
     }
    },
-   "rank": 77.774,
+   "rank": 76.876,
    "thread": {
     "slug": "spory-o-naloge-na-neftepererabotku-v-chekhii",
     "title": {
@@ -18665,7 +18895,7 @@
      ]
     }
    },
-   "rank": 79.112,
+   "rank": 78.189,
    "sources": [
     {
      "domain": "mujrozhlas.cz",
@@ -18921,7 +19151,7 @@
      ]
     }
    },
-   "rank": 79.112,
+   "rank": 78.189,
    "sources": [
     {
      "domain": "stavbaweb.cz",
@@ -19196,7 +19426,7 @@
      "body_sha256": "e410ad2c3d222fd4ee6788b4a6e4a12b315654a1faa492ad64d7e6ddbc04f63b"
     }
    },
-   "rank": 49.445,
+   "rank": 48.868,
    "sources": [
     {
      "domain": "seznamzpravy.cz",
@@ -19440,7 +19670,7 @@
      ]
     }
    },
-   "rank": 84.763,
+   "rank": 83.774,
    "sources": [
     {
      "domain": "archiv.hn.cz",
@@ -19476,8 +19706,8 @@
    ],
    "published_at": "2026-12-03T10:18:00.992335+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "3 декабря 2026, 10:18",
@@ -19807,7 +20037,7 @@
      ]
     }
    },
-   "rank": 80.348,
+   "rank": 79.401,
    "story": [
     {
      "slug": "superdavka-v-chekhii-klienty-sotszhilia-mogut-poteriat-zhile",
@@ -19857,8 +20087,8 @@
    ],
    "published_at": "2026-12-03T10:18:00.992335+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "3 декабря 2026, 10:18",
@@ -20196,7 +20426,7 @@
      ]
     }
    },
-   "rank": 78.252,
+   "rank": 77.329,
    "thread": {
     "slug": "spor-o-biudzhete-es-na-2028-2034-gody",
     "title": {
@@ -20736,7 +20966,7 @@
      ]
     }
    },
-   "rank": 77.46,
+   "rank": 76.537,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -21195,7 +21425,7 @@
      "also": []
     }
    },
-   "rank": 66.298,
+   "rank": 65.498,
    "thread": {
     "slug": "proryvy-v-kvantovykh-vychisleniiakh",
     "title": {
@@ -21518,7 +21748,7 @@
      ]
     }
    },
-   "rank": 81.334,
+   "rank": 80.353,
    "story": [
     {
      "slug": "v-chekhii-zaderzhali-kurera-investitsionnykh-moshennikov",
@@ -21729,7 +21959,7 @@
      "also": []
     }
    },
-   "rank": 81.334,
+   "rank": 80.353,
    "story": [
     {
      "slug": "v-plzni-sudiat-muzhchinu-za-napadenie-s-kislotoi-na-byvshuiu",
@@ -22093,7 +22323,7 @@
      ]
     }
    },
-   "rank": 70.88,
+   "rank": 70.015,
    "official_url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/nejmensim-podnikatelum-k-eet-2-0-postaci-mobil-tab-65994"
   },
   {
@@ -22467,7 +22697,7 @@
      ]
     }
    },
-   "rank": 75.606,
+   "rank": 74.683,
    "story": [
     {
      "slug": "ministr-shebestyan-uvolil-ves-sovet-vinarzhskogo-fonda",
@@ -22716,7 +22946,7 @@
      ]
     }
    },
-   "rank": 50.14,
+   "rank": 49.521,
    "image_url": "https://img.24n.cz/p/2026/12/borovoi-lade-pered-rozhdestvom-ne-khvataet-vody-iz-za-zasukh-331006097698cb1b.webp",
    "image_w": 620,
    "image_h": 349
@@ -23012,7 +23242,7 @@
      ]
     }
    },
-   "rank": 70.195,
+   "rank": 69.33,
    "story": [
     {
      "slug": "prazhskie-pozharnye-sniali-zhenshchinu-s-kryshi-tramvaia-posle-padenii",
@@ -23281,7 +23511,7 @@
      ]
     }
    },
-   "rank": 63.51,
+   "rank": 62.727,
    "sources": [
     {
      "domain": "vltava.rozhlas.cz",
@@ -23622,7 +23852,7 @@
      ]
     }
    },
-   "rank": 79.555,
+   "rank": 78.574,
    "story": [
     {
      "slug": "v-prazhskom-botanicheskom-sadu-vysadili-derevo-v-chest-uchenogo-petra",
@@ -23934,7 +24164,7 @@
      ]
     }
    },
-   "rank": 53.482,
+   "rank": 52.823,
    "image_url": "https://img.24n.cz/p/2026/12/spektakl-o-smerti-podrugi-pokazhut-v-prage-v-dekabre-62dfc804eacbd24e.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/spektakl-o-smerti-podrugi-pokazhut-v-prage-v-dekabre-f305a0d589e6135c.webp"
@@ -24277,7 +24507,7 @@
      ]
     }
    },
-   "rank": 70.195,
+   "rank": 69.33,
    "official_url": "https://mzd.gov.cz/vyhlaseni-vyberoveho-rizeni-pred-uzavrenim-smlouvy-o-poskytovani-a-uhrade-hrazenych-sluzeb-jednodenni-pece-v-oboru-urologie-pro-uzemi-moravskoslezskeho-kraje"
   },
   {
@@ -24523,7 +24753,7 @@
      "body_sha256": "9f5ce5b9c88217db4884f44cadef200590dc45e882973b8ff1c5eb422b3a2beb"
     }
    },
-   "rank": 65.247,
+   "rank": 64.423,
    "image_url": "https://img.24n.cz/p/2026/12/dollarovye-millionery-chekhii-nazvali-sposoby-zashchity-kapi-f3f2a1bd3bb2917b.webp",
    "image_w": 1200,
    "image_h": 660
@@ -24726,7 +24956,7 @@
      "body_sha256": "c73d92e228debdbc0df0e33327d565f9c3f01e53b4f923dceb0f14c5e37f3897"
     }
    },
-   "rank": 58.722,
+   "rank": 57.98,
    "sources": [
     {
      "domain": "seznamzpravy.cz",
@@ -24947,7 +25177,7 @@
      ]
     }
    },
-   "rank": 70.939,
+   "rank": 70.032,
    "sources": [
     {
      "domain": "seznamzpravy.cz",
@@ -25231,7 +25461,7 @@
      ]
     }
    },
-   "rank": 76.743,
+   "rank": 75.762,
    "story": [
     {
      "slug": "lidl-otozval-345-kg-kurinogo-file-iz-za-salmonelly",
@@ -25593,7 +25823,7 @@
      "also": []
     }
    },
-   "rank": 75.453,
+   "rank": 74.489,
    "thread": {
     "slug": "uvelichenie-kvot-dlia-inostrannykh-rabotnikov",
     "title": {
@@ -25888,7 +26118,7 @@
      ]
     }
    },
-   "rank": 55.329,
+   "rank": 54.612,
    "sources": [
     {
      "domain": "bizinet.cz",
@@ -26176,7 +26406,7 @@
      ]
     }
    },
-   "rank": 65.936
+   "rank": 65.071
   },
   {
    "id": "n9821",
@@ -26470,7 +26700,7 @@
      ]
     }
    },
-   "rank": 78.496,
+   "rank": 77.465,
    "sources": [
     {
      "domain": "lidovky.cz",
@@ -26862,7 +27092,7 @@
      ]
     }
    },
-   "rank": 59.657,
+   "rank": 58.874,
    "thread": {
     "slug": "konflikt-vokrug-rukovodstva-krkonoshskogo-parka",
     "title": {
@@ -27154,7 +27384,7 @@
      ]
     }
    },
-   "rank": 52.575,
+   "rank": 51.858,
    "sources": [
     {
      "domain": "mujrozhlas.cz",
@@ -27480,7 +27710,7 @@
      ]
     }
    },
-   "rank": 65.042,
+   "rank": 64.143,
    "sources": [
     {
      "domain": "ceskolipsky.denik.cz",
@@ -27767,7 +27997,7 @@
      ]
     }
    },
-   "rank": 66.009,
+   "rank": 65.086,
    "thread": {
     "slug": "snegopady-i-gololed-v-chekhii",
     "title": {
@@ -28196,7 +28426,7 @@
      ]
     }
    },
-   "rank": 61.883,
+   "rank": 61.018,
    "sources": [
     {
      "domain": "pestrytyden.cz",
@@ -28617,7 +28847,7 @@
      ]
     }
    },
-   "rank": 71.697,
+   "rank": 70.667,
    "thread": {
     "slug": "biudzhetnyi-defitsit-i-rost-gosdolga-chekhii",
     "title": {
@@ -29000,7 +29230,7 @@
      "body_sha256": "30e3a01b1120ee70b9ef443f908d306be866d78aaa7217260f1ccd09aaeb48ed"
     }
    },
-   "rank": 51.622,
+   "rank": 50.88,
    "sources": [
     {
      "domain": "seznamzpravy.cz",
@@ -29437,7 +29667,7 @@
      ]
     }
    },
-   "rank": 71.697,
+   "rank": 70.667,
    "thread": {
     "slug": "rozhdestvenskie-iarmarki-v-prage-2026",
     "title": {
@@ -29821,7 +30051,7 @@
      "also": []
     }
    },
-   "rank": 36.789,
+   "rank": 36.254,
    "sources": [
     {
      "domain": "kromerizsky.denik.cz",
@@ -30085,7 +30315,7 @@
      ]
     }
    },
-   "rank": 42.449,
+   "rank": 41.831,
    "official_url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis/tiskove-zpravy/statni-zemedelsky-intervencni-fond-povede-katerina-adamcova",
    "image_url": "https://img.24n.cz/p/2026/12/alt-j-vystupiat-v-prazhskom-o2-universume-22-iiunia-770c4a8c008dd6e6.jpeg",
    "image_w": 630,
@@ -30419,7 +30649,7 @@
      "also": []
     }
    },
-   "rank": 53.769,
+   "rank": 52.986,
    "story": [
     {
      "slug": "pytgon-softvare-foundation-vypustila-python-3-15-9-oktiabria-2026-goda",
@@ -30697,7 +30927,7 @@
      ]
     }
    },
-   "rank": 45.279,
+   "rank": 44.62,
    "image_url": "https://img.24n.cz/p/2026/12/cheshskaia-altron-sobiraet-data-tsentry-v-konteinerakh-za-tr-8724bd815585daca.webp",
    "image_w": 1551,
    "image_h": 1168
@@ -30901,7 +31131,7 @@
      "body_sha256": "872d8198273326db9ed7fbab528c8c1a4ff0809e262f4ab492b5fcdae0d2523c"
     }
    },
-   "rank": 61.33,
+   "rank": 60.424,
    "sources": [
     {
      "domain": "plus.rozhlas.cz",
@@ -31238,7 +31468,7 @@
      ]
     }
    },
-   "rank": 44.604,
+   "rank": 43.944,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -31462,7 +31692,7 @@
      ]
     }
    },
-   "rank": 48.312,
+   "rank": 47.578,
    "sources": [
     {
      "domain": "tv.idnes.cz",
@@ -31875,7 +32105,7 @@
      ]
     }
    },
-   "rank": 53.993,
+   "rank": 53.148,
    "thread": {
     "slug": "spory-o-finansirovanii-cheshskogo-zdravookhraneniia",
     "title": {
@@ -32217,7 +32447,7 @@
      ]
     }
    },
-   "rank": 53.965,
+   "rank": 53.108,
    "sources": [
     {
      "domain": "mv.gov.cz",
@@ -32665,7 +32895,7 @@
      ]
     }
    },
-   "rank": 52.927,
+   "rank": 52.086,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -32990,7 +33220,7 @@
      ]
     }
    },
-   "rank": 64.862,
+   "rank": 63.831,
    "sources": [
     {
      "domain": "idnes.cz",
@@ -33439,7 +33669,7 @@
      ]
     }
    },
-   "rank": 33.22,
+   "rank": 32.684,
    "thread": {
     "slug": "rozhdestvenskie-iarmarki-v-prage-2026",
     "title": {
@@ -33738,7 +33968,7 @@
      "also": []
     }
    },
-   "rank": 48.552
+   "rank": 47.769
   },
   {
    "id": "n9799",
@@ -33935,7 +34165,7 @@
      "body_sha256": "908d28730b899a9512a6fe735b394f30d9c39a3e06d495ef6bd74783f64f7360"
     }
    },
-   "rank": 53.663
+   "rank": 52.798
   },
   {
    "id": "n9797",
@@ -34183,7 +34413,7 @@
      ]
     }
    },
-   "rank": 55.327,
+   "rank": 54.421,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -34608,7 +34838,7 @@
      ]
     }
    },
-   "rank": 47.015,
+   "rank": 46.232,
    "thread": {
     "slug": "spory-o-naloge-na-neftepererabotku-v-chekhii",
     "title": {
@@ -35037,7 +35267,7 @@
      ]
     }
    },
-   "rank": 48.273,
+   "rank": 47.457,
    "sources": [
     {
      "domain": "expats.cz",
@@ -35389,7 +35619,7 @@
      ]
     }
    },
-   "rank": 59.992,
+   "rank": 58.962,
    "thread": {
     "slug": "rost-tsen-na-gaz-v-evrope",
     "title": {
@@ -35718,7 +35948,7 @@
      ]
     }
    },
-   "rank": 50.591,
+   "rank": 49.709,
    "thread": {
     "slug": "uvelichenie-kvot-dlia-inostrannykh-rabotnikov",
     "title": {
@@ -36074,7 +36304,7 @@
      ]
     }
    },
-   "rank": 51.537,
+   "rank": 50.638,
    "thread": {
     "slug": "konflikt-vokrug-rukovodstva-krkonoshskogo-parka",
     "title": {
@@ -36435,7 +36665,7 @@
      ]
     }
    },
-   "rank": 38.771,
+   "rank": 38.095,
    "sources": [
     {
      "domain": "prahatv.eu",
@@ -36506,7 +36736,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 38.634,
+   "rank": 37.958,
    "forecast": true
   },
   {
@@ -36710,7 +36940,7 @@
      ]
     }
    },
-   "rank": 48.351,
+   "rank": 47.494,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -36936,7 +37166,7 @@
      "body_sha256": "38270778dde45eff9f70a7b4145255e0631c05ee3d47958b7c72cc1092cc4da7"
     }
    },
-   "rank": 37.523,
+   "rank": 36.847,
    "sources": [
     {
      "domain": "metro.cz",
@@ -37263,7 +37493,7 @@
      ]
     }
    },
-   "rank": 49.878,
+   "rank": 48.98,
    "thread": {
     "slug": "prazhskii-turizm-v-kontse-2026-goda",
     "title": {
@@ -37550,7 +37780,7 @@
      ]
     }
    },
-   "rank": 50.336,
+   "rank": 49.429,
    "image_url": "https://img.24n.cz/p/2026/12/ks-chekhii-osudil-vlasti-za-uslovnyi-vypusk-nasilnika-ceb4357a8a2e531d.webp",
    "image_w": 768,
    "image_h": 432
@@ -37818,7 +38048,7 @@
      ]
     }
    },
-   "rank": 54.905,
+   "rank": 53.899,
    "sources": [
     {
      "domain": "vodarenstvi.cz",
@@ -38115,7 +38345,7 @@
      ]
     }
    },
-   "rank": 47.254,
+   "rank": 46.389,
    "story": [
     {
      "slug": "cheshskaia-politsiia-fiksiruet-zneuziti-ai-pornografie-policie",
@@ -38398,7 +38628,7 @@
      ]
     }
    },
-   "rank": 52.585,
+   "rank": 51.605,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -38669,7 +38899,7 @@
      ]
     }
    },
-   "rank": 45.547
+   "rank": 44.681
   },
   {
    "id": "n9781",
@@ -38967,7 +39197,7 @@
      ]
     }
    },
-   "rank": 53.271,
+   "rank": 52.241,
    "thread": {
     "slug": "rozhdaemost-v-chekhii-na-istoricheskom-minimume",
     "title": {
@@ -39284,7 +39514,7 @@
      ]
     }
    },
-   "rank": 39.277,
+   "rank": 38.502,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -39520,7 +39750,7 @@
      ]
     }
    },
-   "rank": 51.325,
+   "rank": 50.295,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -39802,7 +40032,7 @@
      ]
     }
    },
-   "rank": 43.113
+   "rank": 42.248
   },
   {
    "id": "n9777",
@@ -40052,7 +40282,7 @@
      "also": []
     }
    },
-   "rank": 51.325,
+   "rank": 50.295,
    "story": [
     {
      "slug": "nejvyssi-soud-prezkouma-tresty-za-vrazdu-v-prazskem-parku",
@@ -40421,7 +40651,7 @@
      ]
     }
    },
-   "rank": 45.046,
+   "rank": 44.123,
    "thread": {
     "slug": "prazhskie-stroiki-i-vybory",
     "title": {
@@ -40738,7 +40968,7 @@
      ]
     }
    },
-   "rank": 38.209,
+   "rank": 37.426,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -40931,7 +41161,7 @@
      "body_sha256": "ce438ec904c765b2ca01d8c04736f709d5dd9fc559dcebcc0fb001eadcb9e285"
     }
    },
-   "rank": 18.099,
+   "rank": 17.728,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -41325,7 +41555,7 @@
      ]
     }
    },
-   "rank": 100.684,
+   "rank": 100.193,
    "thread": {
     "slug": "prazhskie-stroiki-i-vybory",
     "title": {
@@ -41637,7 +41867,7 @@
      ]
     }
    },
-   "rank": 42.526,
+   "rank": 41.62,
    "sources": [
     {
      "domain": "variety.com",
@@ -41925,7 +42155,7 @@
      ]
     }
    },
-   "rank": 42.14,
+   "rank": 41.241,
    "sources": [
     {
      "domain": "centrum.cz",
@@ -42178,7 +42408,7 @@
      ]
     }
    },
-   "rank": 41.366,
+   "rank": 40.484,
    "sources": [
     {
      "domain": "conven.org",
@@ -42592,7 +42822,7 @@
      ]
     }
    },
-   "rank": 54.124,
+   "rank": 52.97,
    "thread": {
     "slug": "izmeneniia-pensionnykh-pravil-v-chekhii",
     "title": {
@@ -42940,7 +43170,7 @@
      ]
     }
    },
-   "rank": 41.186,
+   "rank": 40.288,
    "sources": [
     {
      "domain": "plzenska.drbna.cz",
@@ -43226,7 +43456,7 @@
      "body_sha256": "93ce3c6823cfee726332ad5b20bd7fe86ff2759cb644729bf1af4d0fb6b2d572"
     }
    },
-   "rank": 45.899,
+   "rank": 44.877,
    "sources": [
     {
      "domain": "media24.cz",
@@ -43441,7 +43671,7 @@
      ]
     }
    },
-   "rank": 38.866
+   "rank": 38.0
   },
   {
    "id": "n9764",
@@ -43455,8 +43685,8 @@
    ],
    "published_at": "2026-12-02T10:31:42.250210+01:00",
    "time": {
-    "ru": "1 день назад",
-    "uk": "1 день тому"
+    "ru": "2 дня назад",
+    "uk": "2 дні тому"
    },
    "date": {
     "ru": "2 декабря 2026, 10:31",
@@ -43662,7 +43892,7 @@
      ]
     }
    },
-   "rank": 23.095,
+   "rank": 22.75,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskaia-politsiia-zaderzhala-nelegalnogo-taksista-na-klar-bfe44e93008ec5ea.webp",
    "image_w": 1366,
    "image_h": 910
@@ -43679,8 +43909,8 @@
    ],
    "published_at": "2026-12-02T10:31:42.250210+01:00",
    "time": {
-    "ru": "1 день назад",
-    "uk": "1 день тому"
+    "ru": "2 дня назад",
+    "uk": "2 дні тому"
    },
    "date": {
     "ru": "2 декабря 2026, 10:31",
@@ -43880,7 +44110,7 @@
      ]
     }
    },
-   "rank": 47.612,
+   "rank": 46.9,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -44100,7 +44330,7 @@
      "body_sha256": "015520078ea4ca61cf1c5acae33223628050c1155386067100746af8d495b073"
     }
    },
-   "rank": 83.466,
+   "rank": 83.047,
    "sources": [
     {
      "domain": "tv.idnes.cz",
@@ -48760,7 +48990,7 @@
      ]
     }
    },
-   "rank": 50.609,
+   "rank": 50.343,
    "sources": [
     {
      "domain": "media24.cz",
@@ -53472,7 +53702,7 @@
      ]
     }
    },
-   "rank": 73.465,
+   "rank": 73.056,
    "sources": [
     {
      "domain": "bizinet.cz",
@@ -58014,7 +58244,7 @@
      ]
     }
    },
-   "rank": 52.304,
+   "rank": 51.992,
    "story": [
     {
      "slug": "tv-nova-i-tv-markiza-zapustiat-shou-gvezdy-na-lede-v-priamom-efire",
@@ -61364,8 +61594,8 @@
    ],
    "published_at": "2026-12-01T10:20:10.914849+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "1 декабря 2026, 10:20",
@@ -61665,8 +61895,8 @@
    ],
    "published_at": "2026-12-01T10:20:10.914849+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "1 декабря 2026, 10:20",
@@ -81316,8 +81546,8 @@
    ],
    "published_at": "2026-11-30T10:12:48.628310+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "30 ноября 2026, 10:12",
@@ -81609,8 +81839,8 @@
    ],
    "published_at": "2026-11-30T10:12:48.628310+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "30 ноября 2026, 10:12",
@@ -89322,197 +89552,6 @@
     }
    },
    "rank": 33.25
-  },
-  {
-   "id": "n9603",
-   "slug": "v-dekabre-na-smikhove-otkroetsia-fud-kholl-lihovar-v-zdanii-zavoda",
-   "source": "praguemorning.cz",
-   "original_url": "https://praguemorning.cz/lihovar-food-district-prague-smichov/",
-   "top": false,
-   "tags": [
-    "dosug",
-    "praha"
-   ],
-   "published_at": "2026-11-29T20:44:48.985405+01:00",
-   "time": {
-    "ru": "4 дня назад",
-    "uk": "4 дні тому"
-   },
-   "date": {
-    "ru": "29 ноября 2026, 20:44",
-    "uk": "29 листопада 2026, 20:44"
-   },
-   "ru": {
-    "title": "В декабре на Смихове откроется фуд-холл Lihovar в здании завода",
-    "lede": "Бывший промкомплекс в пражском районе Смихова превратится в новое пространство с девятью ресторанами, баром, галереями и сценой для мероприятий, которое начнет работу в декабре.",
-    "meta_description": "В декабре в пражском районе Смихов откроется Lihovar Food & Art District. Пространство объединит рестораны, бары, галереи, сцену и стеклянный лифт у трубы.",
-    "paras": [
-     "<p>Бывшая промышленная зона в пражском районе Смихов меняет назначение. Проект Lihovar Food & Art District разместился в старом спиртзаводе и примет первых гостей в декабре. Там откроются девять ресторанов, бар, галереи и площадки для культурных событий.</p>",
-     "<p>Пространство занимает 3,5 тысячи квадратных метров в центральной части Lihovar. Застройкой занимается девелоперская компания Trigema. Фуд-холл собрал разные кухни мира: бургеры, мексиканские блюда, пиццу, блюда из курицы и поке-боулы.</p>",
-     "<h3>Рестораны и бары нового пространства</h3>",
-     "<p>Первыми резидентами стали Loki Smash Burgers, Drink Art с пивом от пивоварни Matuška, Bowlers, Hi Chicken, Alebrijes Cocina Mexicana, Пизза, Café Magdalena, Kostička и Bistro Modul. На территории уже работает винный бар Dog in Dock. Там подают напитки с винодельни компании Trigema из города Весели-над-Моравоу. Число ресторанов позже вырастет до двенадцати.</p>",
-     "<p>Заведения заняли два этажа. Бар работает на нижнем уровне. Проект получил несколько входов и общие зоны отдыха. Посетители могут свободно ходить по зданию без привязки к конкретным точкам.</p>",
-     "<h3>Развлечения для всей семьи и смотровая площадка</h3>",
-     "<p>В центре зала обустроена общественная зона со сценой для концертов, встреч и других событий. Вокруг нее находятся рестораны с общими столиками и более уединенными зонами для тех, кто ищет спокойную обстановку. Для семей с детьми предусмотрена игровая площадка со скалодромом.</p>",
-     "<p>Еда стала лишь частью масштабного преображения территории. В центральной части Lihovar также работает музей Musoleum, посвященный творчеству чешского скульптора Давида Черного.</p>",
-     "<p>Одной из самых необычных достопримечательностей квартала стала историческая заводская фабричная труба. Компании Trigema, Czech Photo и Studio Lunchmeat создали аттракцион, где гости могут подняться в стеклянной лифтовой капсуле выше края трубы и насладиться панорамным видом на Прагу.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Где находится новый культурный и гастрономический квартал?",
-      "a": "Пространство Lihovar расположено в историческом комплексе бывшего спиртзавода в пражском районе Смихов."
-     },
-     {
-      "q": "Что входит в развлекательную программу комплекса?",
-      "a": "Помимо ресторанов и баров, на территории работают галереи, сцена для концертов и мероприятий, детская игровая зона со скалодромом, музей Musoleum и смотровая площадка в стеклянном лифте над заводской трубой."
-     }
-    ],
-    "impact": "Новое пространство в пражском Смихове предложит жителям и гостям столицы девять ресторанов, бар, галереи и культурные мероприятия. Посетить комплекс можно будет уже в декабре.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Проект Lihovar Food & Art District в здании старого спиртзавода на Смихове откроется в декабре.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Фуд-холл занимает площадь в 3,5 тысячи квадратных метров и включает девять ресторанов, бар, галереи и сцену.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "На территории пространства также работает музей Musoleum, посвященный творчеству чешского скульптора Давида Черного.",
-       "target": {
-        "block": 8,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Гости квартала могут подняться в стеклянной лифтовой капсуле выше края исторической заводской трубы.",
-       "target": {
-        "block": 9,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [
-      {
-       "term": "Trigema",
-       "definition": "Девелоперская компания.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "Musoleum",
-       "definition": "Музей и галерея скульптора Давида Черного, открытые в здании бывшей варни бывшего Злиховского лиховара в пражском квартале Лиховар.",
-       "target": {
-        "block": 8,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "Давида Черного",
-       "definition": "Чешский художник, известный как создатель различных спорных и провокационных скульптур.",
-       "target": {
-        "block": 8,
-        "paragraph": 1
-       }
-      }
-     ],
-     "checklist": null,
-     "body_sha256": "42d920e17494a4d58b75b2cb4c4f8d54414e60362bbc339995fbbed4789798b4"
-    }
-   },
-   "uk": {
-    "title": "У грудні на Сміхові відкриється фуд-хол Lihovar у будівлі колишнього заводу",
-    "lede": "Колишній промкомплекс у празькому районі Сміхов перетвориться на новий простір із дев'ятьма ресторанами, баром, галереями та сценою для заходів, який розпочне роботу в грудні.",
-    "meta_description": "У грудні в празькому районі Сміхов відкриється Lihovar Food & Art District. Простір об'єднає ресторани, бари, галереї, сцену та скляний ліфт біля труби.",
-    "paras": [
-     "<p>Колишня промислова зона у празькому районі Сміхов змінює призначення. Проєкт Lihovar Food & Art District розмістився у старому спиртзаводі та прийме перших гостей у грудні. Там відкриються дев'ять ресторанів, бар, галереї та майданчики для культурних подій.</p>",
-     "<p>Простір займає 3,5 тисячі квадратних метрів у центральній частині Lihovar. Забудовою займається девелоперська компанія Trigema. Фуд-хол зібрав різні кухні світу: бургери, мексиканські страви, піцу, страви з курки та поке-боули.</p>",
-     "<h3>Ресторани та бари нового простору</h3>",
-     "<p>Першими резидентами стали Loki Smash Burgers, Drink Art з пивом від броварні Matuška, Bowlers, Hi Chicken, Alebrijes Cocina Mexicana, Пизза, Café Magdalena, Kostička та Bistro Modul. На території вже працює винний бар Dog in Dock. Там подають напої з виноробні компанії Trigema з міста Весели-над-Моравоу. Кількість ресторанів пізніше зросте до дванадцяти.</p>",
-     "<p>Заклади зайняли два поверхи. Бар працює на нижньому рівні. Проєкт отримав кілька входів та спільні зони відпочинку. Відвідувачі можуть вільно ходити будівлею без прив'язки до конкретних точок.</p>",
-     "<h3>Розваги для всієї родини та оглядовий майданчик</h3>",
-     "<p>У центрі залу облаштована громадська зона зі сценою для концертів, зустрічей та інших подій. Навколо неї знаходяться ресторани зі спільними столиками та більш відокремленими зонами для тих, хто шукає спокійну обстановку. Для сімей із дітьми передбачено ігровий майданчик зі скелодромом.</p>",
-     "<p>Їда стала лише частиною масштабного перетворення території. У центральній частині Lihovar також працює музей Musoleum, присвячений творчості чеського скульптора Давида Черного.</p>",
-     "<p>Однією з найнезвичайніших визначних пам'яток кварталу стала історична заводська фабрична труба. Компанії Trigema, Czech Photo та Studio Lunchmeat створили атракціон, де гості можуть піднятися у скляній ліфтовій капсулі вище за край труби та насолодитися панорамним видом на Прагу.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Де знаходиться новий культурний і гастрономічний квартал?",
-      "a": "Простір Lihovar розташований в історичному комплексі колишнього спиртзаводу у празькому районі Сміхов."
-     },
-     {
-      "q": "Що входить до розважальної програми комплексу?",
-      "a": "Крім ресторанів і барів, на території працюють галереї, сцена для концертів і заходів, дитяча ігрова зона зі скелодромом, музей Musoleum та оглядовий майданчик у скляному ліфті над заводською трубою."
-     }
-    ],
-    "impact": "Новое пространство в пражском Смихове предложит жителям и гостям столицы девять ресторанов, бар, галереи и культурные мероприятия. Посетить комплекс можно будет уже в декабре.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Проєкт Lihovar Food & Art District у празькому районі Сміхов відкриється у грудні на території колишнього спиртзаводу.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Фуд-хол займає 3,5 тисячі квадратних метрів та об'єднує дев'ять ресторанів, бар, галереї й майданчики для подій.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "У центрі залу розташована громадська зона зі сценою, а для сімей із дітьми передбачено ігровий майданчик зі скелодромом.",
-       "target": {
-        "block": 7,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "На території кварталу також працює музей Musoleum, присвячений творчості чеського скульптора Давида Черного.",
-       "target": {
-        "block": 8,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [],
-     "checklist": null,
-     "body_sha256": "0bd09fdfe432a37b112f9fe9a4367158b509721445218a46eaff715b917ed806"
-    }
-   },
-   "rank": 31.5,
-   "image_url": "https://img.24n.cz/p/2026/11/v-dekabre-na-smikhove-otkroetsia-fud-kholl-lihovar-v-zdanii-1ffc8a917ea72858.webp",
-   "images": [
-    "https://img.24n.cz/p/2026/11/v-dekabre-na-smikhove-otkroetsia-fud-kholl-lihovar-v-zdanii-10f6f8de0227847e.webp"
-   ],
-   "photo_spots": [
-    {
-     "url": "https://img.24n.cz/p/2026/11/v-dekabre-na-smikhove-otkroetsia-fud-kholl-lihovar-v-zdanii-10f6f8de0227847e.webp",
-     "after": 6,
-     "caption": "здание из красного кирпича"
-    }
-   ],
-   "image_w": 1600,
-   "image_h": 901,
-   "images_wh": [
-    [
-     1600,
-     901
-    ]
-   ]
   }
  ],
  "stories": [
