@@ -1,5 +1,7 @@
 # 24n-data — публичное хранилище новостей 24n.cz
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 Этот **публичный** репозиторий хранит базу новостей сайта [24n.cz](https://24n.cz/)
 и собирает полный статический сайт на Cloudflare Workers Assets/R2.
 FTPS отключён и сохранён как резерв. Код и дизайн сайта — в приватном репозитории
@@ -49,3 +51,13 @@ FTPS отключён и сохранён как резерв. Код и диз�
 Адаптивные WebP-фотографии кешируются между сборками; ошибка загрузки фото
 оставляет оригинал. Перед публикацией проверяется HEAD обоих репозиториев,
 чтобы устаревшая сборка не перезаписала новые новости.
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
