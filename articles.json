@@ -1,8 +1,64 @@
 {
- "updated_at": "2026-12-12T08:39:29+00:00",
+ "updated_at": "2026-12-12T09:01:11+00:00",
  "count": 300,
  "generated_by": "autopost",
  "articles": [
+  {
+   "id": "n10294",
+   "slug": "finansovyi-obzor-7-11-dekabria-2026-goda",
+   "source": "24n.cz",
+   "original_url": "https://24n.cz/eco-forecast/2026-12-12",
+   "top": false,
+   "tags": [
+    "ekonomika"
+   ],
+   "published_at": "2026-12-12T10:01:11.101616+01:00",
+   "time": {
+    "ru": "только что",
+    "uk": "щойно"
+   },
+   "date": {
+    "ru": "12 декабря 2026, 10:01",
+    "uk": "12 грудня 2026, 10:01"
+   },
+   "ru": {
+    "title": "Финансовый обзор: 7-11 декабря 2026 года",
+    "lede": "Итоги второй недели декабря на рынках Чехии и мира: падение пражских акций, скачки цен на свинину и электроэнергию, а также важные изменения в банковском секторе перед Новым годом.",
+    "meta_description": "Еженедельный финансовый обзор экономики Чехии и мира за 7-11 декабря 2026 года. Курсы валют, ставки, инфляция, цены на жилье и прогнозы.",
+    "paras": [
+     "<h3>Динамика за неделю</h3><div class=\"eco-charts\"><div class=\"eco-row\"><span class=\"eco-name\">Индекс PX</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,19.3 51.5,19.1 100.0,3.0 148.5,6.7 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,19.3 51.5,19.1 100.0,3.0 148.5,6.7 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">2 524</span><span class=\"eco-chg down\">▼1.1%</span></div><div class=\"eco-row\"><span class=\"eco-name\">EUR/CZK</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,33.0 51.5,23.1 100.0,3.2 148.5,13.2 197.0,3.0 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,33.0 51.5,23.1 100.0,3.2 148.5,13.2 197.0,3.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">24.473</span><span class=\"eco-chg up\">▲0.5%</span></div><div class=\"eco-row\"><span class=\"eco-name\">USD/CZK</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,25.3 51.5,33.0 100.0,23.3 148.5,32.5 197.0,3.0 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,25.3 51.5,33.0 100.0,23.3 148.5,32.5 197.0,3.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">22.714</span><span class=\"eco-chg up\">▲0.9%</span></div><div class=\"eco-row\"><span class=\"eco-name\">ČEZ</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,3.0 51.5,9.4 100.0,33.0 148.5,9.4 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,3.0 51.5,9.4 100.0,33.0 148.5,9.4 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">1 311</span><span class=\"eco-chg down\">▼1.1%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Kom. banka</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,3.0 51.5,14.0 100.0,8.5 148.5,18.9 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,3.0 51.5,14.0 100.0,8.5 148.5,18.9 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">924.5</span><span class=\"eco-chg down\">▼4.5%</span></div><div class=\"eco-row\"><span class=\"eco-name\">STOXX 50</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,7.9 51.5,11.1 100.0,3.0 148.5,22.9 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,7.9 51.5,11.1 100.0,3.0 148.5,22.9 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">6 075</span><span class=\"eco-chg down\">▼1.8%</span></div><div class=\"eco-row\"><span class=\"eco-name\">DAX</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,11.0 51.5,12.8 100.0,3.0 148.5,19.8 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,11.0 51.5,12.8 100.0,3.0 148.5,19.8 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">25 316</span><span class=\"eco-chg down\">▼1.9%</span></div><div class=\"eco-row\"><span class=\"eco-name\">S&amp;P 500</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,8.0 51.5,3.1 100.0,3.0 148.5,33.0 197.0,25.8 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,8.0 51.5,3.1 100.0,3.0 148.5,33.0 197.0,25.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">7 097</span><span class=\"eco-chg down\">▼1.7%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Nasdaq</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,12.8 51.5,4.5 100.0,3.0 148.5,33.0 197.0,21.8 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,12.8 51.5,4.5 100.0,3.0 148.5,33.0 197.0,21.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">23 607</span><span class=\"eco-chg down\">▼0.9%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Shanghai</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,33.0 67.7,10.6 132.3,13.2 197.0,3.0 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,33.0 67.7,10.6 132.3,13.2 197.0,3.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">3 653</span><span class=\"eco-chg up\">▲1.4%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Hang Seng</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,33.0 67.7,3.0 132.3,19.3 197.0,22.2 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,33.0 67.7,3.0 132.3,19.3 197.0,22.2\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">22 424</span><span class=\"eco-chg up\">▲0.3%</span></div><div class=\"eco-row\"><span class=\"eco-name\">EUR/USD</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,21.4 51.5,8.5 100.0,9.8 148.5,3.0 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,21.4 51.5,8.5 100.0,9.8 148.5,3.0 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">1.078</span><span class=\"eco-chg down\">▼0.4%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Индекс DXY</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,33.0 51.5,30.1 100.0,32.7 148.5,3.0 197.0,7.0 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,33.0 51.5,30.1 100.0,32.7 148.5,3.0 197.0,7.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">105.5</span><span class=\"eco-chg up\">▲0.9%</span></div><div class=\"eco-row\"><span class=\"eco-name\">10Y US, %</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,3.0 51.5,3.0 100.0,18.8 148.5,20.7 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,3.0 51.5,3.0 100.0,18.8 148.5,20.7 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">4.877</span><span class=\"eco-chg down\">▼2.5%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Нефть Brent</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,6.5 51.5,3.0 100.0,7.2 148.5,5.3 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,6.5 51.5,3.0 100.0,7.2 148.5,5.3 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">83.32</span><span class=\"eco-chg down\">▼7.3%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Газ</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,33.0 51.5,25.2 100.0,22.7 148.5,3.0 197.0,3.1 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,33.0 51.5,25.2 100.0,22.7 148.5,3.0 197.0,3.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">3.973</span><span class=\"eco-chg up\">▲14.3%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Золото</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,10.7 51.5,5.1 100.0,3.0 148.5,28.5 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,10.7 51.5,5.1 100.0,3.0 148.5,28.5 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">3 736</span><span class=\"eco-chg down\">▼1.3%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Медь</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,29.8 51.5,21.6 100.0,3.0 148.5,28.3 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,29.8 51.5,21.6 100.0,3.0 148.5,28.3 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">5.456</span><span class=\"eco-chg down\">▼0.2%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Пшеница</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,14.9 51.5,14.2 100.0,33.0 148.5,31.0 197.0,3.0 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,14.9 51.5,14.2 100.0,33.0 148.5,31.0 197.0,3.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">561.5</span><span class=\"eco-chg up\">▲1.6%</span></div><div class=\"eco-row\"><span class=\"eco-name\">BTC/USD</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,33.0 35.3,19.3 67.7,15.2 100.0,15.7 132.3,3.0 164.7,17.4 197.0,18.2 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,33.0 35.3,19.3 67.7,15.2 100.0,15.7 132.3,3.0 164.7,17.4 197.0,18.2\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">46 676</span><span class=\"eco-chg up\">▲8.5%</span></div><div class=\"eco-row\"><span class=\"eco-name\">ETH/USD</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,33.0 35.3,15.9 67.7,14.1 100.0,16.3 132.3,3.0 164.7,13.2 197.0,15.0 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,33.0 35.3,15.9 67.7,14.1 100.0,16.3 132.3,3.0 164.7,13.2 197.0,15.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">1 437</span><span class=\"eco-chg up\">▲8.2%</span></div><div class=\"eco-row\"><span class=\"eco-name\">VIX</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,19.2 51.5,27.0 100.0,33.0 148.5,3.0 197.0,19.1 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,19.2 51.5,27.0 100.0,33.0 148.5,3.0 197.0,19.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">23.28</span><span class=\"eco-chg up\">▲0.1%</span></div></div><p class=\"eco-src\"><em>Источник данных: Yahoo Finance. Динамика показана за доступный период (до 2 недель).</em></p>",
+     "<h3>Итоги недели</h3><p>Прошедшая неделя выдалась насыщенной на события как для мировой экономики, так и для внутреннего чешского рынка. На фоне глобальной коррекции на биржевых площадках инвесторы фиксировали прибыль, а локальные новости были тесно связаны с предпраздничной активностью граждан и подготовкой государственного и городского бюджетов на следующий год. Главным лейтмотивом периода стали попытки рынков найти баланс между замедляющейся промышленной активностью в Европе и устойчивым внутренним потреблением в Чехии.</p><p>Настроения на торговых площадках оставались преимущественно сдержанными или умеренно негативными. Индекс Пражской биржи <b class=\"k\">PX (Прага)</b> за неделю снизился на <b class=\"k\">-1.13%</b>, остановившись на отметке <b class=\"k\">2523.62</b> пункта. Европейские индексы также завершили неделю в «красной зоне» из-за коррекции в технологическом и энергетическом секторах. При этом в Чехии активно обсуждались свежие макроэкономические показатели: инфляция HICP удерживается на уровне <b class=\"k\">2.1%</b> в годовом выражении, что создает относительно комфортные условия для покупательной способности населения по сравнению с соседями по еврозоне.</p><p>Вместе с тем неделя запомнилась серией важных корпоративных и законодательных новостей. Парламент одобрил закон о платформовой работе, защищающий курьеров и водителей, а финансовые власти объявили о возвращении системы EET с января 2027 года. Банки начали пересматривать условия по сберегательным продуктам, предлагая доходность до <b class=\"k\">4%</b> годовых, в то время как рынок недвижимости продолжил адаптироваться к постепенному изменению кредитных условий.</p><details class=\"eco-table\"><summary>Котировки: Чехия</summary><table><thead><tr><th>Инструмент</th><th>Значение</th><th>За день</th><th>За 3 дня</th></tr></thead><tbody><tr><td>Индекс PX (Прага)</td><td>2 524 CZK</td><td><span class=\"down\">−1.13%</span></td><td>—</td></tr><tr><td>EUR/CZK</td><td>24.473 CZK</td><td><span class=\"up\">+0.48%</span></td><td>—</td></tr><tr><td>USD/CZK</td><td>22.714 CZK</td><td><span class=\"up\">+0.93%</span></td><td>—</td></tr><tr><td>ČEZ (энергетика)</td><td>1 311 CZK</td><td><span class=\"down\">−1.06%</span></td><td>—</td></tr><tr><td>Erste Group (банк)</td><td>2 588 CZK</td><td><span class=\"down\">−0.58%</span></td><td>—</td></tr><tr><td>Komerční banka (банк)</td><td>924.5 CZK</td><td><span class=\"down\">−4.49%</span></td><td>—</td></tr><tr><td>Moneta Money Bank (банк)</td><td>173.5 CZK</td><td><span class=\"down\">−1.42%</span></td><td>—</td></tr><tr><td>Vienna Insurance Group (страхование)</td><td>1 930 CZK</td><td><span class=\"up\">+1.53%</span></td><td>—</td></tr><tr><td>CSG — Czechoslovak Group (оборона)</td><td>207.0 CZK</td><td><span class=\"down\">−0.48%</span></td><td>—</td></tr><tr><td>Colt CZ Group (оборона)</td><td>789.0 CZK</td><td><span class=\"up\">+1.15%</span></td><td>—</td></tr><tr><td>Doosan Škoda Power (машиностроение)</td><td>372.0 CZK</td><td><span class=\"down\">−1.59%</span></td><td>—</td></tr><tr><td>Philip Morris ČR (табак)</td><td>16 520 CZK</td><td><span class=\"down\">−2.82%</span></td><td>—</td></tr><tr><td>Kofola ČeskoSlovensko (напитки)</td><td>490.0 CZK</td><td><span class=\"down\">−0.31%</span></td><td>—</td></tr><tr><td>Tatry Mountain Resorts (туризм)</td><td>346.0 CZK</td><td><span class=\"up\">+1.76%</span></td><td>—</td></tr></tbody></table></details><details class=\"eco-table\"><summary>Котировки: Европа</summary><table><thead><tr><th>Инструмент</th><th>Значение</th><th>За день</th><th>За 3 дня</th></tr></thead><tbody><tr><td>EURO STOXX 50</td><td>6 075 EUR</td><td><span class=\"down\">−1.83%</span></td><td>—</td></tr><tr><td>DAX (Германия)</td><td>25 316 EUR</td><td><span class=\"down\">−1.88%</span></td><td>—</td></tr><tr><td>CAC 40 (Франция)</td><td>8 230 EUR</td><td><span class=\"down\">−1.40%</span></td><td>—</td></tr><tr><td>STOXX Europe 600</td><td>643.7 EUR</td><td><span class=\"down\">−1.73%</span></td><td>—</td></tr><tr><td>FTSE 100 (Британия)</td><td>10 791 GBP</td><td><span class=\"down\">−1.69%</span></td><td>—</td></tr></tbody></table></details><details class=\"eco-table\"><summary>Котировки: Ставки и облигации</summary><table><thead><tr><th>Инструмент</th><th>Значение</th><th>За день</th><th>За 3 дня</th></tr></thead><tbody><tr><td>Доходность 10-летних US Treasuries, %</td><td>4.877 USD</td><td><span class=\"down\">−2.54%</span></td><td>—</td></tr><tr><td>Доходность 30-летних US Treasuries, %</td><td>5.258 USD</td><td><span class=\"down\">−2.01%</span></td><td>—</td></tr><tr><td>Доходность 5-летних US Treasuries, %</td><td>4.725 USD</td><td><span class=\"down\">−2.32%</span></td><td>—</td></tr><tr><td>Длинные гособлигации США (TLT)</td><td>82 USD</td><td><span class=\"up\">+1.70%</span></td><td>—</td></tr><tr><td>Высокодоходные корп. облигации (HYG)</td><td>76.17 USD</td><td><span class=\"up\">+0.01%</span></td><td>—</td></tr><tr><td>Инвест. корп. облигации (LQD)</td><td>104.0 USD</td><td><span class=\"up\">+0.76%</span></td><td>—</td></tr></tbody></table></details><details class=\"eco-table\"><summary>Котировки: Энергоносители</summary><table><thead><tr><th>Инструмент</th><th>Значение</th><th>За день</th><th>За 3 дня</th></tr></thead><tbody><tr><td>Нефть Brent, $/барр.</td><td>83.32 USD</td><td><span class=\"down\">−7.31%</span></td><td>—</td></tr><tr><td>Нефть WTI, $/барр.</td><td>77.11 USD</td><td><span class=\"down\">−5.49%</span></td><td>—</td></tr><tr><td>Газ Henry Hub, $</td><td>3.973 USD</td><td><span class=\"up\">+14.27%</span></td><td>—</td></tr></tbody></table></details><details class=\"eco-table\"><summary>Котировки: Продовольствие</summary><table><thead><tr><th>Инструмент</th><th>Значение</th><th>За день</th><th>За 3 дня</th></tr></thead><tbody><tr><td>Пшеница (хлеб)</td><td>561.5 USX</td><td><span class=\"up\">+1.58%</span></td><td>—</td></tr><tr><td>Кукуруза (корма)</td><td>446.0 USX</td><td><span class=\"up\">+0.62%</span></td><td>—</td></tr><tr><td>Соя (масло, корма)</td><td>1 270 USX</td><td><span class=\"up\">+1.18%</span></td><td>—</td></tr><tr><td>Кофе</td><td>274.1 USX</td><td><span class=\"up\">+0.37%</span></td><td>—</td></tr><tr><td>Сахар</td><td>17.62 USX</td><td><span class=\"up\">+0.00%</span></td><td>—</td></tr><tr><td>Какао</td><td>5 169 USD</td><td><span class=\"down\">−4.10%</span></td><td>—</td></tr><tr><td>Хлопок (одежда)</td><td>92.56 USX</td><td><span class=\"up\">+5.51%</span></td><td>—</td></tr><tr><td>Пиломатериалы (стройка)</td><td>551.0 USD</td><td><span class=\"up\">+0.92%</span></td><td>—</td></tr><tr><td>Рис</td><td>18.505 USD</td><td><span class=\"down\">−1.07%</span></td><td>—</td></tr></tbody></table></details><p class=\"eco-src\"><em>Данные: Yahoo Finance, по последнему закрытию.</em></p>",
+     "<h3>Чехия</h3><p>Чешская крона за неделю слегка сдала позиции к главным мировым валютам. Пара <b class=\"k\">EUR/CZK</b> поднялась до <b class=\"k\">24.4725</b>, а курс <b class=\"k\">USD/CZK</b> дошел до <b class=\"k\">22.7141</b> кроны за доллар. Официальный фиксинг ČNB на закрытии недели зафиксировал евро на уровне <b class=\"k\">24.495</b> кроны. Капитал уходил в надежные активы на фоне роста доллара и падения интереса к риску на развивающихся рынках.</p><p>На Пражской бирже сильнее других пострадали финансы. Бумаги <b class=\"k\">Komerční banka</b> за неделю просели на <b class=\"k\">-4.49%</b> до <b class=\"k\">924.5</b> крон, а энергетический гигант <b class=\"k\">ČEZ</b> потерял <b class=\"k\">-1.06%</b> и закрылся на отметке <b class=\"k\">1311.0</b> крон. Оборона и страхование держались крепче: акции <b class=\"k\">Vienna Insurance Group</b> прибавили <b class=\"k\">+1.53%</b> и выросли до <b class=\"k\">1930.0</b> крон.</p><p>Во внутренней экономике выделился автопром. Министр промышленности объявил, что Hyundai планирует вложить почти <b class=\"k\">21 миллиард крон</b> в обновление завода в Ношовицах до 2030 года. Октябрьские продажи за рубежом замедлились из-за проблем в автосекторе и нехватки энергии, но розница и безработица на уровне <b class=\"k\">3.0%</b> сохраняют стабильность труда.</p><details class=\"eco-table\"><summary>Котировки: Валюты</summary><table><thead><tr><th>Инструмент</th><th>Значение</th><th>За день</th><th>За 3 дня</th></tr></thead><tbody><tr><td>EUR/USD</td><td>1.078 USD</td><td><span class=\"down\">−0.41%</span></td><td>—</td></tr><tr><td>USD/CNY</td><td>6.671 CNY</td><td><span class=\"up\">+0.01%</span></td><td>—</td></tr><tr><td>Индекс доллара DXY</td><td>105.5 USD</td><td><span class=\"up\">+0.85%</span></td><td>—</td></tr></tbody></table></details><details class=\"eco-table\"><summary>Котировки: Риск-аппетит (волатильность)</summary><table><thead><tr><th>Инструмент</th><th>Значение</th><th>За день</th><th>За 3 дня</th></tr></thead><tbody><tr><td>VIX — индекс страха</td><td>23.28 USD</td><td><span class=\"up\">+0.09%</span></td><td>—</td></tr><tr><td>Золото ETF (GLD)</td><td>340.1 USD</td><td><span class=\"down\">−1.81%</span></td><td>—</td></tr></tbody></table></details><p class=\"eco-src\"><em>Данные: Yahoo Finance, по последнему закрытию.</em></p>",
+     "<h3>Европа</h3><p>Европейские фондовые рынки закрыли неделю падением. Индекс <b class=\"k\">STOXX Europe 600</b> потерял <b class=\"k\">-1.73%</b> и упал до <b class=\"k\">643.67</b> пункта, а германский <b class=\"k\">DAX</b> просел на <b class=\"k\">-1.88%</b> до <b class=\"k\">25315.60</b> пункта. Площадки тянули вниз слабые данные из промышленности еврозоны, где цены производителей (PPI) держатся на уровне <b class=\"k\">12.9%</b> годовых, а выпуск продукции ранее падал на <b class=\"k\">-1.5%</b>.</p><p>Единая валюта ослабла из-за давления регуляторов США и роста индекса доллара <b class=\"k\">DX-Y.NYB</b> до <b class=\"k\">105.53</b> пункта. Пара <b class=\"k\">EUR/USD</b> потеряла за неделю <b class=\"k\">-0.41%</b> и опустилась до <b class=\"k\">1.0778</b>. Ноябрьская инфляция HICP в еврозоне осталась на отметке <b class=\"k\">3.7%</b>, мешая Европейскому центральному банку смягчать политику.</p><p>Компании Европы жили крупными сделками и статистикой розницы, которая выросла всего на <b class=\"k\">0.1%</b> год к году. Это говорит об осторожности покупателей, которые копят деньги на фоне неопределенности в экономике и политике.</p><details class=\"eco-table\"><summary>Котировки: США</summary><table><thead><tr><th>Инструмент</th><th>Значение</th><th>За день</th><th>За 3 дня</th></tr></thead><tbody><tr><td>S&amp;P 500</td><td>7 097 USD</td><td><span class=\"down\">−1.74%</span></td><td>—</td></tr><tr><td>Nasdaq Composite</td><td>23 607 USD</td><td><span class=\"down\">−0.92%</span></td><td>—</td></tr><tr><td>Dow Jones</td><td>49 319 USD</td><td><span class=\"down\">−2.19%</span></td><td>—</td></tr><tr><td>Apple</td><td>340.5 USD</td><td><span class=\"down\">−2.57%</span></td><td>—</td></tr><tr><td>Microsoft</td><td>441.1 USD</td><td><span class=\"down\">−3.80%</span></td><td>—</td></tr><tr><td>Nvidia</td><td>126.4 USD</td><td><span class=\"down\">−3.40%</span></td><td>—</td></tr><tr><td>Russell 2000 — малый бизнес США (IWM)</td><td>265.5 USD</td><td><span class=\"down\">−2.19%</span></td><td>—</td></tr><tr><td>Финансовый сектор США (XLF)</td><td>54.645 USD</td><td><span class=\"down\">−2.85%</span></td><td>—</td></tr><tr><td>Энергетический сектор США (XLE)</td><td>59.18 USD</td><td><span class=\"down\">−5.30%</span></td><td>—</td></tr></tbody></table></details><p class=\"eco-src\"><em>Данные: Yahoo Finance, по последнему закрытию.</em></p>",
+     "<h3>Мир: США и Китай</h3><p>Американские биржи на прошлой неделе пережили серьезную распродажу. Индекс <b class=\"k\">S&P 500</b> упал на <b class=\"k\">-1.74%</b> до <b class=\"k\">7096.98</b> пункта, а <b class=\"k\">Nasdaq Composite</b> потерял <b class=\"k\">-0.92%</b>. Сильнее всего рухнули бумаги техногигантов: <b class=\"k\">Microsoft</b> просела на <b class=\"k\">-3.8%</b>, а <b class=\"k\">Nvidia</b> сдала на <b class=\"k\">-3.4%</b>. Доходность 10-летних гособлигаций США упала на <b class=\"k\">-2.54%</b> до <b class=\"k\">4.877%</b>, так как капитал уходил в защитные бумаги.</p><p>Сырьевые рынки отметились обвалом нефти. Фьючерсы на <b class=\"k\">Brent</b> рухнули за неделю на <b class=\"k\">-7.31%</b> и закрепились на уровне <b class=\"k\">83.32</b> доллара за баррель, а американская WTI подешевела на <b class=\"k\">-5.49%</b> до <b class=\"k\">77.11</b> доллара. Золото потеряло <b class=\"k\">-1.29%</b> и стоило <b class=\"k\">3735.8</b> доллара за унцию.</p><p>Китай показал разную динамику. Индекс <b class=\"k\">CSI 300</b> почти не изменился (<b class=\"k\">-0.11%</b>) на отметке 3989.75 пункта, но интернет-компании и техносектор отскочили вверх: индекс <b class=\"k\">KWEB</b> прибавил <b class=\"k\">+4.88%</b> на слухах о помощи спросу от властей КНР.</p><details class=\"eco-table\"><summary>Котировки: Китай и Азия</summary><table><thead><tr><th>Инструмент</th><th>Значение</th><th>За день</th><th>За 3 дня</th></tr></thead><tbody><tr><td>CSI 300 (крупнейшие КНР)</td><td>3 990 CNY</td><td><span class=\"down\">−0.11%</span></td><td>—</td></tr><tr><td>Alibaba</td><td>87.833 USD</td><td><span class=\"up\">+1.61%</span></td><td>—</td></tr><tr><td>Китайский интернет-сектор (KWEB)</td><td>22.56 USD</td><td><span class=\"up\">+4.88%</span></td><td>—</td></tr><tr><td>Развивающиеся рынки (EEM)</td><td>57.33 USD</td><td><span class=\"down\">−1.21%</span></td><td>—</td></tr><tr><td>Shanghai Composite</td><td>3 653 CNY</td><td><span class=\"up\">+1.45%</span></td><td>—</td></tr><tr><td>Shenzhen Component</td><td>10 795 CNY</td><td><span class=\"up\">+1.85%</span></td><td>—</td></tr><tr><td>Hang Seng (Гонконг)</td><td>22 424 HKD</td><td><span class=\"up\">+0.32%</span></td><td>—</td></tr><tr><td>Nikkei 225 (Япония)</td><td>59 814 JPY</td><td><span class=\"up\">+0.32%</span></td><td>—</td></tr><tr><td>Tencent</td><td>349.4 HKD</td><td><span class=\"up\">+3.01%</span></td><td>—</td></tr></tbody></table></details><details class=\"eco-table\"><summary>Котировки: Металлы</summary><table><thead><tr><th>Инструмент</th><th>Значение</th><th>За день</th><th>За 3 дня</th></tr></thead><tbody><tr><td>Золото, $/унция</td><td>3 736 USD</td><td><span class=\"down\">−1.29%</span></td><td>—</td></tr><tr><td>Серебро, $/унция</td><td>43.47 USD</td><td><span class=\"down\">−2.61%</span></td><td>—</td></tr><tr><td>Медь, $ (спрос/стройка)</td><td>5.456 USD</td><td><span class=\"down\">−0.24%</span></td><td>—</td></tr><tr><td>Платина, $</td><td>1 282 USD</td><td><span class=\"down\">−4.71%</span></td><td>—</td></tr><tr><td>Палладий, $ (автопром)</td><td>908.0 USD</td><td><span class=\"down\">−3.47%</span></td><td>—</td></tr></tbody></table></details><p class=\"eco-src\"><em>Данные: Yahoo Finance, по последнему закрытию.</em></p>",
+     "<h3>Цены и жизнь</h3><p>Предпраздничная неделя традиционно сопровождается всплеском торговой активности, однако кошельки чешских граждан ощущают давление растущих цен на базовые товары и услуги. Предновогодние покупки в рознице выросли на <b class=\"k\">10-15%</b>, однако покупатели все чаще сталкиваются со скрытым ростом цен и необходимостью экономить. Согласно данным аналитиков, доля чехов с высокорисковой задолженностью выросла до <b class=\"k\">8%</b>, причем наиболее уязвимой возрастной группой стали граждане от 36 до 44 лет.</p><p>В бытовом сегменте продолжается пересмотр регулярных платежей. В Праге с нового года тарифы на водоснабжение и канализацию вырастут на <b class=\"k\">4.2%</b>, достигнув <b class=\"k\">163.81</b> кроны за кубометр с учетом НДС. Национальная железнодорожная компания České dráhy подняла цены на билеты на <b class=\"k\">2.1%</b>. На товарных рынках зафиксирован мощный всплеск цен на свинину (фьючерсы <b class=\"k\">HE=F</b> подскочили на <b class=\"k\">+10.96%</b>), а также рост котировок газа Henry Hub на <b class=\"k\">+14.27%</b>, что создает долгосрочные риски для коммунальных счетов домохозяйств.</p><p>Рынок труда и социальная сфера приносят смешанные новости: с января 2027 года минимальная зарплата в Чехии вырастет до <b class=\"k\">24 900 крон</b>, что несколько смягчит инфляционный удар. При этом арендная плата в крупных городах остается на высоком уровне - в центре Праги офисные арендные ставки достигли <b class=\"k\">32 евро</b> за кв. метр, а регионы вроде Карловарского края страдают от острой нехватки доступного арендного жилья.</p><details class=\"eco-table\"><summary>Котировки: Мясо</summary><table><thead><tr><th>Инструмент</th><th>Значение</th><th>За день</th><th>За 3 дня</th></tr></thead><tbody><tr><td>КРС (говядина)</td><td>218.2 USX</td><td><span class=\"down\">−0.42%</span></td><td>—</td></tr><tr><td>Свиньи (свинина)</td><td>60.25 USX</td><td><span class=\"up\">+10.96%</span></td><td>—</td></tr></tbody></table></details><p class=\"eco-src\"><em>Данные: Yahoo Finance, по последнему закрытию.</em></p>",
+     "<h3>Финансы, кредиты, ипотека и крипта</h3><p>Банковский рынок Чехии показал интересные сдвиги. В начале декабря средняя ставка по ипотеке впервые за восемь месяцев упала до <b class=\"k\">5.81%</b> годовых благодаря шагам крупных игроков, хотя жилье все еще дорогое. Банки борются за клиента: Česká spořitelna подняла ставки по сбережениям и детским счетам до <b class=\"k<b class=\"k\">4%</b>, а Air Bank установила максимум на уровне <b class=\"k\">4%</b> при условии регулярных пополнений.</p><p>В чешский банкинг приходят технологии. mBank первой в стране начала тестировать бесконтактную оплату микрочипом под кожей, а ČSOB и Moneta подключили мгновенные платежи SEPA в евро для удобных переводов за рубеж.</p><p>Криптовалюты пережили сильный рост. Флагман рынка <b class=\"k\">Bitcoin (BTC)</b> подскочил на <b class=\"k\">+8.5%</b> до <b class=\"k\">46 675.51</b> долларов, а <b class=\"k\">Ethereum (ETH)</b> прибавил <b class=\"k\">+8.23%</b> и достиг <b class=\"k\">1437.21</b> доллара. Крипта снова стала барометром риска, несмотря на то, что компания GameStop вышла из биткоин-активов.</p><details class=\"eco-table\"><summary>Котировки: Криптовалюты</summary><table><thead><tr><th>Инструмент</th><th>Значение</th><th>За день</th><th>За 3 дня</th></tr></thead><tbody><tr><td>Bitcoin</td><td>46 676 USD</td><td><span class=\"up\">+8.50%</span></td><td>—</td></tr><tr><td>Ethereum</td><td>1 437 USD</td><td><span class=\"up\">+8.23%</span></td><td>—</td></tr></tbody></table></details><p class=\"eco-src\"><em>Данные: Yahoo Finance, по последнему закрытию.</em></p>",
+     "<h3>Динамика недели: что изменилось</h3><p>Главным изменением прошедшей недели стал разворот на рынке энергоносителей и товарных фьючерсов. Если в начале недели оптовая электроэнергия в Чехии демонстрировала резкие скачки, то к концу периода биржевые котировки скорректировались вниз. Нефтяной рынок пережил сильнейшее за последнее время падение: марка Brent потеряла более <b class=\"k\">7%</b> за неделю, что снижает давление на импортеров топлива и потенциально несет позитивные новости для автомобилистов на заправках.</p><p>На валютном фронте чешская крона продолжила находиться под умеренным давлением, удерживаясь выше отметки <b class=\"k\">24.47</b> за евро. Рост индекса доллара <b class=\"k\">DXY</b> до <b class=\"k\">105.53</b> пункта отражает глобальное укрепление американской валюты, из-за чего сырьевые товары, номинированные в долларах, дорожают для европейских покупателей независимо от локальной инфляции.</p><p>На фондовых рынках усилилась дивергенция между американскими технологическими гигантами, страдающими от фиксации прибыли, и защитными секторами. В Чехии инвесторы отыгрывают корпоративные отчетности и новости о готовящихся изменениях налогового законодательства, включая возвращение EET и корректировку социальных лимитов, что заставляет бизнес перестраивать финансовые модели на следующий год.</p>",
+     "<h3>Прогноз на следующую неделю</h3><p>Вбазовом сценарии на следующую неделю ожидается консолидация чешской кроны в диапазоне <b class=\"k\">24.40-24.55</b> за евро и боковое движение Пражской биржи на фоне праздничного затишья. Европейские и американские площадки, вероятно, продолжат умеренную волатильность без резких направленных трендов, так как крупные инвесторы начинают закрывать позиции перед католическим Рождеством.</p><p>Альтернативный сценарий (вероятность 30%): если макростатистика из США или зоны евро укажет на более устойчивую инфляцию, мировые рынки могут столкнуться со второй волной распродаж в рисковых активах и акциях. Риски для чешской экономики по-прежнему связаны с высокой стоимостью заимствований и возможным удорожанием продовольствия и коммунальных услуг.</p><ul><li><b class=\"k\">Внимательно следите за расходами:</b> перед праздниками планируйте бюджет на подарки и продукты с учетом роста цен на свинину и базовую розницу.</li><li><b class=\"k\">Изучите условия вкладов:</b> банки предлагают доходность до 4% на сбережениях - проверьте, выполняете ли вы условия для получения максимальной ставки.</li><li><b class=\"k\">Контролируйте долговую нагрузку:</b> при оформлении кредитов или ипотеки трезво оценивайте бюджет, учитывая рост обязательных платежей и тарифов ЖКХ с нового года.</li><li><b class=\"k\">Осторожнее с криптой и акциями:</b> высокая волатильность биткоина и глобальных индексов требует жесткого соблюдения риск-менеджмента.</li></ul><p>Материал носит информационный характер и не является инвестиционной рекомендацией.</p>"
+    ],
+    "faq": [],
+    "impact": ""
+   },
+   "uk": {
+    "title": "Фінансовий огляд: 7-11 грудня 2026 року",
+    "lede": "Підсумки другого тижня грудня на ринках Чехії та світу: падіння празьких акцій, стрибки цін на свинину та електроенергію, а також важливі зміни у банківському секторі перед Новим роком.",
+    "meta_description": "Щотижневий фінансовий огляд економіки Чехії та світу за 7-11 грудня 2026 року. Курси валют, ставки, інфляція, ціни на житло та прогнози.",
+    "paras": [
+     "<h3>Динаміка за тиждень</h3><div class=\"eco-charts\"><div class=\"eco-row\"><span class=\"eco-name\">Индекс PX</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,19.3 51.5,19.1 100.0,3.0 148.5,6.7 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,19.3 51.5,19.1 100.0,3.0 148.5,6.7 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">2 524</span><span class=\"eco-chg down\">▼1.1%</span></div><div class=\"eco-row\"><span class=\"eco-name\">EUR/CZK</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,33.0 51.5,23.1 100.0,3.2 148.5,13.2 197.0,3.0 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,33.0 51.5,23.1 100.0,3.2 148.5,13.2 197.0,3.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">24.473</span><span class=\"eco-chg up\">▲0.5%</span></div><div class=\"eco-row\"><span class=\"eco-name\">USD/CZK</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,25.3 51.5,33.0 100.0,23.3 148.5,32.5 197.0,3.0 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,25.3 51.5,33.0 100.0,23.3 148.5,32.5 197.0,3.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">22.714</span><span class=\"eco-chg up\">▲0.9%</span></div><div class=\"eco-row\"><span class=\"eco-name\">ČEZ</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,3.0 51.5,9.4 100.0,33.0 148.5,9.4 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,3.0 51.5,9.4 100.0,33.0 148.5,9.4 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">1 311</span><span class=\"eco-chg down\">▼1.1%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Kom. banka</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,3.0 51.5,14.0 100.0,8.5 148.5,18.9 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,3.0 51.5,14.0 100.0,8.5 148.5,18.9 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">924.5</span><span class=\"eco-chg down\">▼4.5%</span></div><div class=\"eco-row\"><span class=\"eco-name\">STOXX 50</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,7.9 51.5,11.1 100.0,3.0 148.5,22.9 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,7.9 51.5,11.1 100.0,3.0 148.5,22.9 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">6 075</span><span class=\"eco-chg down\">▼1.8%</span></div><div class=\"eco-row\"><span class=\"eco-name\">DAX</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,11.0 51.5,12.8 100.0,3.0 148.5,19.8 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,11.0 51.5,12.8 100.0,3.0 148.5,19.8 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">25 316</span><span class=\"eco-chg down\">▼1.9%</span></div><div class=\"eco-row\"><span class=\"eco-name\">S&amp;P 500</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,8.0 51.5,3.1 100.0,3.0 148.5,33.0 197.0,25.8 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,8.0 51.5,3.1 100.0,3.0 148.5,33.0 197.0,25.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">7 097</span><span class=\"eco-chg down\">▼1.7%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Nasdaq</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,12.8 51.5,4.5 100.0,3.0 148.5,33.0 197.0,21.8 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,12.8 51.5,4.5 100.0,3.0 148.5,33.0 197.0,21.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">23 607</span><span class=\"eco-chg down\">▼0.9%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Shanghai</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,33.0 67.7,10.6 132.3,13.2 197.0,3.0 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,33.0 67.7,10.6 132.3,13.2 197.0,3.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">3 653</span><span class=\"eco-chg up\">▲1.4%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Hang Seng</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,33.0 67.7,3.0 132.3,19.3 197.0,22.2 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,33.0 67.7,3.0 132.3,19.3 197.0,22.2\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">22 424</span><span class=\"eco-chg up\">▲0.3%</span></div><div class=\"eco-row\"><span class=\"eco-name\">EUR/USD</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,21.4 51.5,8.5 100.0,9.8 148.5,3.0 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,21.4 51.5,8.5 100.0,9.8 148.5,3.0 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">1.078</span><span class=\"eco-chg down\">▼0.4%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Индекс DXY</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,33.0 51.5,30.1 100.0,32.7 148.5,3.0 197.0,7.0 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,33.0 51.5,30.1 100.0,32.7 148.5,3.0 197.0,7.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">105.5</span><span class=\"eco-chg up\">▲0.9%</span></div><div class=\"eco-row\"><span class=\"eco-name\">10Y US, %</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,3.0 51.5,3.0 100.0,18.8 148.5,20.7 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,3.0 51.5,3.0 100.0,18.8 148.5,20.7 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">4.877</span><span class=\"eco-chg down\">▼2.5%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Нефть Brent</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,6.5 51.5,3.0 100.0,7.2 148.5,5.3 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,6.5 51.5,3.0 100.0,7.2 148.5,5.3 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">83.32</span><span class=\"eco-chg down\">▼7.3%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Газ</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,33.0 51.5,25.2 100.0,22.7 148.5,3.0 197.0,3.1 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,33.0 51.5,25.2 100.0,22.7 148.5,3.0 197.0,3.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">3.973</span><span class=\"eco-chg up\">▲14.3%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Золото</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,10.7 51.5,5.1 100.0,3.0 148.5,28.5 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,10.7 51.5,5.1 100.0,3.0 148.5,28.5 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">3 736</span><span class=\"eco-chg down\">▼1.3%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Медь</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,29.8 51.5,21.6 100.0,3.0 148.5,28.3 197.0,33.0 197,33\" fill=\"#dc2626\" opacity=\"0.10\"/><polyline points=\"3.0,29.8 51.5,21.6 100.0,3.0 148.5,28.3 197.0,33.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">5.456</span><span class=\"eco-chg down\">▼0.2%</span></div><div class=\"eco-row\"><span class=\"eco-name\">Пшеница</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,14.9 51.5,14.2 100.0,33.0 148.5,31.0 197.0,3.0 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,14.9 51.5,14.2 100.0,33.0 148.5,31.0 197.0,3.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">561.5</span><span class=\"eco-chg up\">▲1.6%</span></div><div class=\"eco-row\"><span class=\"eco-name\">BTC/USD</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,33.0 35.3,19.3 67.7,15.2 100.0,15.7 132.3,3.0 164.7,17.4 197.0,18.2 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,33.0 35.3,19.3 67.7,15.2 100.0,15.7 132.3,3.0 164.7,17.4 197.0,18.2\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">46 676</span><span class=\"eco-chg up\">▲8.5%</span></div><div class=\"eco-row\"><span class=\"eco-name\">ETH/USD</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,33.0 35.3,15.9 67.7,14.1 100.0,16.3 132.3,3.0 164.7,13.2 197.0,15.0 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,33.0 35.3,15.9 67.7,14.1 100.0,16.3 132.3,3.0 164.7,13.2 197.0,15.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">1 437</span><span class=\"eco-chg up\">▲8.2%</span></div><div class=\"eco-row\"><span class=\"eco-name\">VIX</span><svg class=\"eco-spark\" viewBox=\"0 0 200 36\" width=\"100%\" height=\"36\" preserveAspectRatio=\"none\" role=\"img\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"3,33 3.0,19.2 51.5,27.0 100.0,33.0 148.5,3.0 197.0,19.1 197,33\" fill=\"#16a34a\" opacity=\"0.10\"/><polyline points=\"3.0,19.2 51.5,27.0 100.0,33.0 148.5,3.0 197.0,19.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><span class=\"eco-last\">23.28</span><span class=\"eco-chg up\">▲0.1%</span></div></div><p class=\"eco-src\"><em>Источник данных: Yahoo Finance. Динамика показана за доступный период (до 2 недель).</em></p>",
+     "<h3>Підсумки тижня</h3><p>Минулий тиждень видався насиченим на події як для світової економіки, так і для внутрішнього чеського ринку. На тлі глобальної корекції на біржових майданчиках інвестори фіксували прибуток, а локальні новини були тісно пов'язані з передсвятковою активністю громадян та підготовкою державного і міського бюджетів на наступний рік. Головним лейтмотивом періоду стали спроби ринків знайти баланс між промисловою активністю, що сповільнюється в Європі, та стійким внутрішнім споживанням у Чехії.</p><p>Настрої на торговельних майданчиках залишалися переважно стриманими або помірно негативними. Індекс Празької біржі <b class=\"k\">PX (Прага)</b> за тиждень знизився на <b class=\"k\">-1.13%</b>, зупинившись на позначці <b class=\"k\">2523.62</b> пункту. Європейські індекси також завершили тиждень у «червоній зоні» через корекцію у технологічному та енергетичному секторах. При цьому в Чехії активно обговорювалися свіжі макроекономічні показники: інфляція HICP утримується на рівні <b class=\"k\">2.1%</b> у річному вираженні, що створює відносно комфортні умови для купівельної спроможності населення порівняно із сусідами по єврозоні.</p><p>Водночас тиждень запам'ятався серією важливих корпоративних і законодавчих новин. Парламент схвалив закон про платформову роботу, що захищає кур'єрів і водіїв, а фінансова влада оголосила про повернення системи EET з січня 2027 року. Банки почали переглядати умови за заощаджувальними продуктами, пропонуючи прибутковість до <b class=\"k\">4%</b> річних, у той час як ринок нерухомості продовжив адаптуватися до поступової зміни кредитних умов.</p><details class=\"eco-table\"><summary>Котирування: Чехія</summary><table><thead><tr><th>Інструмент</th><th>Значення</th><th>За день</th><th>За 3 дні</th></tr></thead><tbody><tr><td>Индекс PX (Прага)</td><td>2 524 CZK</td><td><span class=\"down\">−1.13%</span></td><td>—</td></tr><tr><td>EUR/CZK</td><td>24.473 CZK</td><td><span class=\"up\">+0.48%</span></td><td>—</td></tr><tr><td>USD/CZK</td><td>22.714 CZK</td><td><span class=\"up\">+0.93%</span></td><td>—</td></tr><tr><td>ČEZ (энергетика)</td><td>1 311 CZK</td><td><span class=\"down\">−1.06%</span></td><td>—</td></tr><tr><td>Erste Group (банк)</td><td>2 588 CZK</td><td><span class=\"down\">−0.58%</span></td><td>—</td></tr><tr><td>Komerční banka (банк)</td><td>924.5 CZK</td><td><span class=\"down\">−4.49%</span></td><td>—</td></tr><tr><td>Moneta Money Bank (банк)</td><td>173.5 CZK</td><td><span class=\"down\">−1.42%</span></td><td>—</td></tr><tr><td>Vienna Insurance Group (страхование)</td><td>1 930 CZK</td><td><span class=\"up\">+1.53%</span></td><td>—</td></tr><tr><td>CSG — Czechoslovak Group (оборона)</td><td>207.0 CZK</td><td><span class=\"down\">−0.48%</span></td><td>—</td></tr><tr><td>Colt CZ Group (оборона)</td><td>789.0 CZK</td><td><span class=\"up\">+1.15%</span></td><td>—</td></tr><tr><td>Doosan Škoda Power (машиностроение)</td><td>372.0 CZK</td><td><span class=\"down\">−1.59%</span></td><td>—</td></tr><tr><td>Philip Morris ČR (табак)</td><td>16 520 CZK</td><td><span class=\"down\">−2.82%</span></td><td>—</td></tr><tr><td>Kofola ČeskoSlovensko (напитки)</td><td>490.0 CZK</td><td><span class=\"down\">−0.31%</span></td><td>—</td></tr><tr><td>Tatry Mountain Resorts (туризм)</td><td>346.0 CZK</td><td><span class=\"up\">+1.76%</span></td><td>—</td></tr></tbody></table></details><details class=\"eco-table\"><summary>Котирування: Європа</summary><table><thead><tr><th>Інструмент</th><th>Значення</th><th>За день</th><th>За 3 дні</th></tr></thead><tbody><tr><td>EURO STOXX 50</td><td>6 075 EUR</td><td><span class=\"down\">−1.83%</span></td><td>—</td></tr><tr><td>DAX (Германия)</td><td>25 316 EUR</td><td><span class=\"down\">−1.88%</span></td><td>—</td></tr><tr><td>CAC 40 (Франция)</td><td>8 230 EUR</td><td><span class=\"down\">−1.40%</span></td><td>—</td></tr><tr><td>STOXX Europe 600</td><td>643.7 EUR</td><td><span class=\"down\">−1.73%</span></td><td>—</td></tr><tr><td>FTSE 100 (Британия)</td><td>10 791 GBP</td><td><span class=\"down\">−1.69%</span></td><td>—</td></tr></tbody></table></details><details class=\"eco-table\"><summary>Котирування: Ставки й облігації</summary><table><thead><tr><th>Інструмент</th><th>Значення</th><th>За день</th><th>За 3 дні</th></tr></thead><tbody><tr><td>Доходность 10-летних US Treasuries, %</td><td>4.877 USD</td><td><span class=\"down\">−2.54%</span></td><td>—</td></tr><tr><td>Доходность 30-летних US Treasuries, %</td><td>5.258 USD</td><td><span class=\"down\">−2.01%</span></td><td>—</td></tr><tr><td>Доходность 5-летних US Treasuries, %</td><td>4.725 USD</td><td><span class=\"down\">−2.32%</span></td><td>—</td></tr><tr><td>Длинные гособлигации США (TLT)</td><td>82 USD</td><td><span class=\"up\">+1.70%</span></td><td>—</td></tr><tr><td>Высокодоходные корп. облигации (HYG)</td><td>76.17 USD</td><td><span class=\"up\">+0.01%</span></td><td>—</td></tr><tr><td>Инвест. корп. облигации (LQD)</td><td>104.0 USD</td><td><span class=\"up\">+0.76%</span></td><td>—</td></tr></tbody></table></details><details class=\"eco-table\"><summary>Котирування: Енергоносії</summary><table><thead><tr><th>Інструмент</th><th>Значення</th><th>За день</th><th>За 3 дні</th></tr></thead><tbody><tr><td>Нефть Brent, $/барр.</td><td>83.32 USD</td><td><span class=\"down\">−7.31%</span></td><td>—</td></tr><tr><td>Нефть WTI, $/барр.</td><td>77.11 USD</td><td><span class=\"down\">−5.49%</span></td><td>—</td></tr><tr><td>Газ Henry Hub, $</td><td>3.973 USD</td><td><span class=\"up\">+14.27%</span></td><td>—</td></tr></tbody></table></details><details class=\"eco-table\"><summary>Котирування: Продовольство</summary><table><thead><tr><th>Інструмент</th><th>Значення</th><th>За день</th><th>За 3 дні</th></tr></thead><tbody><tr><td>Пшеница (хлеб)</td><td>561.5 USX</td><td><span class=\"up\">+1.58%</span></td><td>—</td></tr><tr><td>Кукуруза (корма)</td><td>446.0 USX</td><td><span class=\"up\">+0.62%</span></td><td>—</td></tr><tr><td>Соя (масло, корма)</td><td>1 270 USX</td><td><span class=\"up\">+1.18%</span></td><td>—</td></tr><tr><td>Кофе</td><td>274.1 USX</td><td><span class=\"up\">+0.37%</span></td><td>—</td></tr><tr><td>Сахар</td><td>17.62 USX</td><td><span class=\"up\">+0.00%</span></td><td>—</td></tr><tr><td>Какао</td><td>5 169 USD</td><td><span class=\"down\">−4.10%</span></td><td>—</td></tr><tr><td>Хлопок (одежда)</td><td>92.56 USX</td><td><span class=\"up\">+5.51%</span></td><td>—</td></tr><tr><td>Пиломатериалы (стройка)</td><td>551.0 USD</td><td><span class=\"up\">+0.92%</span></td><td>—</td></tr><tr><td>Рис</td><td>18.505 USD</td><td><span class=\"down\">−1.07%</span></td><td>—</td></tr></tbody></table></details><p class=\"eco-src\"><em>Дані: Yahoo Finance, за останнім закриттям.</em></p>",
+     "<h3>Чехія</h3><p>Чеська крона за тиждень злегка здала позиції до головних світових валют. Пара <b class=\"k\">EUR/CZK</b> піднялася до <b class=\"k\">24.4725</b>, а курс <b class=\"k\">USD/CZK</b> дійшов до <b class=\"k\">22.7141</b> крони за долар. Офіційний фіксинг ČNB на закритті тижня зафіксував євро на рівні <b class=\"k\">24.495</b> крони. Капітал ішов у надійні активи на тлі зростання долара та падіння інтересу до ризику на ринках, що розвиваються.</p><p>На Празькій біржі сильніше за інших постраждали фінанси. Папери <b class=\"k\">Komerční banka</b> за тиждень просіли на <b class=\"k\">-4.49%</b> до <b class=\"k\">924.5</b> крони, а енергетичний гігант <b class=\"k\">ČEZ</b> втратив <b class=\"k\">-1.06%</b> і закрився на позначці <b class=\"k\">1311.0</b> крони. Оборона і страхування трималися міцніше: акції <b class=\"k\">Vienna Insurance Group</b> додали <b class=\"k\">+1.53%</b> і виросли до <b class=\"k\">1930.0</b> крон.</p><p>В у внутрішній економіці виділився автопром. Міністр промисловості оголосив, що Hyundai планує вкласти майже <b class=\"k\">21 мільярд крон</b> в оновлення заводу в Ношовицях до 2030 року. Жовтневі продажі за кордоном сповільнилися через проблеми в автосекторі та брак енергії, але роздріб і безробіття на рівні <b class=\"k\">3.0%</b> зберігають стабільність праці.</p><details class=\"eco-table\"><summary>Котирування: Валюти</summary><table><thead><tr><th>Інструмент</th><th>Значення</th><th>За день</th><th>За 3 дні</th></tr></thead><tbody><tr><td>EUR/USD</td><td>1.078 USD</td><td><span class=\"down\">−0.41%</span></td><td>—</td></tr><tr><td>USD/CNY</td><td>6.671 CNY</td><td><span class=\"up\">+0.01%</span></td><td>—</td></tr><tr><td>Индекс доллара DXY</td><td>105.5 USD</td><td><span class=\"up\">+0.85%</span></td><td>—</td></tr></tbody></table></details><details class=\"eco-table\"><summary>Котирування: Ризик-апетит (волатильність)</summary><table><thead><tr><th>Інструмент</th><th>Значення</th><th>За день</th><th>За 3 дні</th></tr></thead><tbody><tr><td>VIX — индекс страха</td><td>23.28 USD</td><td><span class=\"up\">+0.09%</span></td><td>—</td></tr><tr><td>Золото ETF (GLD)</td><td>340.1 USD</td><td><span class=\"down\">−1.81%</span></td><td>—</td></tr></tbody></table></details><p class=\"eco-src\"><em>Дані: Yahoo Finance, за останнім закриттям.</em></p>",
+     "<h3>Європа</h3><p>Європейські фондові ринки закрили тиждень падінням. Індекс <b class=\"k\">STOXX Europe 600</b> втратив <b class=\"k\">-1.73%</b> і впав до <b class=\"k\">643.67</b> пункту, а німецький <b class=\"k\">DAX</b> просів на <b class=\"k\">-1.88%</b> до <b class=\"k\">25315.60</b> пункту. Майданчики тягли вниз слабкі дані з промисловості єврозони, де ціни виробників (PPI) тримаються на рівні <b class=\"k\">12.9%</b> річних, а випуск продукції раніше падав на <b class=\"k\">-1.5%</b>.</p><p>Єдина валюта ослабла через тиск регуляторів США та зростання індексу долара <b class=\"k\">DX-Y.NYB</b> до <b class=\"k\">105.53</b> пункту. Пара <b class=\"k\">EUR/USD</b> втратила за тиждень <b class=\"k\">-0.41%</b> і опустилася до <b class=\"k\">1.0778</b>. Листопадова інфляція HICP в єврозоні залишилася на позначці <b class=\"k\">3.7%</b>, заважаючи Європейському центральному банку пом'якшувати політику.</p><p>Компанії Європи жили великими угодами та статистикою роздробу, яка зросла всього на <b class=\"k\">0.1%</b> рік до року. Це свідчить про обережність покупців, які накопичують гроші на тлі невизначеності в економіці та політиці.</p><details class=\"eco-table\"><summary>Котирування: США</summary><table><thead><tr><th>Інструмент</th><th>Значення</th><th>За день</th><th>За 3 дні</th></tr></thead><tbody><tr><td>S&amp;P 500</td><td>7 097 USD</td><td><span class=\"down\">−1.74%</span></td><td>—</td></tr><tr><td>Nasdaq Composite</td><td>23 607 USD</td><td><span class=\"down\">−0.92%</span></td><td>—</td></tr><tr><td>Dow Jones</td><td>49 319 USD</td><td><span class=\"down\">−2.19%</span></td><td>—</td></tr><tr><td>Apple</td><td>340.5 USD</td><td><span class=\"down\">−2.57%</span></td><td>—</td></tr><tr><td>Microsoft</td><td>441.1 USD</td><td><span class=\"down\">−3.80%</span></td><td>—</td></tr><tr><td>Nvidia</td><td>126.4 USD</td><td><span class=\"down\">−3.40%</span></td><td>—</td></tr><tr><td>Russell 2000 — малый бизнес США (IWM)</td><td>265.5 USD</td><td><span class=\"down\">−2.19%</span></td><td>—</td></tr><tr><td>Финансовый сектор США (XLF)</td><td>54.645 USD</td><td><span class=\"down\">−2.85%</span></td><td>—</td></tr><tr><td>Энергетический сектор США (XLE)</td><td>59.18 USD</td><td><span class=\"down\">−5.30%</span></td><td>—</td></tr></tbody></table></details><p class=\"eco-src\"><em>Дані: Yahoo Finance, за останнім закриттям.</em></p>",
+     "<h3>Світ: США та Китай</h3><p>Американські біржі минулого тижня пережили серйозний розпродаж. Індекс <b class=\"k\">S&P 500</b> впав на <b class=\"k\">-1.74%</b> до <b class=\"k\">7096.98</b> пункту, а <b class=\"k\">Nasdaq Composite</b> втратив <b class=\"k\">-0.92%</b>. Найсильніше впали папери техногігантів: <b class=\"k\">Microsoft</b> просіла на <b class=\"k\">-3.8%</b>, а <b class=\"k\">Nvidia</b> здала на <b class=\"k\">-3.4%</b>. Прибутковість 10-річних держоблігацій США впала на <b class=\"k\">-2.54%</b> до <b class=\"k\">4.877%</b>, оскільки капітал ішов у захисні папери.</p><p>Сировинні ринки відзначилися обвалом нафти. Ф'ючерси на <b class=\"k\">Brent</b> впали за тиждень на <b class=\"k\">-7.31%</b> і закріпилися на рівні <b class=\"k\">83.32</b> долара за барель, а американська WTI подешевшала на <b class=\"k\">-5.49%</b> до <b class=\"k\">77.11</b> долара. Золото втратило <b class=\"k\">-1.29%</b> і коштувало <b class=\"k\">3735.8</b> долара за унцію.</p><p>Китай показав різну динаміку. Індекс <b class=\"k\">CSI 300</b> майже не змінився (<b class=\"k\">-0.11%</b>) на позначці 3989.75 пункту, але інтернет-компанії та техносектор відскочили вгору: індекс <b class=\"k\">KWEB</b> додав <b class=\"k\">+4.88%</b> на чутках про допомогу попиту від влади КНР.</p><details class=\"eco-table\"><summary>Котирування: Китай і Азія</summary><table><thead><tr><th>Інструмент</th><th>Значення</th><th>За день</th><th>За 3 дні</th></tr></thead><tbody><tr><td>CSI 300 (крупнейшие КНР)</td><td>3 990 CNY</td><td><span class=\"down\">−0.11%</span></td><td>—</td></tr><tr><td>Alibaba</td><td>87.833 USD</td><td><span class=\"up\">+1.61%</span></td><td>—</td></tr><tr><td>Китайский интернет-сектор (KWEB)</td><td>22.56 USD</td><td><span class=\"up\">+4.88%</span></td><td>—</td></tr><tr><td>Развивающиеся рынки (EEM)</td><td>57.33 USD</td><td><span class=\"down\">−1.21%</span></td><td>—</td></tr><tr><td>Shanghai Composite</td><td>3 653 CNY</td><td><span class=\"up\">+1.45%</span></td><td>—</td></tr><tr><td>Shenzhen Component</td><td>10 795 CNY</td><td><span class=\"up\">+1.85%</span></td><td>—</td></tr><tr><td>Hang Seng (Гонконг)</td><td>22 424 HKD</td><td><span class=\"up\">+0.32%</span></td><td>—</td></tr><tr><td>Nikkei 225 (Япония)</td><td>59 814 JPY</td><td><span class=\"up\">+0.32%</span></td><td>—</td></tr><tr><td>Tencent</td><td>349.4 HKD</td><td><span class=\"up\">+3.01%</span></td><td>—</td></tr></tbody></table></details><details class=\"eco-table\"><summary>Котирування: Метали</summary><table><thead><tr><th>Інструмент</th><th>Значення</th><th>За день</th><th>За 3 дні</th></tr></thead><tbody><tr><td>Золото, $/унция</td><td>3 736 USD</td><td><span class=\"down\">−1.29%</span></td><td>—</td></tr><tr><td>Серебро, $/унция</td><td>43.47 USD</td><td><span class=\"down\">−2.61%</span></td><td>—</td></tr><tr><td>Медь, $ (спрос/стройка)</td><td>5.456 USD</td><td><span class=\"down\">−0.24%</span></td><td>—</td></tr><tr><td>Платина, $</td><td>1 282 USD</td><td><span class=\"down\">−4.71%</span></td><td>—</td></tr><tr><td>Палладий, $ (автопром)</td><td>908.0 USD</td><td><span class=\"down\">−3.47%</span></td><td>—</td></tr></tbody></table></details><p class=\"eco-src\"><em>Дані: Yahoo Finance, за останнім закриттям.</em></p>",
+     "<h3>Ціни та життя</h3><p>Передсвятковий тиждень традиційно супроводжується сплеском торговельної активності, проте гаманці чеських громадян відчувають тиск зростаючих цін на базові товари та послуги. Передноворічні покупки в роздробі виросли на <b class=\"k\">10-15%</b>, проте покупці все частіше стикаються з прихованим зростанням цін та необхідністю економити. Згідно з даними аналітиків, частка чехів з високризисною заборгованістю зросла до <b class=\"k\">8%</b>, причому найбільш вразливою віковою групою стали громадяни від 36 до 44 років.</p><p>У побутовому сегменті триває перегляд регулярних платежів. У Празі з нового року тарифи на водопостачання та каналізацію виростуть на <b class=\"k\">4.2%</b>, досягнувши <b class=\"k\">163.81</b> крони за кубометр з урахуванням ПДВ. Національна залізнична компанія České dráhy підняла ціни на квитки на <b class=\"k\">2.1%</b>. На товарних ринках зафіксовано потужний сплеск цін на свинину (ф'ючерси <b class=\"k\">HE=F</b> підскочили на <b class=\"k\">+10.96%</b>), а також зростання котирувань газу Henry Hub на <b class=\"k\">+14.27%</b>, що створює довгострокові ризики для комунальних рахунків домогосподарств.</p><p>Ринок праці та соціальна сфера приносять змішані новини: з січня 2027 року мінімальна зарплата в Чехії виросте до <b class=\"k\">24 900 крон</b>, що дещо пом'якшить інфляційний удар. При цьому орендна плата у великих містах залишається на високому рівні - у центрі Праги офісні орендні ставки досягли <b class=\"k\">32 євро</b> за кв. метр, а регіони на кшталт Карловарського краю страждають від гострої нестачі доступного орендованого житла.</p><details class=\"eco-table\"><summary>Котирування: М'ясо</summary><table><thead><tr><th>Інструмент</th><th>Значення</th><th>За день</th><th>За 3 дні</th></tr></thead><tbody><tr><td>КРС (говядина)</td><td>218.2 USX</td><td><span class=\"down\">−0.42%</span></td><td>—</td></tr><tr><td>Свиньи (свинина)</td><td>60.25 USX</td><td><span class=\"up\">+10.96%</span></td><td>—</td></tr></tbody></table></details><p class=\"eco-src\"><em>Дані: Yahoo Finance, за останнім закриттям.</em></p>",
+     "<h3>Фінанси, кредити, іпотека та крипта</h3><p>Банківський ринок Чехії показав цікаві зрушення. На початку грудня середня ставка за іпотекою вперше за вісім місяців впала до <b class=\"k\">5.81%</b> річних завдяки крокам великих гравців, хоча житло все ще дороге. Банки борються за клієнта: Česká spořitelna підняла ставки за заощадженнями та дитячими рахунками до <b class=\"k\">4%</b>, а Air Bank встановила максимум на рівні <b class=\"k\">4%</b> за умови регулярних поповнень.</p><p>У чеський банкінг приходять технології. mBank першою у країні почала тестувати безконтактну оплату мікрочипом під шкірою, а ČSOB і Moneta підключили миттєві платежі SEPA в євро для зручних переказів за кордон.</p><p>Криптовалюти пережили сильне зростання. Флагман ринку <b class=\"k\">Bitcoin (BTC)</b> підскочив на <b class=\"k\">+8.5%</b> до <b class=\"k\">46 675.51</b> доларів, а <b class=\"k\">Ethereum (ETH)</b> додав <b class=\"k\">+8.23%</b> і досяг <b class=\"k\">1437.21</b> долара. Крипта знову стала барометром ризику, попри те, що компанія GameStop вийшла з біткоїн-активів.</p><details class=\"eco-table\"><summary>Котирування: Криптовалюти</summary><table><thead><tr><th>Інструмент</th><th>Значення</th><th>За день</th><th>За 3 дні</th></tr></thead><tbody><tr><td>Bitcoin</td><td>46 676 USD</td><td><span class=\"up\">+8.50%</span></td><td>—</td></tr><tr><td>Ethereum</td><td>1 437 USD</td><td><span class=\"up\">+8.23%</span></td><td>—</td></tr></tbody></table></details><p class=\"eco-src\"><em>Дані: Yahoo Finance, за останнім закриттям.</em></p>",
+     "<h3>Динаміка тижня: що змінилося</h3><p>Головною зміною минулого тижня став розворот на ринку енергоносіїв та товарних ф'ючерсів. Якщо на початку тижня оптова електроенергія в Чехії демонструвала різкі стрибки, то до кінця періоду біржові котирування скоригувалися вниз. Нафтовий ринок пережив найсильніше за останній час падіння: марка Brent втратила понад <b class=\"k\">7%</b> за тиждень, що знижує тиск на імпортерів палива і потенційно несе позитивні новини для автомобілістів на заправках.</p><p>На валютному фронті чеська крона продовжила перебувати під помірним тиском, утримуючись вище за позначку <b class=\"k\">24.47</b> за євро. Зростання індексу долара <b class=\"k\">DXY</b> до <b class=\"k\">105.53</b> пункту відображає глобальне зміцнення американської валюти, через що сировинні товари, номіновані в доларах, дорожчають для європейських покупців незалежно від локальної інфляції.</p><p>На фондових ринках посилилася дивергенція між американськими технологічними гігантами, які страждають від фіксації прибутку, та захисними секторами. У Чехії інвестори відіграють корпоративні звітності та новини про підготовлювані зміни податкового законодавства, включаючи повернення EET та коригування соціальних лімітів, що змушує бізнес перебудовувати фінансові моделі на наступний рік.</p>",
+     "<h3>Прогноз на наступний тиждень</h3><p>У базовому сценарії на наступний тиждень очікується консолідація чеської крони в діапазоні <b class=\"k\">24.40-24.55</b> за євро та бічний рух Празької біржі на тлі святкового затишшя. Європейські та американські майданчики, ймовірно, продовжать помірну волатильність без різких спрямованих трендів, оскільки великі інвестори починають закривати позиції перед католицьким Різдвом.</p><p>Альтернативний сценарій (імовірність 30%): якщо макростатистика із США або зони євро вкаже на стійкішу інфляцію, світові ринки можуть зіткнутися з другою хвилею розпродажів у ризикових активах та акціях. Ризики для чеської економіки як і раніше пов'язані з високою вартістю запозичень і можливим подорожчанням продовольства та комунальних послуг.</p><ul><li><b class=\"k\">Уважно стежте за витратами:</b> перед святами плануйте бюджет на подарунки та продукти з урахуванням зростання цін на свинину та базовий роздріб.</li><li><b class=\"k\">Вивчіть умови вкладів:</b> банки пропонують прибутковість до 4% на заощадженнях - перевірте, чи виконуєте ви умови для отримання максимальної ставки.</li><li><b class=\"k\">Контролюйте боргове навантаження:</b> при оформленні кредитів або іпотеки тверезо оцінюйте бюджет, враховуючи зростання обов'язкових платежів і тарифів ЖКГ з нового року.</li><li><b class=\"k\">Обережніше з криптою та акціями:</b> висока волатильність біткоїна та глобальних індексів вимагає жорсткого дотримання ризик-менеджменту.</li></ul><p>Матеріал має інформаційний характер і не є інвестиційною рекомендацією.</p>"
+    ],
+    "faq": [],
+    "impact": ""
+   },
+   "rank": 80.0
+  },
   {
    "id": "n10293",
    "slug": "minzdrav-prodlil-rabotu-roddoma-v-khebe-eshche-na-odin-god",
@@ -15,8 +71,8 @@
    ],
    "published_at": "2026-12-12T09:39:28.411696+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "21 минуту назад",
+    "uk": "21 хвилину тому"
    },
    "date": {
     "ru": "12 декабря 2026, 09:39",
@@ -191,8 +247,8 @@
    ],
    "published_at": "2026-12-12T09:39:28.411696+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "21 минуту назад",
+    "uk": "21 хвилину тому"
    },
    "date": {
     "ru": "12 декабря 2026, 09:39",
@@ -365,8 +421,8 @@
    ],
    "published_at": "2026-12-12T08:42:08.197554+01:00",
    "time": {
-    "ru": "57 минут назад",
-    "uk": "57 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "12 декабря 2026, 08:42",
@@ -466,8 +522,8 @@
    ],
    "published_at": "2026-12-12T08:42:08.197554+01:00",
    "time": {
-    "ru": "57 минут назад",
-    "uk": "57 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "12 декабря 2026, 08:42",
@@ -557,8 +613,8 @@
    ],
    "published_at": "2026-12-12T08:42:08.197554+01:00",
    "time": {
-    "ru": "57 минут назад",
-    "uk": "57 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "12 декабря 2026, 08:42",
@@ -943,7 +999,7 @@
     ],
     "impact": "Glojure позволяет разработчикам более эффективно интегрировать функциональность языка Clojure в проекты на Go, значительно расширяя их возможности."
    },
-   "rank": 69.85,
+   "rank": 69.484,
    "video": {
     "kind": "iframe",
     "url": "https://www.youtube-nocookie.com/embed/Nw8aN-nrdEk"
@@ -1028,7 +1084,7 @@
     ],
     "impact": ""
    },
-   "rank": 124.731,
+   "rank": 124.078,
    "sources": [
     {
      "domain": "denik.cz",
@@ -1139,7 +1195,7 @@
     "faq": [],
     "impact": "GameStop завершила свою инвестиционную стратегию с биткоинами, что может повлиять на доверие инвесторов к криптовалютам. Будущие инвестиционные решения компании будут сосредоточены на других направлениях, таких как технологии."
    },
-   "rank": 113.755,
+   "rank": 113.159,
    "sources": [
     {
      "domain": "kryptonovinky.cz",
@@ -1270,7 +1326,7 @@
      "body_sha256": "99fe99a295efe9b1093e8419baebee278caae49e63b6529db6df8f24940d19fc"
     }
    },
-   "rank": 89.948,
+   "rank": 89.468,
    "sources": [
     {
      "domain": "aktualnizpravy.cz",
@@ -1294,8 +1350,8 @@
    ],
    "published_at": "2026-12-12T02:55:40.534559+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "12 декабря 2026, 02:55",
@@ -1390,7 +1446,7 @@
     ],
     "impact": "Новость касается корпоративных стандартов крупных технологических компаний и демонстрирует жесткую политику в отношении конфликта интересов на руководящих должностях."
    },
-   "rank": 94.612
+   "rank": 94.089
   },
   {
    "id": "n10281",
@@ -1532,7 +1588,7 @@
      "body_sha256": "ed2ba71aa3483e6000f44e9a8e532edbbf84ae78af19d49955de0869bb06fcd6"
     }
    },
-   "rank": 97.099,
+   "rank": 96.555,
    "sources": [
     {
      "domain": "jihlavsky.denik.cz",
@@ -1698,7 +1754,7 @@
      "body_sha256": "ed5808dd9f5da665f5c2452f9324d4f2d0e52549f1f2040bb4481130e2f2a302"
     }
    },
-   "rank": 84.028,
+   "rank": 83.558,
    "video": {
     "kind": "iframe",
     "url": "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F29081711974861624%2F&show_text=false&width=267&t=0"
@@ -1846,7 +1902,7 @@
      "body_sha256": "d44b9960648ae7930df788ad5be052fb71484f92ff41a233d72fee2c00c05c46"
     }
    },
-   "rank": 74.691,
+   "rank": 74.273,
    "sources": [
     {
      "domain": "novinky.cz",
@@ -2106,7 +2162,7 @@
      "body_sha256": "3955d56b834bf246d58a7f0f168ac454419a4bceaaaeccc2cb3d8174a4b2aec2"
     }
    },
-   "rank": 98.032,
+   "rank": 97.484,
    "image_url": "https://img.24n.cz/p/2026/12/detskii-sad-pshtrossovy-zakrylsia-v-prage-1-iz-za-vspyshki-b-7316b957d40a704e.webp",
    "image_w": 750,
    "image_h": 300
@@ -2123,8 +2179,8 @@
    ],
    "published_at": "2026-12-12T00:41:02.484728+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "12 декабря 2026, 00:41",
@@ -2280,7 +2336,7 @@
      "body_sha256": "86f220261c3304e6b209589b006aef41bb3f864441b035f9819722d29e9225ac"
     }
    },
-   "rank": 100.508,
+   "rank": 99.933,
    "sources": [
     {
      "domain": "sokolovsky.denik.cz",
@@ -2467,7 +2523,7 @@
      "body_sha256": "23eba7bada8a695b8a4d8e2c8d90e5d406f3d05377a163e0bffd7923f5b21d4b"
     }
    },
-   "rank": 39.72,
+   "rank": 39.484,
    "image_url": "https://img.24n.cz/p/2026/12/istorik-vypustil-knigu-o-135-godakh-prazhskogo-vystavishte-4b26e6e5dd5a30fa.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/istorik-vypustil-knigu-o-135-godakh-prazhskogo-vystavishte-fc74987a0457656f.webp",
@@ -2703,7 +2759,7 @@
      "body_sha256": "88e7f345514bfea9dbba30d98f1430fcc6d4546b420f1d2149905c56b5095f96"
     }
    },
-   "rank": 97.092,
+   "rank": 96.518,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -2741,8 +2797,8 @@
    ],
    "published_at": "2026-12-11T21:00:26.467293+01:00",
    "time": {
-    "ru": "12 часов назад",
-    "uk": "12 годин тому"
+    "ru": "13 часов назад",
+    "uk": "13 годин тому"
    },
    "date": {
     "ru": "11 декабря 2026, 21:00",
@@ -2780,7 +2836,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 72.29
+   "rank": 71.852
   },
   {
    "id": "n10273",
@@ -2794,8 +2850,8 @@
    ],
    "published_at": "2026-12-11T19:41:01.097480+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "11 декабря 2026, 19:41",
@@ -2937,7 +2993,7 @@
      "body_sha256": "4d1fe837419e1e61ab6004b4f3efefbaf4c4108e4e9579261af9a45baced60a0"
     }
    },
-   "rank": 67.318,
+   "rank": 66.9,
    "sources": [
     {
      "domain": "strednicechy.rozhlas.cz",
@@ -3133,7 +3189,7 @@
      "body_sha256": "31e29d007243387dcbc66de6df9ef432ca606c65515a990abc0ad1dfe32d2bbf"
     }
    },
-   "rank": 79.273,
+   "rank": 78.777,
    "sources": [
     {
      "domain": "novinky.cz",
@@ -3311,7 +3367,7 @@
      "body_sha256": "1daa5f181a206ab341d52031dbf134e1fcd38feb86a897ca90fbb24e4d05ac5b"
     }
    },
-   "rank": 111.53,
+   "rank": 110.824,
    "sources": [
     {
      "domain": "brnensky.denik.cz",
@@ -3394,7 +3450,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 67.706,
+   "rank": 67.278,
    "forecast": true
   },
   {
@@ -3409,8 +3465,8 @@
    ],
    "published_at": "2026-12-11T18:01:04.648252+01:00",
    "time": {
-    "ru": "15 часов назад",
-    "uk": "15 годин тому"
+    "ru": "16 часов назад",
+    "uk": "16 годин тому"
    },
    "date": {
     "ru": "11 декабря 2026, 18:01",
@@ -3754,7 +3810,7 @@
      ]
     }
    },
-   "rank": 94.003,
+   "rank": 93.402,
    "thread": {
     "slug": "kritika-ministra-oborony-zuny",
     "title": {
@@ -3819,8 +3875,8 @@
    ],
    "published_at": "2026-12-11T18:01:04.648252+01:00",
    "time": {
-    "ru": "15 часов назад",
-    "uk": "15 годин тому"
+    "ru": "16 часов назад",
+    "uk": "16 годин тому"
    },
    "date": {
     "ru": "11 декабря 2026, 18:01",
@@ -4087,7 +4143,7 @@
      ]
     }
    },
-   "rank": 94.003,
+   "rank": 93.402,
    "sources": [
     {
      "domain": "seznamzpravy.cz",
@@ -4511,7 +4567,7 @@
      ]
     }
    },
-   "rank": 113.509,
+   "rank": 112.777,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -4862,7 +4918,7 @@
      ]
     }
    },
-   "rank": 101.347,
+   "rank": 100.694,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -4928,8 +4984,8 @@
    ],
    "published_at": "2026-12-11T16:58:29.707056+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "11 декабря 2026, 16:58",
@@ -5113,7 +5169,7 @@
      "also": []
     }
    },
-   "rank": 95.48,
+   "rank": 94.858,
    "sources": [
     {
      "domain": "nasregion.cz",
@@ -5149,8 +5205,8 @@
    ],
    "published_at": "2026-12-11T16:58:29.707056+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "11 декабря 2026, 16:58",
@@ -5506,7 +5562,7 @@
      ]
     }
    },
-   "rank": 92.271,
+   "rank": 91.67,
    "thread": {
     "slug": "gololeditsa-i-ledianoi-dozhd-v-chekhii",
     "title": {
@@ -6078,7 +6134,7 @@
      "also": []
     }
    },
-   "rank": 99.414,
+   "rank": 98.761,
    "thread": {
     "slug": "spory-vokrug-novogo-opredeleniia-zavisimoi-raboty",
     "title": {
@@ -6187,8 +6243,8 @@
    ],
    "published_at": "2026-12-11T15:52:36.189588+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "11 декабря 2026, 15:52",
@@ -6420,7 +6476,7 @@
      ]
     }
    },
-   "rank": 70.784,
+   "rank": 70.314,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -6462,8 +6518,8 @@
    ],
    "published_at": "2026-12-11T14:47:12.565207+01:00",
    "time": {
-    "ru": "18 часов назад",
-    "uk": "18 годин тому"
+    "ru": "19 часов назад",
+    "uk": "19 годин тому"
    },
    "date": {
     "ru": "11 декабря 2026, 14:47",
@@ -6745,7 +6801,7 @@
      ]
     }
    },
-   "rank": 77.846,
+   "rank": 77.318,
    "story": [
     {
      "slug": "dostavka-pervykh-boevykh-mashin-pekhoty-cv90-v-chekhiiu-otkladyvaetsia",
@@ -7072,7 +7128,7 @@
      "also": []
     }
    },
-   "rank": 85.492,
+   "rank": 84.906,
    "sources": [
     {
      "domain": "iliberecko.cz",
@@ -7366,7 +7422,7 @@
      "also": []
     }
    },
-   "rank": 93.125,
+   "rank": 92.487,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -7393,8 +7449,8 @@
    ],
    "published_at": "2026-12-11T13:41:03.477644+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "11 декабря 2026, 13:41",
@@ -7760,7 +7816,7 @@
      ]
     }
    },
-   "rank": 60.386,
+   "rank": 59.968,
    "thread": {
     "slug": "alza-vozobnovila-vydachu-retsepturnykh-lekarstv",
     "title": {
@@ -7817,8 +7873,8 @@
    ],
    "published_at": "2026-12-11T13:41:03.477644+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "11 декабря 2026, 13:41",
@@ -8006,7 +8062,7 @@
      "body_sha256": "7dc9277cebc8961cfe98b016fdbd092b9f4de02c630560927a5e04a3969460ca"
     }
    },
-   "rank": 64.16
+   "rank": 63.716
   },
   {
    "id": "n10256",
@@ -8286,7 +8342,7 @@
      ]
     }
    },
-   "rank": 92.619,
+   "rank": 91.971,
    "thread": {
     "slug": "kritika-ministra-oborony-zuny",
     "title": {
@@ -8596,7 +8652,7 @@
      ]
     }
    },
-   "rank": 66.557,
+   "rank": 66.087,
    "official_url": "https://policie.gov.cz/vysocina-kraj/muz-dojezdil-policiste-mu-zajistili-vozidlo",
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-konfiskovala-sportkar-u-85-letnei-zhenshchiny-za-e-22b14d0bc7e396f8.webp",
    "image_w": 750,
@@ -8613,8 +8669,8 @@
    ],
    "published_at": "2026-12-11T11:00:39.491828+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "11 декабря 2026, 11:00",
@@ -8680,7 +8736,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 57.297,
+   "rank": 56.879,
    "leisure": true
   },
   {
@@ -8695,8 +8751,8 @@
    ],
    "published_at": "2026-12-11T10:58:31.994265+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "11 декабря 2026, 10:58",
@@ -8968,7 +9024,7 @@
      ]
     }
    },
-   "rank": 67.276,
+   "rank": 66.784,
    "story": [
     {
      "slug": "ceska-sporitelna-zapuskaet-level-up-kak-poluchit-do-5-2-godovykh-po-vk",
@@ -9272,7 +9328,7 @@
      ]
     }
    },
-   "rank": 70.846,
+   "rank": 70.324,
    "image_url": "https://img.24n.cz/p/2026/12/startap-lakmoos-peredal-biznes-ai-agentam-i-ostalsia-bez-sot-792f74a3bf08b0d1.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -9517,7 +9573,7 @@
      ]
     }
    },
-   "rank": 65.802,
+   "rank": 65.305,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-pragi-ishchet-velosipedista-obrugavshego-sbitogo-m-cd53bd51e868bb41.webp",
    "image_w": 1366,
    "image_h": 768
@@ -9676,7 +9732,7 @@
      "body_sha256": "0aa3df9abe576878882f37def9a7fcd2e18e358f8d524b47cb22ce5db6bb35bd"
     }
    },
-   "rank": 81.551,
+   "rank": 80.929,
    "sources": [
     {
      "domain": "domaci.hn.cz",
@@ -10013,7 +10069,7 @@
      ]
     }
    },
-   "rank": 71.166
+   "rank": 70.617
   },
   {
    "id": "n10248",
@@ -10231,7 +10287,7 @@
      "body_sha256": "a920b7183d475cd005f962232fccbc34fa3a303e27327b129c9c696cc1963f1b"
     }
    },
-   "rank": 72.992,
+   "rank": 72.423,
    "sources": [
     {
      "domain": "euro.cz",
@@ -10650,7 +10706,7 @@
      ]
     }
    },
-   "rank": 61.608,
+   "rank": 61.128,
    "sources": [
     {
      "domain": "daily-ninja.com",
@@ -10919,7 +10975,7 @@
      ]
     }
    },
-   "rank": 60.269,
+   "rank": 59.799,
    "sources": [
     {
      "domain": "sport.aktualne.cz",
@@ -11213,7 +11269,7 @@
      "body_sha256": "0b3e9337319cb4526fa7d2a1a42fbb4c8354f606682c97e15dd1380e44314c12"
     }
    },
-   "rank": 62.049,
+   "rank": 61.552,
    "image_url": "https://img.24n.cz/p/2026/12/pravitelstvo-otmenilo-ochistku-vrbetitse-boepripasy-uberet-p-38df75145acde35b.webp",
    "image_w": 620,
    "image_h": 349
@@ -11444,7 +11500,7 @@
      ]
     }
    },
-   "rank": 76.872,
+   "rank": 76.25,
    "sources": [
     {
      "domain": "praha6.cz",
@@ -11697,7 +11753,7 @@
      ]
     }
    },
-   "rank": 64.598,
+   "rank": 64.076,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-chekhii-zafiksirovala-rost-romanticheskikh-moshenn-568c170929c3317f.webp",
    "image_w": 1200,
    "image_h": 660
@@ -11935,7 +11991,7 @@
      ]
     }
    },
-   "rank": 76.872,
+   "rank": 76.25,
    "sources": [
     {
      "domain": "praha22.cz",
@@ -12240,7 +12296,7 @@
      ]
     }
    },
-   "rank": 73.326,
+   "rank": 72.725,
    "thread": {
     "slug": "salmonella-v-importnom-miase-ptitsy",
     "title": {
@@ -12460,7 +12516,7 @@
      "body_sha256": "cffe668f72b8fdf3ef6c65ade71938b22687a11b38e790fb88e49d44a72931e4"
     }
    },
-   "rank": 52.767,
+   "rank": 52.312,
    "sources": [
     {
      "domain": "newsagentdata.com",
@@ -12775,7 +12831,7 @@
      ]
     }
    },
-   "rank": 68.792,
+   "rank": 68.191,
    "story": [
     {
      "slug": "cohere-kupila-prazhskii-startap-aisle-za-7-6-mlrd-kron",
@@ -13135,7 +13191,7 @@
      ]
     }
    },
-   "rank": 47.257,
+   "rank": 46.844,
    "thread": {
     "slug": "sparta-bez-trenera-pered-matchem-s-alkmaarom",
     "title": {
@@ -13505,7 +13561,7 @@
      ]
     }
    },
-   "rank": 55.305,
+   "rank": 54.809,
    "story": [
     {
      "slug": "derevia-upali-na-puti-v-chekhii-iz-za-silnogo-vetra",
@@ -13754,7 +13810,7 @@
      ]
     }
    },
-   "rank": 34.93,
+   "rank": 34.616,
    "image_url": "https://img.24n.cz/p/2026/12/v-parke-dlazhdenka-v-libeni-otkryli-dereviannyi-zamok-i-ekot-79205fac4b998806.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/v-parke-dlazhdenka-v-libeni-otkryli-dereviannyi-zamok-i-ekot-30060a76a25718a5.webp"
@@ -14044,7 +14100,7 @@
      ]
     }
    },
-   "rank": 60.545,
+   "rank": 60.001,
    "sources": [
     {
      "domain": "english.radio.cz",
@@ -14233,7 +14289,7 @@
      "body_sha256": "ebfb06e183e972fbb27d9fe487045c09ec3a368a161678f915a473094aa4984c"
     }
    },
-   "rank": 55.722,
+   "rank": 55.215,
    "sources": [
     {
      "domain": "prazsky.denik.cz",
@@ -14605,7 +14661,7 @@
      ]
     }
    },
-   "rank": 57.045,
+   "rank": 56.512,
    "sources": [
     {
      "domain": "seznamzpravy.cz",
@@ -14858,7 +14914,7 @@
      ]
     }
    },
-   "rank": 50.011,
+   "rank": 49.53,
    "sources": [
     {
      "domain": "pragueexaminer.com",
@@ -15124,7 +15180,7 @@
      ]
     }
    },
-   "rank": 64.283,
+   "rank": 63.656,
    "sources": [
     {
      "domain": "mocr.mo.gov.cz",
@@ -15473,7 +15529,7 @@
      "body_sha256": "48e4576fd2b46cced0ba7d666f7d95a44452d164a78c15cef451899560933465"
     }
    },
-   "rank": 37.888
+   "rank": 37.779
   },
   {
    "id": "n10229",
@@ -15903,7 +15959,7 @@
      ]
     }
    },
-   "rank": 60.669,
+   "rank": 60.068,
    "thread": {
     "slug": "gololeditsa-i-ledianoi-dozhd-v-chekhii",
     "title": {
@@ -16180,7 +16236,7 @@
      "body_sha256": "e9f7221753155a9a00dc5fcd795fc60bf2e7a95f6a5863abbc72dca95631e643"
     }
    },
-   "rank": 59.782,
+   "rank": 59.181,
    "sources": [
     {
      "domain": "ekolist.cz",
@@ -16293,7 +16349,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 43.185
+   "rank": 42.746
   },
   {
    "id": "n10226",
@@ -16580,7 +16636,7 @@
      ]
     }
    },
-   "rank": 48.623,
+   "rank": 48.127,
    "thread": {
     "slug": "konflikt-vokrug-lektsii-tureka-v-vse",
     "title": {
@@ -16845,7 +16901,7 @@
      ]
     }
    },
-   "rank": 60.907,
+   "rank": 60.285,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -17065,7 +17121,7 @@
      "body_sha256": "7d1fafeacec26ae0d9e9b9b0e4dfe664e53074fd599008a3620187270a2a6a73"
     }
    },
-   "rank": 47.088,
+   "rank": 46.607,
    "sources": [
     {
      "domain": "praguedaily.news",
@@ -17334,7 +17390,7 @@
      ]
     }
    },
-   "rank": 69.096,
+   "rank": 68.391,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -17632,7 +17688,7 @@
      "also": []
     }
    },
-   "rank": 46.326,
+   "rank": 45.846,
    "story": [
     {
      "slug": "razrabotchik-tomash-vypustil-kompaktnyi-distributiv-slax-2026-12",
@@ -17845,7 +17901,7 @@
      "body_sha256": "880fdc42a01cdf652bb8a409ebb8d2bfd3e58f42be5ed509f54b45fa64ca7749"
     }
    },
-   "rank": 47.132,
+   "rank": 46.635,
    "image_url": "https://img.24n.cz/p/2026/12/v-desiati-roddomakh-chekhii-ishchut-materei-iz-grupp-riska-50e6aff75dfca441.webp",
    "image_w": 1366,
    "image_h": 768
@@ -18115,7 +18171,7 @@
      "also": []
     }
    },
-   "rank": 58.084,
+   "rank": 57.462,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -18322,7 +18378,7 @@
      "body_sha256": "d9be3a77e95345e31bbb7719451dad9c716d926fbf993dab4cb4a91b3ade1d46"
     }
    },
-   "rank": 45.217,
+   "rank": 44.726,
    "sources": [
     {
      "domain": "zpravy.aktualne.cz",
@@ -18570,7 +18626,7 @@
      ]
     }
    },
-   "rank": 60.129,
+   "rank": 59.476,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -18897,7 +18953,7 @@
      "also": []
     }
    },
-   "rank": 57.724,
+   "rank": 57.097,
    "story": [
     {
      "slug": "v-ssha-umer-iosef-mashin-poslednii-iz-gruppy-prorvavsheisia-na-zapad",
@@ -19042,7 +19098,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 39.226,
+   "rank": 38.797,
    "forecast": true
   },
   {
@@ -19368,7 +19424,7 @@
      ]
     }
    },
-   "rank": 48.622,
+   "rank": 48.079,
    "thread": {
     "slug": "sboi-i-migratsiia-v-bankakh-creditas-i-raiffeisenbank",
     "title": {
@@ -19786,7 +19842,7 @@
      ]
     }
    },
-   "rank": 37.402,
+   "rank": 36.984,
    "image_url": "https://img.24n.cz/p/2026/12/csob-zapustil-besplatnuiu-otsenku-nedvizhimosti-za-sekundy-e65c83cfe4807c14.webp",
    "image_w": 1200,
    "image_h": 660
@@ -20033,7 +20089,7 @@
      ]
     }
    },
-   "rank": 40.66,
+   "rank": 40.189,
    "image_url": "https://img.24n.cz/p/2026/12/tramvai-v-prage-v-piat-raz-chashche-stali-kalechit-peshekhod-144f87c2b6de5e5b.webp",
    "image_w": 750,
    "image_h": 300
@@ -20271,7 +20327,7 @@
      "also": []
     }
    },
-   "rank": 38.621,
+   "rank": 38.166,
    "sources": [
     {
      "domain": "media24.cz",
@@ -20569,7 +20625,7 @@
      ]
     }
    },
-   "rank": 36.401,
+   "rank": 35.973,
    "sources": [
     {
      "domain": "daily-ninja.com",
@@ -20819,7 +20875,7 @@
      ]
     }
    },
-   "rank": 45.68,
+   "rank": 45.132,
    "image_url": "https://img.24n.cz/p/2026/12/bonusy-sotrudnikov-prazhskogo-aeroporta-upadut-do-70-oklada-f48bc7ce0ff765a6.webp",
    "image_w": 1200,
    "image_h": 675
@@ -21150,7 +21206,7 @@
      ]
     }
    },
-   "rank": 40.752,
+   "rank": 40.256,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -21467,7 +21523,7 @@
      ]
     }
    },
-   "rank": 50.189,
+   "rank": 49.578,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -21690,7 +21746,7 @@
      "body_sha256": "af47553196416a217c01e5d802260312d2dcf08c451ed76362ceb50c7b659352"
     }
    },
-   "rank": 35.175,
+   "rank": 34.747,
    "sources": [
     {
      "domain": "e15.cz",
@@ -21990,7 +22046,7 @@
      ]
     }
    },
-   "rank": 39.221,
+   "rank": 38.725,
    "story": [
     {
      "slug": "oplata-s-pomoshchiu-chipa-na-nogte-novaia-tekhnologiia-ot-banka",
@@ -22273,7 +22329,7 @@
      ]
     }
    },
-   "rank": 39.221,
+   "rank": 38.725,
    "image_url": "https://img.24n.cz/p/2026/12/veterinary-ne-pustili-v-es-kitaiskie-lakomstva-dlia-zhivotny-f4c7d5b61338e0cc.webp",
    "image_w": 1366,
    "image_h": 768
@@ -22484,7 +22540,7 @@
      "body_sha256": "4195045ed88455476a72d670f2073e2a43c47f935d8d1d6ed11adf83798c82a1"
     }
    },
-   "rank": 32.4,
+   "rank": 31.982,
    "sources": [
     {
      "domain": "i60.cz",
@@ -22857,7 +22913,7 @@
      ]
     }
    },
-   "rank": 40.988,
+   "rank": 40.44,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -23199,7 +23255,7 @@
      ]
     }
    },
-   "rank": 37.865,
+   "rank": 37.358,
    "story": [
     {
      "slug": "detskii-psikhiatr-v-olomoutskom-krae-zaniat-na-polgoda-vpered",
@@ -23424,7 +23480,7 @@
      ]
     }
    },
-   "rank": 29.277,
+   "rank": 28.885,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -23845,7 +23901,7 @@
      "also": []
     }
    },
-   "rank": 37.865,
+   "rank": 37.358,
    "thread": {
     "slug": "mgnovennye-sepa-perevody-v-cheshskikh-bankakh",
     "title": {
@@ -24216,7 +24272,7 @@
      ]
     }
    },
-   "rank": 44.892,
+   "rank": 44.291,
    "thread": {
     "slug": "korruptsionnyi-skandal-v-bolnitse-motol",
     "title": {
@@ -24397,7 +24453,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 33.804
+   "rank": 33.344
   },
   {
    "id": "n10197",
@@ -24626,7 +24682,7 @@
      ]
     }
    },
-   "rank": 38.227,
+   "rank": 37.705,
    "story": [
     {
      "slug": "praga-ustanovit-edinye-pravila-uborki-u-ostanovok-obshchestvennogo-tra",
@@ -24817,7 +24873,7 @@
      "body_sha256": "bb459a425aeac626b520c116347b057508523edcc15ea3d6920c7ba320889928"
     }
    },
-   "rank": 49.696,
+   "rank": 49.016,
    "sources": [
     {
      "domain": "newstream.cz",
@@ -25130,7 +25186,7 @@
      "body_sha256": "3ce4e65c7fd6ce484ffc9255767f4c5a2ad060963d039eb39f33cbc0115e2476"
     }
    },
-   "rank": 30.582,
+   "rank": 30.164,
    "image_url": "https://img.24n.cz/p/2026/12/v-polshe-vzroslye-ustroili-davku-za-mashinkami-hot-wheels-b1bd9bf246700eed.webp",
    "image_w": 1200,
    "image_h": 660
@@ -25537,7 +25593,7 @@
      ]
     }
    },
-   "rank": 29.949
+   "rank": 29.531
   },
   {
    "id": "n10193",
@@ -25775,7 +25831,7 @@
      ]
     }
    },
-   "rank": 49.518,
+   "rank": 48.812,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -26108,7 +26164,7 @@
      ]
     }
    },
-   "rank": 23.966,
+   "rank": 23.616,
    "sources": [
     {
      "domain": "novinykraje.cz",
@@ -26489,7 +26545,7 @@
      ]
     }
    },
-   "rank": 40.063,
+   "rank": 39.478,
    "thread": {
     "slug": "metro-d-i-biudzhet-pragi",
     "title": {
@@ -82480,169 +82536,6 @@
    "image_url": "https://img.24n.cz/p/2026/12/praga-6-provedet-piat-besplatnykh-vstrech-s-mikolashem-5-i-6-b7d7eadb0af308ad.webp",
    "image_w": 750,
    "image_h": 300
-  },
-  {
-   "id": "n9992",
-   "slug": "pervye-lyzhniki-vyshli-na-sneg-na-kurortakh-pod-pragoi",
-   "source": "prazsky.denik.cz",
-   "original_url": "https://prazsky.denik.cz/zpravy-region/skiarealy-na-pribramsku-i-u-prahy-slavi-vydareny-vikend-plny-lyzaru-a-snehu/?utm_source=rss&utm_medium=feed-vse&utm_campaign=prazsky.denik.cz&utm_content=zpravy-region",
-   "top": false,
-   "tags": [
-    "dosug",
-    "praha",
-    "cesko"
-   ],
-   "published_at": "2026-12-06T18:53:26.914774+01:00",
-   "time": {
-    "ru": "5 дней назад",
-    "uk": "5 днів тому"
-   },
-   "date": {
-    "ru": "6 декабря 2026, 18:53",
-    "uk": "6 грудня 2026, 18:53"
-   },
-   "ru": {
-    "title": "Первые лыжники вышли на снег на курортах под Прагой",
-    "lede": "Горнолыжные курорты в регионах Пршибрамско и около Праги подвели итоги успешных выходных. Морозная погода и обилие снега привлекли первых любителей зимнего спорта.",
-    "meta_description": "Горнолыжные курорты в регионах Příbramsko и около Праги успешно открыли сезон. Читайте об условиях на склонах и посещаемости.",
-    "paras": [
-     "<p>Минувшие выходные порадовали любителей зимнего отдыха в регионах Пршибрамско и в окрестностях Праги. Морозы помогли горнолыжным курортам принять первых гостей.</p>",
-     "<h3>Итоги выходных на Монинец</h3>",
-     "<p>Популярный ареал Монинец около Седлец-Прчице в районе Пршибрамско за выходные дни посетили от 500 до 600 человек. Оператор Ярослав Крейчи сообщил, что гостей было меньше, чем год назад в тот же период.</p>",
-     "<blockquote>На склонах лежит около 100 сантиметров снега. Это красота.</blockquote>",
-     "<p>Так охарактеризовал состояние трасс оператор Ярослава Крейчи.</p>",
-     "<h3>Старт сезона в Квасейовице и на Шибенични врх</h3>",
-     "<p>В горнолыжном ареале в селе Квасейовице на Пршибрамско катание стартовало в субботу. Как сообщил оператор Петра Кроужила, в воскресенье на курорт приехало больше людей, чем в первый день выходных. В субботу людей пришло меньше, потому что во многих местах еще праздновали День Микулаша. В лыжной части этого ареала сформировался снежный покров толщиной около 70 сантиметров.</p>",
-     "<p>Сезон в субботу открылся и на склонах ареала Шибенични врх возле Мниховице под Праги. Здесь, по данным оператора Яна Зенкла, слой снега составляет от 65 до 70 сантиметров.</p>",
-     "<blockquote>Посещаемость была хорошей, условия были отличными.</blockquote>",
-     "<p>Так оценил первый уик-энд оператор Яна Зенкла.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Сколько снега на курорте Monínec?",
-      "a": "На склонах курорта Monínec лежит около 100 сантиметров снега."
-     },
-     {
-      "q": "Когда открылся сезон на Šibeniční vrch и в Kvasejovice?",
-      "a": "Сезон на этих курортах начался в субботу."
-     },
-     {
-      "q": "Сколько людей посетило Monínec за выходные?",
-      "a": "Курорт Monínec за выходные посетили от 500 до 600 человек."
-     }
-    ],
-    "impact": "Любители зимнего спорта могут планировать поездки на популярные курорты недалеко от столицы, где уже сформировался устойчивый снежный покров толщиной от 65 до 100 сантиметров.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Горнолыжный ареал Монинец за выходные дни посетили от 500 до 600 человек.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "В горнолыжном ареале в селе Квасейовице катание стартовало в субботу, а в воскресенье на курорт приехало больше людей, чем в первый день выходных.",
-       "target": {
-        "block": 7,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Сезон в субботу открылся на склонах ареала Шибенични врх возле Мниховице под Праги.",
-       "target": {
-        "block": 8,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [
-      {
-       "term": "Седлец-Прчице",
-       "definition": "Город в районе Пршибрам в Среднечешском крае, где проживает около 3000 жителей. Известен проведением традиционного пешего похода Прага-Прчице.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      }
-     ],
-     "checklist": null,
-     "body_sha256": "33e2ceb02068e4670bef5150ff2bb4c4c18c2478dd0a1012952dfe4f9fd86215"
-    }
-   },
-   "uk": {
-    "title": "Перші лижники вийшли на сніг на курортах під Прагою",
-    "lede": "Гірськолижні курорти в регіонах Пршибрамсько та біля Праги підбили підсумки успішних вихідних. Морозна погода та багато снігу привабили перших любителів зимового спорту.",
-    "meta_description": "Гірськолижні курорти в регіонах Příbramsko та біля Праги успішно відкрили сезон. Читайте про умови на схилах та відвідуваність.",
-    "paras": [
-     "<p>Минулі вихідні порадували любителів зимового відпочинку в регіонах Пршибрамсько та на околицях Праги. Морози допомогли гірськолижним курортам прийняти перших гостей.</p>",
-     "<h3>Підсумки вихідних на Monínec</h3>",
-     "<p>Популярний ареал Monínec біля Седлец-Прчице в районі Пршибрамсько за вихідні дні відвідали від 500 до 600 людей. Оператор Ярослав Крейчи повідомив, що гостей було менше, ніж рік тому в той же період.</p>",
-     "<blockquote>На схилах лежить близько 100 сантиметрів снігу. Це краса.</blockquote>",
-     "<p>Так охарактеризував стан трас оператор Ярослава Крейчи.</p>",
-     "<h3>Старт сезону в Kvasejovice та на Šibeniční vrch</h3>",
-     "<p>У гірськолижному ареалі в селі Kvasejovice на Пршибрамсько катання стартувало в суботу. Як повідомив оператор Петра Кроужила, в неділю на курорт приїхало більше людей, ніж у перший день вихідних. У суботу людей прийшло менше, тому що в багатьох місцях ще святкували День Мікулаша. У лижній частині цього ареалу сформувався сніговий покрив товщиною близько 70 сантиметрів.</p>",
-     "<p>Сезон у суботу відкрився і на схилах ареалу Šibeniční vrch біля Мніховице під Праги. Тут, за даними оператора Яна Зенкла, шар снігу становить від 65 до 70 сантиметрів.</p>",
-     "<blockquote>Відвідуваність була хорошою, умови були чудовими.</blockquote>",
-     "<p>Так оцінив перший вікенд оператор Яна Зенкла.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Скільки снігу на курорті Monínec?",
-      "a": "На схилах курорту Monínec лежить близько 100 сантиметрів снігу."
-     },
-     {
-      "q": "Коли відкрився сезон на Šibeniční vrch та в Kvasejovice?",
-      "a": "Сезон на цих курортах почався в суботу."
-     },
-     {
-      "q": "Скільки людей відвідало Monínec за вихідні?",
-      "a": "Курорт Monínec за вихідні відвідали від 500 до 600 людей."
-     }
-    ],
-    "impact": "Любители зимнего спорта могут планировать поездки на популярные курорты недалеко от столицы, где уже сформировался устойчивый снежный покров толщиной от 65 до 100 сантиметров.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Ареал Monínec за вихідні відвідали від 500 до 600 людей, що менше порівняно з минулим роком.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "У гірськолижному ареалі в селі Kvasejovice катання розпочалося в суботу, а в неділю відвідувачів приїхало більше.",
-       "target": {
-        "block": 7,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "У лижній частині ареалу в Kvasejovice утворився сніговий покрив товщиною близько 70 сантиметрів.",
-       "target": {
-        "block": 7,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Сезон на схилах ареалу Šibeniční vrch відкрився у суботу, а шар снігу тут становить від 65 до 70 сантиметрів.",
-       "target": {
-        "block": 8,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [],
-     "checklist": null,
-     "body_sha256": "3388eb6f631b5da8603e4de30ca393687c44c2ac14396645377affd112960ad7"
-    }
-   },
-   "rank": 22.75,
-   "image_url": "https://img.24n.cz/p/2026/12/pervye-lyzhniki-vyshli-na-sneg-na-kurortakh-pod-pragoi-168e484ae15b901c.webp",
-   "image_w": 1366,
-   "image_h": 910
   }
  ],
  "stories": [
