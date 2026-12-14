@@ -1,8 +1,216 @@
 {
- "updated_at": "2026-12-14T20:34:57+00:00",
+ "updated_at": "2026-12-14T21:11:13+00:00",
  "count": 300,
  "generated_by": "autopost",
  "articles": [
+  {
+   "id": "n10408",
+   "slug": "meta-ustranila-utrennii-sboi-instagram-facebook-i-whatsapp",
+   "source": "ceskenoviny.cz",
+   "original_url": "http://www.ceskenoviny.cz/zpravy/meta-po-vypadku-obnovila-sluzby-instagramu-facebooku-i-whatsappu-/2915186?utm_source=rss&utm_medium=feed",
+   "top": false,
+   "tags": [
+    "it",
+    "svet"
+   ],
+   "published_at": "2026-12-14T22:11:12.140235+01:00",
+   "time": {
+    "ru": "только что",
+    "uk": "щойно"
+   },
+   "date": {
+    "ru": "14 декабря 2026, 22:11",
+    "uk": "14 грудня 2026, 22:11"
+   },
+   "ru": {
+    "title": "Meta устранила утренний сбой Instagram, Facebook и WhatsApp",
+    "lede": "В понедельник утром десятки тысяч пользователей по всему миру, включая сотни в Чехии, столкнулись с недоступностью Instagram, Facebook и WhatsApp. Компания Meta подтвердила, что причиной стал технический сбой во внутренней системе, а не кибератака.",
+    "meta_description": "В понедельник Instagram, Facebook и WhatsApp пережили глобальный сбой. Meta назвала причиной техническую проблему, а не хакерскую атаку.",
+    "paras": [
+     "<p>13 ноября пользователи Instagram, Facebook и WhatsApp пожаловались на проблемы. Сервис Downdetector зафиксировал жалобы десятков тысяч человек по всему миру и сотен жителей Чехии.</p>",
+     "<p>В США пик жалоб на Instagram составил 34 тысячи. К 8:30 по центральноевропейскому времени жаловались уже 400 человек. Сбои затронули рекламные кабинеты и ИИ-инструмент Muse.</p>",
+     "<p>Вице-президент Meta по коммуникациям Анды Стоне на платформе X сообщил: «Сегодня утром в результате технической проблемы в нашей внутренней системе произошел сбой некоторых наших услуг. Это не было кибератакой. Мы решили проблему как можно быстрее и приносим извинения за причиненные неудобства».</p>",
+     "<p>Днем статус Meta показывал устранение неполадок, а число жалоб в Downdetector упало. Доступ возвращался. Пострадали и бизнес-инструменты: WhatsApp Business для связи с клиентами и рассылок, а также Facebook Ads Manager.</p>",
+     "<p>Сбои затронули и другие сферы. В тот же день сбоила облачная платформа Azure от Microsoft, из-за чего индийская авиакомпания IndiGo отменила более 230 рейсов и задержала около 870, но системы починили.</p>",
+     "<p>Основатель Carecy Франтишек Барта заявил ČTK: «Зависимость от нескольких глобальных технологических платформ представляет собой операционный риск. Сбой одной услуги может парализовать коммуникацию с клиентами, маркетинг и часть бизнес-процессов».</p>",
+     "<p>К вечеру понедельника доступ к Instagram, Facebook и WhatsApp восстановили.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Что произошло с Instagram, Facebook и WhatsApp?",
+      "a": "В понедельник 13 ноября произошел глобальный сбой, который затронул десятки тысяч пользователей по всему миру, включая сотни в Чехии."
+     },
+     {
+      "q": "Был ли сбой вызван кибератакой?",
+      "a": "Нет, компания Meta подтвердила, что причиной стала техническая проблема во внутренней системе, а не хакерская атака."
+     },
+     {
+      "q": "Как это повлияло на бизнес?",
+      "a": "Сбой затронул WhatsApp Business и рекламный кабинет Facebook Ads Manager, что нарушило коммуникацию с клиентами и управление рекламой."
+     },
+     {
+      "q": "Сколько пользователей сообщили о проблемах в США?",
+      "a": "На пике о недоступности Instagram в США сообщали около 34 тысяч пользователей, к 8:30 по центральноевропейскому времени их стало около 400."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "13 ноября пользователи по всему миру и в Чехии столкнулись с проблемами в работе Instagram, Facebook и WhatsApp.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Компания Meta заявила, что причиной утреннего сбоя стала техническая проблема во внутренней системе, а не кибератака.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "К вечеру понедельника доступ к пострадавшим сервисам Meta был полностью восстановлен.",
+       "target": {
+        "block": 7,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [
+      {
+       "term": "Анды Стоне",
+       "definition": "Вице-президент Meta по коммуникациям.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      },
+      {
+       "term": "Франтишек Барта",
+       "definition": "Основатель платформы Carecy, которая помогает семьям организовывать уход за детьми и пожилыми людьми; работает в Праге.",
+       "target": {
+        "block": 6,
+        "paragraph": 1
+       }
+      }
+     ],
+     "checklist": null,
+     "body_sha256": "ee18b1d657a2435bae75764b12f60fc1eb9f1d61412b155b08bfe1a6f77397c7"
+    }
+   },
+   "uk": {
+    "title": "Meta усунула ранковий збій Instagram, Facebook і WhatsApp",
+    "lede": "У понеділок уранці десятки тисяч користувачів по всьому світу, зокрема сотні в Чехії, зіткнулися з недоступністю Instagram, Facebook і WhatsApp. Компанія Meta підтвердила, що причиною стала технічна проблема у внутрішній системі, а не кібератака.",
+    "meta_description": "У понеділок Instagram, Facebook і WhatsApp пережили глобальний збій. Meta назвала причиною технічну проблему, а не хакерську атаку.",
+    "paras": [
+     "<p>13 листопада користувачі Instagram, Facebook і WhatsApp поскаржилися на проблеми. Сервіс Downdetector зафіксував скарги десятків тисяч людей по всьому світу та сотень жителів Чехії.</p>",
+     "<p>У США пік скарг на Instagram становив 34 тисячі. До 8:30 за центральноєвропейським часом скаржилися вже 400 людей. Збої зачепили рекламні кабінети та ШІ-інструмент Muse.</p>",
+     "<p>Віцепрезидент Meta з комунікацій Анды Стоне на платформі X повідомив: «Сьогодні вранці внаслідок технічної проблеми в нашій внутрішній системі стався збій деяких наших послуг. Це не було кібератакою. Ми вирішили проблему якнайшвидше і перепрошуємо за завдані незручності».</p>",
+     "<p>Удень статус Meta показував усунення неполадок, а кількість скарг у Downdetector впала. Доступ повертався. Постраждали й бізнес-інструменти: WhatsApp Business для зв'язку з клієнтами та розсилок, а також Facebook Ads Manager.</p>",
+     "<p>Збої зачепили й інші сфери. Того ж дня збила хмарна платформа Azure від Microsoft, через що індійська авіакомпанія IndiGo скасувала понад 230 рейсів і затримала близько 870, але системи полагодили.</p>",
+     "<p>Засновник Carecy Франтішек Барта заявив ČTK: «Залежність від кількох глобальних технологічних платформ становить операційний ризик. Збій однієї послуги може паралізувати комунікацію з клієнтами, маркетинг і частину бізнес-процесів».</p>",
+     "<p>До вечора понеділка доступ до Instagram, Facebook і WhatsApp відновили.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Що сталося з Instagram, Facebook і WhatsApp?",
+      "a": "У понеділок 13 листопада стався глобальний збій, який зачепив десятки тисяч користувачів по всьому світу, зокрема сотні в Чехії."
+     },
+     {
+      "q": "Чи був збій спричинений кібератакою?",
+      "a": "Ні, компанія Meta підтвердила, що причиною стала технічна проблема у внутрішній системі, а не хакерська атака."
+     },
+     {
+      "q": "Як це вплинуло на бізнес?",
+      "a": "Збій зачепив WhatsApp Business і рекламний кабінет Facebook Ads Manager, що порушило комунікацію з клієнтами та керування рекламою."
+     },
+     {
+      "q": "Скільки користувачів повідомили про проблеми в США?",
+      "a": "На піку про недоступність Instagram у США повідомляли близько 34 тисяч користувачів, до 8:30 за центральноєвропейським часом їх стало близько 400."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "13 листопада користувачі Instagram, Facebook і WhatsApp поскаржилися на проблеми, які Downdetector зафіксував у десятків тисяч людей по всьому світу та сотень у Чехії.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Віцепрезидент Meta з комунікацій заявив, що збій стався через технічну проблему у внутрішній системі, а не внаслідок кібератаки.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Збої зачепили й бізнес-інструменти Meta, зокрема WhatsApp Business і Facebook Ads Manager.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "До вечора понеділка доступ до Instagram, Facebook і WhatsApp відновили.",
+       "target": {
+        "block": 7,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [
+      {
+       "term": "Downdetector",
+       "definition": "Сервіс, який фіксує скарги користувачів на проблеми з роботою онлайн-платформ.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "term": "рекламні кабінети",
+       "definition": "Інструменти для керування рекламними кампаніями на платформах Meta.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      }
+     ],
+     "checklist": null,
+     "body_sha256": "3fb8b0950abd8eceabff7b9d64904a34bd2342d665f151e4e94ac1c4a473d326"
+    }
+   },
+   "rank": 115.0,
+   "sources": [
+    {
+     "domain": "businessnews24.cz",
+     "official": false,
+     "url": "https://businessnews24.cz/meta-odstranila-rozsahly-vypadek-facebooku-instagramu-a-whatsappu/",
+     "title": "Meta odstranila rozsáhlý výpadek Facebooku, Instagramu a WhatsAppu - Business News 24"
+    },
+    {
+     "domain": "omediach.com",
+     "official": false,
+     "url": "https://www.omediach.com/internet/30745-meta-po-vypadku-obnovuje-sluzby-instagramu-facebooku-aj-whatsappu",
+     "title": "Meta po výpadku obnovuje služby Instagramu, Facebooku aj WhatsAppu"
+    },
+    {
+     "domain": "czech-times.cz",
+     "official": false,
+     "url": "https://czech-times.cz/meta-po-vypadku-obnovila-sluzby-instagramu-facebooku-i-whatsappu/",
+     "title": "Meta po výpadku obnovila služby Instagramu, Facebooku i WhatsAppu - České Zprávy"
+    }
+   ],
+   "show_sources": true,
+   "corroboration": 3
+  },
   {
    "id": "n10407",
    "slug": "vysshii-sud-otmenil-opravdanie-petra-bystronia-po-delu-o-fotomontazhe",
@@ -15,8 +223,8 @@
    ],
    "published_at": "2026-12-14T21:34:56.257259+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "36 минут назад",
+    "uk": "36 хвилин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 21:34",
@@ -248,8 +456,8 @@
    ],
    "published_at": "2026-12-14T21:34:56.257259+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "36 минут назад",
+    "uk": "36 хвилин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 21:34",
@@ -509,8 +717,8 @@
    ],
    "published_at": "2026-12-14T21:06:43.526016+01:00",
    "time": {
-    "ru": "28 минут назад",
-    "uk": "28 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "14 декабря 2026, 21:06",
@@ -823,8 +1031,8 @@
    ],
    "published_at": "2026-12-14T21:01:21.689329+01:00",
    "time": {
-    "ru": "33 минуты назад",
-    "uk": "33 хвилини тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "14 декабря 2026, 21:01",
@@ -1669,8 +1877,8 @@
    ],
    "published_at": "2026-12-14T19:58:15.149634+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "14 декабря 2026, 19:58",
@@ -1973,8 +2181,8 @@
    ],
    "published_at": "2026-12-14T18:54:50.998881+01:00",
    "time": {
-    "ru": "2 часа назад",
-    "uk": "2 години тому"
+    "ru": "3 часа назад",
+    "uk": "3 години тому"
    },
    "date": {
     "ru": "14 декабря 2026, 18:54",
@@ -2292,7 +2500,7 @@
      ]
     }
    },
-   "rank": 100.0,
+   "rank": 99.606,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskie-zastroishchiki-dariat-garazhi-i-skidyvaiut-do-mill-1305399289c07dd7.webp",
    "image_w": 1366,
    "image_h": 768
@@ -2353,7 +2561,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 81.964,
+   "rank": 81.249,
    "forecast": true
   },
   {
@@ -2673,7 +2881,7 @@
      ]
     }
    },
-   "rank": 66.779,
+   "rank": 66.194,
    "story": [
     {
      "slug": "800-chelovek-besplatno-posetili-dvortsovye-sady-pod-prazhskim-gradom",
@@ -2729,8 +2937,8 @@
    ],
    "published_at": "2026-12-14T16:45:39.316933+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 16:45",
@@ -3021,7 +3229,7 @@
      ]
     }
    },
-   "rank": 97.369,
+   "rank": 96.496,
    "thread": {
     "slug": "klempirzh-uvolniaet-rukovoditelei-uchrezhdenii-kultury",
     "title": {
@@ -3100,8 +3308,8 @@
    ],
    "published_at": "2026-12-14T16:45:39.316933+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 16:45",
@@ -3369,7 +3577,7 @@
      ]
     }
    },
-   "rank": 115.869,
+   "rank": 114.83,
    "thread": {
     "slug": "vakansiia-sovetnika-po-natsbezopasnosti-chekhii",
     "title": {
@@ -3442,8 +3650,8 @@
    ],
    "published_at": "2026-12-14T16:45:39.316933+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 16:45",
@@ -3705,7 +3913,7 @@
      ]
     }
    },
-   "rank": 121.711,
+   "rank": 120.62,
    "story": [
     {
      "slug": "s-ianvaria-otoplenie-v-chekhii-mozhet-podorozhat-na-tret-kto-zaplatit",
@@ -4077,7 +4285,7 @@
      ]
     }
    },
-   "rank": 117.842,
+   "rank": 116.777,
    "thread": {
     "slug": "antinarkoticheskaia-politika-perekhodit-v-minzdrav",
     "title": {
@@ -4324,7 +4532,7 @@
      "body_sha256": "3bff1d4dfb3e6b87191d7b5ee292facd236ca6486200d01a838821d39930ef0c"
     }
    },
-   "rank": 101.421,
+   "rank": 100.505,
    "sources": [
     {
      "domain": "uohs.gov.cz",
@@ -4667,7 +4875,7 @@
      ]
     }
    },
-   "rank": 108.183,
+   "rank": 107.205,
    "sources": [
     {
      "domain": "kalkumira.cz",
@@ -4932,7 +5140,7 @@
      ]
     }
    },
-   "rank": 106.251,
+   "rank": 105.291,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -4987,8 +5195,8 @@
    ],
    "published_at": "2026-12-14T15:40:47.104067+01:00",
    "time": {
-    "ru": "5 часов назад",
-    "uk": "5 годин тому"
+    "ru": "6 часов назад",
+    "uk": "6 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 15:40",
@@ -5224,7 +5432,7 @@
      ]
     }
    },
-   "rank": 91.017,
+   "rank": 90.187,
    "image_url": "https://img.24n.cz/p/2026/12/zara-pereedet-s-prshikop-na-vatslavskuiu-ploshchad-v-ianvare-7e21eb3bbd67ff21.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/zara-pereedet-s-prshikop-na-vatslavskuiu-ploshchad-v-ianvare-b8c9c53f8840912d.webp"
@@ -5257,8 +5465,8 @@
    ],
    "published_at": "2026-12-14T14:35:56.719282+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 14:35",
@@ -5462,7 +5670,7 @@
      ]
     }
    },
-   "rank": 84.822,
+   "rank": 84.036,
    "image_url": "https://img.24n.cz/p/2026/12/v-prage-10-zimoi-uberut-sukhie-derevia-i-vysadiat-sazhentsy-8c02250a60ceab97.webp",
    "image_w": 750,
    "image_h": 300
@@ -5479,8 +5687,8 @@
    ],
    "published_at": "2026-12-14T14:35:56.719282+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 14:35",
@@ -5752,7 +5960,7 @@
      ]
     }
    },
-   "rank": 102.728,
+   "rank": 101.777,
    "story": [
     {
      "slug": "kazhdyi-tretii-rabotodatel-v-chekhii-planiruet-nanimat-sotrudnikov-v-k",
@@ -5795,8 +6003,8 @@
    ],
    "published_at": "2026-12-14T14:35:56.719282+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 14:35",
@@ -6046,7 +6254,7 @@
      ]
     }
    },
-   "rank": 117.808,
+   "rank": 116.716,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -6101,8 +6309,8 @@
    ],
    "published_at": "2026-12-14T14:00:24.916902+01:00",
    "time": {
-    "ru": "7 часов назад",
-    "uk": "7 годин тому"
+    "ru": "8 часов назад",
+    "uk": "8 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 14:00",
@@ -6318,7 +6526,7 @@
      ]
     }
    },
-   "rank": 84.052,
+   "rank": 83.266,
    "image_url": "https://img.24n.cz/p/2026/12/erotik-klub-na-goleshovitskoi-trzhnitse-smenit-klub-s-kontse-5a373b6a00279aa3.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/erotik-klub-na-goleshovitskoi-trzhnitse-smenit-klub-s-kontse-62f2a9bfef3f05f8.webp",
@@ -6361,8 +6569,8 @@
    ],
    "published_at": "2026-12-14T14:00:24.916902+01:00",
    "time": {
-    "ru": "7 часов назад",
-    "uk": "7 годин тому"
+    "ru": "8 часов назад",
+    "uk": "8 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 14:00",
@@ -6523,7 +6731,7 @@
      "body_sha256": "ba946102fd0478e41e5f2a69de1d9f191146b25a1c94f1419e86573238e47da6"
     }
    },
-   "rank": 98.06,
+   "rank": 97.144,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -6867,7 +7075,7 @@
      ]
     }
    },
-   "rank": 88.039,
+   "rank": 87.21,
    "image_url": "https://img.24n.cz/p/2026/12/vavra-obeshchaet-igru-urovnia-kingdom-come-za-dva-goda-s-ii-6630ada017f61802.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -6884,8 +7092,8 @@
    ],
    "published_at": "2026-12-14T13:01:19.507693+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 13:01",
@@ -7197,7 +7405,7 @@
      ]
     }
    },
-   "rank": 75.414,
+   "rank": 74.698,
    "thread": {
     "slug": "zimnii-beats-for-love-v-brno",
     "title": {
@@ -7290,8 +7498,8 @@
    ],
    "published_at": "2026-12-14T13:01:19.507693+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 13:01",
@@ -7504,7 +7712,7 @@
      ]
     }
    },
-   "rank": 66.217,
+   "rank": 65.589,
    "sources": [
     {
      "domain": "ceskobudejovicky.denik.cz",
@@ -7532,8 +7740,8 @@
    ],
    "published_at": "2026-12-14T13:01:19.507693+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 13:01",
@@ -7770,7 +7978,7 @@
      ]
     }
    },
-   "rank": 123.238,
+   "rank": 122.068,
    "thread": {
     "slug": "regulirovanie-tsen-na-elektroenergiiu-v-chekhii",
     "title": {
@@ -7830,8 +8038,8 @@
    ],
    "published_at": "2026-12-14T13:01:19.507693+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 13:01",
@@ -8148,7 +8356,7 @@
      ]
     }
    },
-   "rank": 118.639,
+   "rank": 117.513,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -8517,7 +8725,7 @@
      ]
     }
    },
-   "rank": 113.952,
+   "rank": 112.86,
    "thread": {
     "slug": "pozhar-v-dome-dlia-pozhilykh-v-rymarzhove",
     "title": {
@@ -8587,8 +8795,8 @@
    ],
    "published_at": "2026-12-14T11:58:46.389424+01:00",
    "time": {
-    "ru": "9 часов назад",
-    "uk": "9 годин тому"
+    "ru": "10 часов назад",
+    "uk": "10 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 11:58",
@@ -8777,7 +8985,7 @@
      "body_sha256": "aa3b009a5b5ab6d7dae9bd8dfc8595bdd11141927e7cd39fcfb6a183844b672e"
     }
    },
-   "rank": 76.893,
+   "rank": 76.151,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -8856,8 +9064,8 @@
    ],
    "published_at": "2026-12-14T11:58:46.389424+01:00",
    "time": {
-    "ru": "9 часов назад",
-    "uk": "9 годин тому"
+    "ru": "10 часов назад",
+    "uk": "10 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 11:58",
@@ -9139,7 +9347,7 @@
      ]
     }
    },
-   "rank": 103.127,
+   "rank": 102.132,
    "story": [
     {
      "slug": "ogranichenie-kratkosrochnoi-arendy-chekhiia-airbnb",
@@ -9363,7 +9571,7 @@
      ]
     }
    },
-   "rank": 71.76
+   "rank": 71.062
   },
   {
    "id": "n10375",
@@ -9769,7 +9977,7 @@
      ]
     }
    },
-   "rank": 82.524,
+   "rank": 81.721,
    "thread": {
     "slug": "gololeditsa-i-ledianoi-dozhd-v-chekhii",
     "title": {
@@ -9866,8 +10074,8 @@
    ],
    "published_at": "2026-12-14T10:50:33.155467+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 10:50",
@@ -10170,8 +10378,8 @@
    ],
    "published_at": "2026-12-14T10:50:33.155467+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 10:50",
@@ -10384,7 +10592,7 @@
      ]
     }
    },
-   "rank": 72.832,
+   "rank": 72.117,
    "sources": [
     {
      "domain": "media24.cz",
@@ -10636,7 +10844,7 @@
      ]
     }
    },
-   "rank": 59.013,
+   "rank": 58.428,
    "sources": [
     {
      "domain": "havlickobrodsky.denik.cz",
@@ -10914,7 +11122,7 @@
      ]
     }
    },
-   "rank": 96.007,
+   "rank": 95.055,
    "sources": [
     {
      "domain": "media24.cz",
@@ -10947,8 +11155,8 @@
    ],
    "published_at": "2026-12-14T09:49:44.402747+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 09:49",
@@ -11160,7 +11368,7 @@
      ]
     }
    },
-   "rank": 106.574,
+   "rank": 105.509,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -11187,8 +11395,8 @@
    ],
    "published_at": "2026-12-14T09:49:44.402747+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 09:49",
@@ -11412,7 +11620,7 @@
      "also": []
     }
    },
-   "rank": 104.827,
+   "rank": 103.78,
    "story": [
     {
      "slug": "v-zlinskom-krae-muzhchine-prediavleno-obvinenie-v-pokhishchenii-12-let",
@@ -11737,7 +11945,7 @@
      ]
     }
    },
-   "rank": 77.869,
+   "rank": 77.083,
    "image_url": "https://img.24n.cz/p/2026/12/hedepy-kupila-v-polshe-servis-psikhopomoshchi-sotrudnikam-ko-1e97331c884b28f3.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -11754,8 +11962,8 @@
    ],
    "published_at": "2026-12-14T08:44:56.939551+01:00",
    "time": {
-    "ru": "12 часов назад",
-    "uk": "12 годин тому"
+    "ru": "13 часов назад",
+    "uk": "13 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 08:44",
@@ -12064,7 +12272,7 @@
      ]
     }
    },
-   "rank": 64.347
+   "rank": 63.692
   },
   {
    "id": "n10366",
@@ -12078,8 +12286,8 @@
    ],
    "published_at": "2026-12-14T08:44:56.939551+01:00",
    "time": {
-    "ru": "12 часов назад",
-    "uk": "12 годин тому"
+    "ru": "13 часов назад",
+    "uk": "13 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 08:44",
@@ -12446,7 +12654,7 @@
      ]
     }
    },
-   "rank": 91.802,
+   "rank": 90.868,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -12808,7 +13016,7 @@
      ]
     }
    },
-   "rank": 82.559,
+   "rank": 81.712,
    "sources": [
     {
      "domain": "media24.cz",
@@ -13169,7 +13377,7 @@
      ]
     }
    },
-   "rank": 92.772,
+   "rank": 91.82,
    "thread": {
     "slug": "uvelichenie-kvot-dlia-inostrannykh-rabotnikov",
     "title": {
@@ -13312,8 +13520,8 @@
    ],
    "published_at": "2026-12-14T07:45:06.762931+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 07:45",
@@ -13553,7 +13761,7 @@
      ]
     }
    },
-   "rank": 80.138,
+   "rank": 79.309,
    "image_url": "https://img.24n.cz/p/2026/12/osnovateli-adam-prodali-startap-siko-i-ushli-iz-kompanii-ed7f1058b8cea00a.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -13569,8 +13777,8 @@
    ],
    "published_at": "2026-12-14T07:45:06.762931+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 07:45",
@@ -13810,7 +14018,7 @@
      "also": []
     }
    },
-   "rank": 84.356,
+   "rank": 83.483,
    "image_url": "https://img.24n.cz/p/2026/12/drony-tekever-prinesli-ee-osnovateliu-mendesu-status-milliar-d5686831d6145b66.webp",
    "video": {
     "kind": "iframe",
@@ -13831,8 +14039,8 @@
    ],
    "published_at": "2026-12-14T07:45:06.762931+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 07:45",
@@ -14002,7 +14210,7 @@
      ]
     }
    },
-   "rank": 80.138,
+   "rank": 79.309,
    "video": {
     "kind": "iframe",
     "url": "https://www.youtube-nocookie.com/embed/CCGMscP_v4Y"
@@ -14020,8 +14228,8 @@
    ],
    "published_at": "2026-12-14T07:45:06.762931+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 07:45",
@@ -14387,7 +14595,7 @@
      ]
     }
    },
-   "rank": 105.445,
+   "rank": 104.353,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -14476,8 +14684,8 @@
    ],
    "published_at": "2026-12-14T07:07:22.409543+01:00",
    "time": {
-    "ru": "14 часов назад",
-    "uk": "14 годин тому"
+    "ru": "15 часов назад",
+    "uk": "15 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 07:07",
@@ -14733,7 +14941,7 @@
      ]
     }
    },
-   "rank": 66.758,
+   "rank": 66.059,
    "story": [
     {
      "slug": "khakery-atakovali-cvut-chekhiia-stolknulas-s-ugrozoi-iz-za-uiazvimosti",
@@ -14762,8 +14970,8 @@
    ],
    "published_at": "2026-12-14T07:07:22.409543+01:00",
    "time": {
-    "ru": "14 часов назад",
-    "uk": "14 годин тому"
+    "ru": "15 часов назад",
+    "uk": "15 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 07:07",
@@ -15109,7 +15317,7 @@
      "also": []
     }
    },
-   "rank": 110.164,
+   "rank": 109.712,
    "thread": {
     "slug": "borba-za-liderstvo-v-ods",
     "title": {
@@ -15204,8 +15412,8 @@
    ],
    "published_at": "2026-12-14T06:00:31.263419+01:00",
    "time": {
-    "ru": "15 часов назад",
-    "uk": "15 годин тому"
+    "ru": "16 часов назад",
+    "uk": "16 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 06:00",
@@ -15539,7 +15747,7 @@
      ]
     }
    },
-   "rank": 69.562,
+   "rank": 68.82,
    "image_url": "https://img.24n.cz/p/2026/12/novoe-pravilo-es-s-20-ianvaria-zastavit-pereproveriat-starye-ac52f7d03d6d2ff8.webp",
    "image_w": 1200,
    "image_h": 675
@@ -15556,8 +15764,8 @@
    ],
    "published_at": "2026-12-14T06:00:31.263419+01:00",
    "time": {
-    "ru": "15 часов назад",
-    "uk": "15 годин тому"
+    "ru": "16 часов назад",
+    "uk": "16 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 06:00",
@@ -15995,7 +16203,7 @@
      ]
     }
    },
-   "rank": 90.022,
+   "rank": 89.061,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -16446,7 +16654,7 @@
      ]
     }
    },
-   "rank": 60.881,
+   "rank": 60.227,
    "image_url": "https://img.24n.cz/p/2026/12/insbruk-dast-296-km-trass-na-odnom-ski-passe-zimoi-2026-2027-fbf4b3a6d5c44a79.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/insbruk-dast-296-km-trass-na-odnom-ski-passe-zimoi-2026-2027-76d1f7fc10c654c9.webp",
@@ -16776,7 +16984,7 @@
      ]
     }
    },
-   "rank": 74.681,
+   "rank": 73.878,
    "sources": [
     {
      "domain": "boleslavsky.denik.cz",
@@ -17104,7 +17312,7 @@
      ]
     }
    },
-   "rank": 73.058
+   "rank": 72.272
   },
   {
    "id": "n10352",
@@ -17414,7 +17622,7 @@
      "body_sha256": "a6f3962a13bc36f7dbc8ae7a7e9bd5374bc6443546f244f212713946a71862c4"
     }
    },
-   "rank": 63.634,
+   "rank": 62.935,
    "image_url": "https://img.24n.cz/p/2026/12/ornitologi-chekhii-otkryli-besplatnyi-atlas-281-vida-ptits-54ff0b1d8bba708f.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/ornitologi-chekhii-otkryli-besplatnyi-atlas-281-vida-ptits-28e902ddad0b6450.webp"
@@ -17446,8 +17654,8 @@
    ],
    "published_at": "2026-12-14T03:51:15.052703+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "14 декабря 2026, 03:51",
@@ -17671,7 +17879,7 @@
      ]
     }
    },
-   "rank": 60.619,
+   "rank": 59.947,
    "sources": [
     {
      "domain": "mujrozhlas.cz",
@@ -17858,7 +18066,7 @@
      "body_sha256": "6271046ef07556b547e18bbdc22c79808d38f2a0e2d90195b7da2adf8b0e6844"
     }
    },
-   "rank": 89.614,
+   "rank": 88.61,
    "sources": [
     {
      "domain": "volejbal.cz",
@@ -17894,8 +18102,8 @@
    ],
    "published_at": "2026-12-14T01:10:51.219333+01:00",
    "time": {
-    "ru": "20 часов назад",
-    "uk": "20 годин тому"
+    "ru": "21 час назад",
+    "uk": "21 годину тому"
    },
    "date": {
     "ru": "14 декабря 2026, 01:10",
@@ -18237,7 +18445,7 @@
      "body_sha256": "7d0e9ce8bbfc0f03f651f1b27bc8bcee7d37200e33dab6a78e5be2c504854a92"
     }
    },
-   "rank": 71.121,
+   "rank": 70.292,
    "image_url": "https://img.24n.cz/p/2026/12/vredonos-turntag-vyvel-iz-stroia-sotni-kontrollerov-rockwell-eb48ce12caa6ad1e.webp",
    "image_w": 670,
    "image_h": 377
@@ -18254,8 +18462,8 @@
    ],
    "published_at": "2026-12-14T00:40:03.187343+01:00",
    "time": {
-    "ru": "20 часов назад",
-    "uk": "20 годин тому"
+    "ru": "21 час назад",
+    "uk": "21 годину тому"
    },
    "date": {
     "ru": "14 декабря 2026, 00:40",
@@ -18325,7 +18533,7 @@
     ],
     "impact": "С введением новых льгот работающие пенсионеры смогут увеличить свои доходы и получить большую пенсию. Это может побудить больше людей оставаться на рынке труда и использовать свои навыки."
    },
-   "rank": 63.004,
+   "rank": 62.262,
    "image_url": "https://img.24n.cz/p/2026/12/rabotaiushchie-pensionery-v-chekhii-poluchat-novye-lgoty-s-2-c83ada6a8f604392.webp",
    "image_w": 630,
    "image_h": 350
@@ -18380,7 +18588,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 57.821
+   "rank": 57.088
   },
   {
    "id": "n10346",
@@ -18606,7 +18814,7 @@
      "body_sha256": "6580f8487272720579ce8086b1ffa5e3fd5a35802f28863ba6b808e7c257e80a"
     }
    },
-   "rank": 61.813,
+   "rank": 61.028,
    "video": {
     "kind": "iframe",
     "url": "https://www.youtube-nocookie.com/embed/CUiNNBqqt9o"
@@ -18650,7 +18858,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 56.714
+   "rank": 55.963
   },
   {
    "id": "n10344",
@@ -18810,7 +19018,7 @@
      "body_sha256": "93f4f17c076c8260edde7cd103827fed8e9fa889a5199aa08efca44d680740b7"
     }
    },
-   "rank": 68.836,
+   "rank": 67.92,
    "image_url": "https://img.24n.cz/p/2026/12/khebskii-region-zhdet-rost-tsen-na-teplo-na-17-protsentov-v-968ffc742a74f4bf.webp",
    "image_w": 1200,
    "image_h": 675
@@ -18970,7 +19178,7 @@
      "body_sha256": "0e232d15634968c2d800cad67be3ff706cb693dd38c3b35c67995945d6fae296"
     }
    },
-   "rank": 69.989,
+   "rank": 69.011,
    "sources": [
     {
      "domain": "sokolovsky.denik.cz",
@@ -19198,7 +19406,7 @@
      "body_sha256": "1be3b24e8e2158cdb0dc7091abf5deee6a0e3efe4b8fec4c9db56dffeab2d4a1"
     }
    },
-   "rank": 59.366,
+   "rank": 58.536,
    "image_url": "https://img.24n.cz/p/2026/12/bmw-razreshila-ubirat-ruki-s-rulia-na-dorogakh-chekhii-365aa1c8d787ba47.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -19406,7 +19614,7 @@
      "body_sha256": "ebdbcfe66d08a6c7eb283ce0dd8062fee983075531cb9ab9af30d9b24803326e"
     }
    },
-   "rank": 60.898,
+   "rank": 60.025,
    "image_url": "https://img.24n.cz/p/2026/12/kvadratnyi-metr-v-prage-podorozhal-pochti-do-165-tysiach-kro-a43dadfa7ab1cbb7.webp",
    "image_w": 1600,
    "image_h": 1067
@@ -19603,7 +19811,7 @@
      "body_sha256": "9b31414592bf7956cc47b77d5281e2d03d5603e353165c38373efc33bf5e4fae"
     }
    },
-   "rank": 62.342,
+   "rank": 61.426,
    "image_url": "https://img.24n.cz/p/2026/12/ministerstvo-truda-vydelilo-dengi-domovu-sv-iosefa-v-zhirchi-80cc275986b01c70.webp",
    "image_w": 1200,
    "image_h": 675
@@ -19797,7 +20005,7 @@
      "body_sha256": "e82ee77d5ce04a50bfa9bdf4350aee1b6ad2df7297104e8e98c8c646037a4013"
     }
    },
-   "rank": 37.655,
+   "rank": 37.087,
    "sources": [
     {
      "domain": "musicserver.cz",
@@ -20061,7 +20269,7 @@
      "body_sha256": "ed5ff97604bf221ee670b661009f2a88a1c5d2cf53ef2b57ac724244f622997d"
     }
    },
-   "rank": 60.827,
+   "rank": 59.911,
    "image_url": "https://img.24n.cz/p/2026/12/chekhiia-perevedet-na-avtoshtrafy-kontrol-za-platnymi-doroga-97ab0ac2131f5e8b.webp",
    "image_w": 1366,
    "image_h": 768
@@ -20293,7 +20501,7 @@
      "body_sha256": "81ac76e55030112f9be490c3a802d711c7fe76161c92f3e025368fbc1ad81c19"
     }
    },
-   "rank": 57.64,
+   "rank": 56.75,
    "sources": [
     {
      "domain": "agihunt.info",
@@ -20532,7 +20740,7 @@
      "body_sha256": "c1a9563aef60e3f8a242a210b9d813102e1317650c13284672d01c525b90b382"
     }
    },
-   "rank": 53.685,
+   "rank": 52.855,
    "image_url": "https://img.24n.cz/p/2026/12/andrei-babish-vkliuchit-ministra-selskogo-khoziaistva-v-sove-f8697d9a8037b038.webp",
    "image_w": 620,
    "image_h": 349
@@ -20715,7 +20923,7 @@
      "body_sha256": "27d98e959d68c74a66bb317026eafad0bf663546a26c0769b9221f58a6129fcf"
     }
    },
-   "rank": 79.114,
+   "rank": 77.892,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -20849,7 +21057,7 @@
      "body_sha256": "555c527e71e1013f6ec1239c4c0a8fcf81b45170c381be4e6a69ae269985fccd"
     }
    },
-   "rank": 66.749,
+   "rank": 65.658,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -21021,7 +21229,7 @@
      "body_sha256": "974d7df7b14112d0b7a4f1ea53cf841cb1f020a95ed1acbc6cb5c8c445a8fdbb"
     }
    },
-   "rank": 59.807,
+   "rank": 58.83,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -21189,7 +21397,7 @@
      "body_sha256": "3e72333f9dd2f584cfa9985ed90016c33bcedd1cd5908f43f37789eaf2c673b8"
     }
    },
-   "rank": 26.888,
+   "rank": 26.434,
    "sources": [
     {
      "domain": "havlickobrodsky.denik.cz",
@@ -21291,7 +21499,7 @@
     ],
     "impact": "Принятый бюджет на 2027 год повлияет на финансирование различных социальных и инфраструктурных программ в Праге. Дефицит будет покрыт за счёт сбережений, что может ограничить возможности для новых инвестиций в будущем."
    },
-   "rank": 53.988,
+   "rank": 53.054,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -21401,7 +21609,7 @@
     ],
     "impact": "Смерть Этель Катерхэм подчеркивает ценность долголетия и оставляет наследие, которое вдохновляет. Её секреты жизни и доброты продолжают жить в сердцах её потомков."
    },
-   "rank": 54.24,
+   "rank": 53.302,
    "sources": [
     {
      "domain": "apnews.com",
@@ -21516,7 +21724,7 @@
     ],
     "impact": "Покупатели, использующие приложение eDoklady, не смогут воспользоваться им для покупки алкоголя в большинстве супермаркетов Чехии до тех пор, пока не будут обновлены технические решения. Однако с 1 января 2025 года цифровые паспорта должны начать приниматься в частных учреждениях, что позволит расширить их использование."
    },
-   "rank": 52.979
+   "rank": 52.062
   },
   {
    "id": "n10328",
@@ -21587,7 +21795,7 @@
     ],
     "impact": "Ситуация требует внимания со стороны властей и общества. Это может привести к изменениям в законодательстве, направленным на защиту прав несовершеннолетних работников."
    },
-   "rank": 46.396,
+   "rank": 45.567,
    "image_url": "https://img.24n.cz/p/2026/12/v-chekhii-rastet-neofitsialnaia-rabota-nesovershennoletnikh-54a63d6bf30a86da.webp",
    "image_w": 1200,
    "image_h": 675
@@ -21646,7 +21854,7 @@
     "faq": [],
     "impact": "Кибератака привела к сбоям в работе государственных сервисов, что затруднило получение документов для граждан. Министерство внутренних дел продолжает работу по восстановлению систем."
    },
-   "rank": 58.606,
+   "rank": 57.558,
    "sources": [
     {
      "domain": "seznamzpravy.cz",
@@ -21756,7 +21964,7 @@
     ],
     "impact": "Тендер на поставку компьютеров может привести к изменению в закупках для около 50 организаций в Моравскосилезском крае. В случае его успешного завершения, это повлияет на обновление компьютерной техники в учреждениях, таких как школы и больницы."
    },
-   "rank": 48.838,
+   "rank": 47.965,
    "image_url": "https://img.24n.cz/p/2026/12/oppozitsiia-obsudit-tender-na-7000-kompiuterov-v-krae-1d60aa5c1667ce47.webp",
    "image_w": 620,
    "image_h": 349
@@ -21837,7 +22045,7 @@
     ],
     "impact": "История Камилы Клейбловой вдохновляет других предпринимателей в Чехии и демонстрирует возможности успешного ведения бизнеса в рамках франшизы McDonald's."
    },
-   "rank": 43.457,
+   "rank": 42.628,
    "video": {
     "kind": "iframe",
     "url": "https://www.youtube-nocookie.com/embed/mppZjBFyqmM"
@@ -21914,7 +22122,7 @@
     ],
     "impact": "Ситуация с сексуальным образованием продолжает оставаться актуальной темой в политических дискуссиях, что может повлиять на образовательные программы в разных странах, включая Чехию."
    },
-   "rank": 48.032,
+   "rank": 47.115,
    "image_url": "https://img.24n.cz/p/2026/12/soprotivlenie-seksualnomu-obrazovaniiu-rastet-v-mire-1885e173aafc7a37.webp",
    "image_w": 620,
    "image_h": 349
@@ -21986,7 +22194,7 @@
     ],
     "impact": ""
    },
-   "rank": 44.07
+   "rank": 43.197
   },
   {
    "id": "n10322",
@@ -22039,7 +22247,7 @@
     "faq": [],
     "impact": "Проекты Vladěna Koudelková помогают не только улучшить общественное пространство в Boskovicích, но и поддерживают людей в трудной жизненной ситуации."
    },
-   "rank": 29.757,
+   "rank": 29.146,
    "image_url": "https://img.24n.cz/p/2026/12/vladena-koudelkova-uluchshaet-boskovice-cherez-initsiativy-bb14dbe6a0a8c5e5.jpeg",
    "image_w": 1366,
    "image_h": 768
@@ -22125,7 +22333,7 @@
     ],
     "impact": "Jiří Švarc приносит в клуб богатый опыт в финансах и управлении, что может помочь West Ham United улучшить свои результаты и вернуть клуб на более высокие позиции в лиге."
    },
-   "rank": 20.577,
+   "rank": 20.141,
    "image_url": "https://img.24n.cz/p/2026/12/irzhi-shvarts-naznachen-mestopredsedatelem-vesta-gama-united-e7c4b060143cd7d1.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -22217,7 +22425,7 @@
     ],
     "impact": "Интервью Интервью с экспертом по футбольным правилам Иржи Куреша подчеркивает важность знаний футбольных правил для зрителей и тренеров, что может привести к уменьшению необоснованной критики судей в будущем."
    },
-   "rank": 55.188,
+   "rank": 54.906,
    "image_url": "https://img.24n.cz/p/2026/12/irzhi-kuresh-obiasnil-kritiku-sudei-i-slozhnost-pravil-f1af4583c148177c.webp",
    "image_w": 1366,
    "image_h": 768
@@ -22303,7 +22511,7 @@
     ],
     "impact": "Ester Ledecká продолжает показывать высокие результаты, что положительно сказывается на её положении в общем зачете ски-кросса. Это успех может повысить её шансы на медали в следующих соревнованиях."
    },
-   "rank": 43.213,
+   "rank": 42.296,
    "sources": [
     {
      "domain": "seznamzpravy.cz",
@@ -22443,7 +22651,7 @@
     ],
     "impact": "Эти советы могут помочь родителям в Чехии воспитать финансово грамотных детей, что особенно важно в условиях текущей экономической ситуации."
    },
-   "rank": 37.407
+   "rank": 36.577
   },
   {
    "id": "n10317",
@@ -22500,7 +22708,7 @@
     "faq": [],
     "impact": "Строительство нового вращающегося зрительного зала в Českém Krumlově должно улучшить условия для культурных мероприятий в городе и привлечь больше туристов."
    },
-   "rank": 46.857,
+   "rank": 45.818,
    "sources": [
     {
      "domain": "operaplus.cz",
@@ -22616,7 +22824,7 @@
     ],
     "impact": "Ограничения на использование питьевой воды будут действовать до тех пор, пока не будет подтверждена её санитарная безопасность. Жителям, у которых нет доступа к питьевой воде, предоставляется альтернатива в виде цистерн от Aqua Servis."
    },
-   "rank": 48.825,
+   "rank": 47.699,
    "sources": [
     {
      "domain": "ct24.ceskatelevize.cz",
@@ -22705,7 +22913,7 @@
     ],
     "impact": ""
    },
-   "rank": 48.825,
+   "rank": 47.699,
    "sources": [
     {
      "domain": "seznamzpravy.cz",
@@ -26527,7 +26735,7 @@
     ],
     "impact": "Обсуждение реформ в ОДС может повлиять на дальнейшие выборы и политическую ситуацию в Чехии, особенно в свете низкой поддержки партии."
    },
-   "rank": 78.873,
+   "rank": 78.402,
    "sources": [
     {
      "domain": "super.cz",
@@ -26819,7 +27027,7 @@
     ],
     "impact": "Данный инцидент подчеркивает необходимость более активной борьбы с сексизмом в обществе. Обсуждение таких случаев важно для повышения осведомленности и изменения общественного мнения."
    },
-   "rank": 68.589,
+   "rank": 68.17,
    "sources": [
     {
      "domain": "medium.seznam.cz",
@@ -41194,8 +41402,8 @@
    ],
    "published_at": "2026-12-10T21:57:02.076160+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "10 декабря 2026, 21:57",
@@ -41480,8 +41688,8 @@
    ],
    "published_at": "2026-12-10T21:57:02.076160+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "10 декабря 2026, 21:57",
@@ -77279,351 +77487,6 @@
    ],
    "show_sources": true,
    "corroboration": 1
-  },
-  {
-   "id": "n10106",
-   "slug": "cheshskie-aktsionnye-fondy-poteriali-v-noiabre-okolo-1",
-   "source": "penize.cz",
-   "original_url": "https://www.penize.cz/podilove-fondy/501140-kolik-ztratil-vas-podilovy-fond-boure-ve-sklenici-vody-proverila-investory",
-   "top": false,
-   "tags": [
-    "ekonomika",
-    "cesko"
-   ],
-   "published_at": "2026-12-08T16:04:10.886754+01:00",
-   "time": {
-    "ru": "6 дней назад",
-    "uk": "6 днів тому"
-   },
-   "date": {
-    "ru": "8 декабря 2026, 16:04",
-    "uk": "8 грудня 2026, 16:04"
-   },
-   "ru": {
-    "title": "Чешские акционные фонды потеряли в ноябре около 1%",
-    "lede": "В ноябре 2026 года чешские паевые фонды пережили глобальные распродажи на мировых рынках: глобальные акционные фонды потеряли около 1%, тогда как качественные облигационные фонды прибавили 0,8%.",
-    "meta_description": "Обзор результатов чешских паевых фондов за ноябрь 2026: падение акций Nvidia, решение ČNB о ставке 4% и итоги индексов PIF-AK, PIF-DLUH, PIF-MIX.",
-    "paras": [
-     "<p>В ноябре 2026 года мировые рынки пережили два резких падения. В начале месяца демократы победили на выборах в США и получили контроль над обеими палатами Конгресса, что вызвало опасения инвесторов по поводу ужесточения регулирования искусственного интеллекта и замедления инвестиций. Технологический индекс Nasdaq за один день потерял 5,5%, а индекс производителей чипов - около 12%.</p>",
-     "<h3>Второй обвал и восстановление</h3>",
-     "<p>На третьей неделе ноября последовал второй удар: мировой индекс MSCI ACWI упал на 8,1%, американский S&P 500 - на 8,6%. Падение было неравномерным: сильнее всего пострадали крупнейшие технологические компании и производители чипов, тогда как равновзвешенный индекс S&P 500 и акции вне технологического сектора чувствовали себя значительно лучше. Инвесторы не уходили с рынка, а перекладывали деньги из дорогих компаний, связанных с ИИ, в другие отрасли. В последнюю неделю ноября рынки резко восстановились: S&P 500 вырос на 5,6%, Nasdaq - на 6,7%, что стало одним из сильнейших недельных подъёмов за полтора года. За весь ноябрь мировые акции всё же закрылись примерно на 4% ниже.</p>",
-     "<h3>Драма компании Nvidia: от скандала до возвращения</h3>",
-     "<p>Настоящая драма разыгралась вокруг производителя чипов Nvidia. 12 ноября основатель компании Дженсен Хуанг покинул пост главы из-за скандала. 17 ноября Nvidia опубликовала квартальные результаты: выручка составила 115,8 млрд долларов, что более чем вдвое превышает прошлогодний показатель, а чистая прибыль достигла 65 млрд долларов. Однако это не помогло акциям: за три дня они потеряли 19%, а от octobre's maximum упали на 48%. Разворот произошёл 23 ноября, когда совет директоров под давлением Белого дома вернул Хуана на пост главы компании. Акции Nvidia за один день подскочили на 31,5%.</p>",
-     "<h3>Как чувствовали себя чешские фонды</h3>",
-     "<p>Для держателей чешских паевых фондов ноябрь оказался куда спокойнее. Индекс PIF-AK, объединяющий около 140 глобально диверсифицированных акционных фондов в кронах с активами в сотни миллиардов крон, в ноябре потерял в среднем около 1%. Падение сдерживало ослабление кроны к доллару. За последние 12 месяцев эти фонды показали рост на 10,4%. Индекс PIF-SPEC, куда входят специализированные фонды на конкретные регионы или секторы, снизился на 1,2%, но за год вырос на 21,1% - в основном благодаря акциям Центральной Европы.</p>",
-     "<p>Смешанные фонды (индекс PIF-MIX) потеряли 0,8% из-за акционной составляющей, однако облигационная часть сгладила потери. За 12 месяцев они в плюсе на 3,7%. Качественные облигационные фонды (PIF-DLUH) за ноябрь прибавили 0,8%, но за год заработали лишь 1%, поскольку падение цен гособлигаций в этом году съело значительную часть текущего дохода. Фонды рискованных облигаций (PIF-HY) выросли на 0,4% за месяц и на 0,7% за год.</p>",
-     "<h3>Ставка ČNB, инфляция и курс кроны</h3>",
-     "<p>5 ноября Чешский национальный банк повысил репо-ставку на 0,25 процентного пункта до 4%. Это второе повышение в 2026 году, первое было в июне до 3,75%. Совет голосовал минимальным большинством 4:3. Губернатор Алеш Михл заявил: «Это не начало нового цикла повышения ставок». Банковский совет опасается, что дорогие энергоносители из-за конфликта на Ближнем Востоке отразятся на зарплатах, ценах на услуги и инфляционных ожиданиях. Инфляция в Чехии в октябре замедлилась до 2,4% и, по предварительной оценке, осталась на том же уровне в ноябре.</p>",
-     "<p>После заседания ČNB рынки быстро изменили прогноз: если в конце октября ожидался рост ставки до 4,75-5%, то теперь прогнозируют лишь одно-два дальнейших повышения. Крона ослабла к евро с 24,33 до 24,47 кроны за евро, месяц закрыла около 24,42, а к доллару ослабла с 21,84 до примерно 22,34. Американская базовая инфляция PCE в октябре выросла до 3,3%, рынки ожидают, что ФРС в декабре снова повысит ставки, а доллар достиг самой сильной отметки с весны 2025 года.</p>",
-     "<h3>Облигации как убежище</h3>",
-     "<p>Качественные государственные облигации в ноябре сыграли роль безопасного убежища. Доходность американских десятилетних облигаций завершила месяц около 4,93%, немецких - 3,27%. Доходность чешской десятилетней облигации снизилась с 5,39% в октябре до 5,23%, но остаётся вблизи двадцатилетних максимумов. Доходность выше 5% годовых при инфляции около 2,5% - предложение, которого не было много лет.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Как изменились чешские паевые fondi в ноябре 2026 года?",
-      "a": "Акционные фонды PIF-AK потеряли в среднем около 1%, специализированные PIF-SPEC - 1,2%, смешанные PIF-MIX - 0,8%. Облигационные фонды PIF-DLUH прибавили 0,8%, фонды рискованных облигаций PIF-HY - 0,4%."
-     },
-     {
-      "q": "Что произошло с акциями Nvidia в ноябре 2026 года?",
-      "a": "12 ноября основатель Jensen Huang покинул компанию из-за скандала, акции упали на 48% от октябрьского максимума. 23 ноября его вернули на пост, и акции выросли на 31,5% за один день."
-     },
-     {
-      "q": "Повысила ли ČNB ставку в ноябре 2026 года?",
-      "a": "Да, 5 ноября ČNB повысила репо-ставку на 0,25 процентного пункта до 4%. Голосование было 4:3, губернатор Aleš Michl заявил, что это не начало нового цикла повышения."
-     },
-     {
-      "q": "Как изменился курс кроны в ноябре 2026 года?",
-      "a": "Крона ослабла к евро с 24,33 до 24,47 кроны за евро, месяц закрыла около 24,42. К доллару ослабла с 21,84 до примерно 22,34 кроны за доллар."
-     }
-    ],
-    "impact": "Владельцы чешских паевых фондов увидели в ноябре снижение стоимости паёв на 0,8-1,2% в зависимости от типа фонда, но за последние 12 месяцев все категории остаются в плюсе. Ставка ČNB на уровне 4% означает более дорогие кредиты и привлекательные депозиты для вкладчиков.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "В начале ноября демократы получили контроль над обеими палатами Конгресса США, что вызвало опасения по поводу ужесточения регулирования ИИ.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "На третьей неделе ноября мировой индекс MSCI ACWI упал на 8,1%, а S&P 500 — на 8,6%.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Индекс PIF-AK, объединяющий около 140 глобально диверсифицированных акционных фондов в кронах, в ноябре потерял в среднем около 1%.",
-       "target": {
-        "block": 7,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "5 ноября Чешский национальный банк повысил репо-ставку на 0,25 процентного пункта до 4%.",
-       "target": {
-        "block": 10,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [
-      {
-       "term": "репо-ставку",
-       "definition": "Ставка, которую Чешский национальный банк использует в операциях репо; её повышение влияет на условия на финансовом рынке.",
-       "target": {
-        "block": 10,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "базовая инфляция PCE",
-       "definition": "Показатель инфляции в США, который в октябре вырос до 3,3% и на который ориентируются рынки при ожидании решений ФРС.",
-       "target": {
-        "block": 11,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "Доходность",
-       "definition": "Показатель отдачи облигации; по чешской десятилетней облигации она снизилась с 5,39% в октябре до 5,23%.",
-       "target": {
-        "block": 13,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "Дженсен Хуанг",
-       "definition": "Дженсен Хуанг — соучредитель и генеральный директор компании Nvidia, производителя полупроводников и графических чипов.",
-       "target": {
-        "block": 5,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "Алеш Михл",
-       "definition": "Алеш Михл — чешский экономист, с июля 2022 года губернатор Чешского национального банка.",
-       "target": {
-        "block": 10,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "PIF-AK",
-       "definition": "PIF-AK — индекс, объединяющий около 140 глобально диверсифицированных акционных фондов в кронах, рассчитываемый в рамках Partners Indexu podílových fondů.",
-       "target": {
-        "block": 7,
-        "paragraph": 1
-       }
-      }
-     ],
-     "checklist": null,
-     "body_sha256": "6cb6719e203520d0889fab5ad90c3c0fd78b3964373e02e073d2d5fe85585268"
-    },
-    "context": {
-     "v": 1,
-     "before": "",
-     "assessment": "",
-     "refs": [],
-     "links": [
-      {
-       "slug": "nvidia-udvoila-vyruchku-do-115-8-mlrd-dollarov-za-kvartal",
-       "title": "Nvidia удвоила выручку до 115,8 млрд долларов за квартал",
-       "desc": "Выручка Nvidia за третий квартал выросла на 103% до 115,8 млрд долларов, прибыль, на 105% до 65,3 млрд. Компания дала прогноз на Q4 выше ожиданий…",
-       "date": "18 ноября 2026, 03:45",
-       "img": "https://img.24n.cz/p/2026/11/nvidia-udvoila-vyruchku-do-115-8-mlrd-dollarov-za-kvartal-9bbe78f0b8a6d357.webp",
-       "block": 4,
-       "phrase": "выручка составила 115,8 млрд долларов"
-      }
-     ],
-     "also": [
-      {
-       "slug": "openai-poteriala-10-9-mlrd-dollarov-za-kvartal-i-otlozhila-ipo",
-       "title": "OpenAI потеряла 10,9 млрд долларов за квартал и отложила IPO",
-       "desc": "OpenAI в Q3 2026 получила 10 млрд выручки при убытке 10,9 млрд, Anthropic выходит на биржу с оценкой 1,26-1,41 трлн долларов, а CEO Nvidia Дженсен Хуанг…",
-       "date": "12 ноября 2026, 08:15",
-       "img": ""
-      },
-      {
-       "slug": "osnovatel-nvidia-dzhensen-khuang-zaiavil-o-zhelanii-vernutsia-v-kompan",
-       "title": "Основатель Nvidia Дженсен Хуанг заявил о желании вернуться в компанию",
-       "desc": "Основатель Nvidia Дженсен Хуанг после ухода с поста CEO заявил о готовности вернуться. Петиция за него собрала 190 тысяч подписей, но совет директоров…",
-       "date": "17 ноября 2026, 18:43",
-       "img": "https://img.24n.cz/p/2026/11/osnovatel-nvidia-dzhensen-khuang-zaiavil-o-zhelanii-vernutsi-84673e3f2e6c1f8f.webp"
-      }
-     ]
-    }
-   },
-   "uk": {
-    "title": "Чеські акційні фонди втратили в листопаді близько 1%",
-    "lede": "У листопаді 2026 року чеські пайові фонди пережили глобальні розпродажі на світових ринках: глобальні акційні фонди втратили близько 1%, тоді як якісні облігаційні фонди додали 0,8%.",
-    "meta_description": "Огляд результатів чеських пайових фондів за листопад 2026: падіння акцій Nvidia, рішення ČNB про ставку 4% і підсумки індексів PIF-AK, PIF-DLUH, PIF-MIX.",
-    "paras": [
-     "<p>У листопаді 2026 року світові ринки пережили два різкі падіння. На початку місяця демократи перемогли на виборах у США і отримали контроль над обома палатами Конгресу, що викликало побоювання інвесторів щодо посилення регулювання штучного інтелекту та уповільнення інвестицій. Технологічний індекс Nasdaq за один день втратив 5,5%, а індекс виробників чипів близько 12%.</p>",
-     "<h3>Другий обвал і відновлення</h3>",
-     "<p>На третьому тижні листопада стався другий удар: світовий індекс MSCI ACWI впав на 8,1%, американський S&P 500 на 8,6%. Падіння було нерівномірним: найбільше постраждали найбільші технологічні компанії та виробники чипів, тоді як рівноважений індекс S&P 500 і акції поза технологічним сектором почувалися значно краще. Інвестори не йшли з ринку, а перекладали гроші з дорогих компаній, пов'язаних зі ШІ, в інші галузі. В останній тиждень листопада ринки різко відновилися: S&P 500 виріс на 5,6%, Nasdaq на 6,7%, що стало одним із найсильніших тижневих підйомів за півтора року. За весь листопад світові акції все ж закрилися приблизно на 4% нижче.</p>",
-     "<h3>Драма компанії Nvidia: від скандалу до повернення</h3>",
-     "<p>Справжня драма розігралася навколо виробника чипів Nvidia. 12 листопада засновник компанії Дженсен Хуанг залишив посаду голови через скандал. 17 листопада Nvidia опублікувала квартальні результати: виручка склала 115,8 млрд доларів, що більш ніж удвічі перевищує торішній показник, а чистий прибуток досяг 65 млрд доларів. Однак це не допомогло акціям: за три дні вони втратили 19%, а від жовтневого максимуму впали на 48%. Перелом стався 23 листопада, коли рада директорів під тиском Білого дому повернула Хуанга на посаду голови компанії. Акції Nvidia за один день підскочили на 31,5%.</p>",
-     "<h3>Як почувалися чеські фонди</h3>",
-     "<p>Для власників чеських пайових фондів листопад виявився значно спокійнішим. Індекс PIF-AK, що об'єднує близько 140 глобально диверсифікованих акційних фондів у кронах з активами в сотні мільярдів крон, у листопаді втратив у середньому близько 1%. Падіння стримувало ослаблення крони до долара. За останні 12 місяців ці фонди показали зростання на 10,4%. Індекс PIF-SPEC, куди входять спеціалізовані фонди на конкретні регіони або сектори, знизився на 1,2%, але за рік виріс на 21,1%, переважно завдяки акціям Центральної Європи.</p>",
-     "<p>Змішані фонди (індекс PIF-MIX) втратили 0,8% через акційну складову, однак облігаційна частина згладила втрати. За 12 місяців вони в плюсі на 3,7%. Якісні облігаційні фонди (PIF-DLUH) за листопад додали 0,8%, але за рік заробили лише 1%, оскільки падіння цін держоблігацій цього року з'їло значну частину поточного доходу. Фонди ризикованих облігацій (PIF-HY) виросли на 0,4% за місяць і на 0,7% за рік.</p>",
-     "<h3>Ставка ČNB, інфляція і курс крони</h3>",
-     "<p>5 листопада Чеський національний банк підвищив репо-ставку на 0,25 процентного пункту до 4%. Це друге підвищення у 2026 році, перше було в червні до 3,75%. Рада голосувала мінімальною більшістю 4:3. Губернатор Алеш Міхл заявив: «Це не початок нового циклу підвищення ставок». Банківська рада побоюється, що дорогі енергоносії через конфлікт на Близькому Сході відобразяться на зарплатах, цінах на послуги та інфляційних очікуваннях. Інфляція в Чехії у жовтні сповільнилася до 2,4% і, за попередньою оцінкою, залишилася на тому ж рівні в листопаді.</p>",
-     "<p>Після засідання ČNB ринки швидко змінили прогноз: якщо наприкінці жовтня очікувалося зростання ставки до 4,75-5%, то тепер прогнозують лише одне-два подальших підвищення. Крона ослабла до євро з 24,33 до 24,47 крони за євро, місяць закрила близько 24,42, а до долара ослабла з 21,84 до приблизно 22,34. Американська базова інфляція PCE у жовтні зросла до 3,3%, ринки очікують, що ФРС у грудні знову підвищить ставки, а долар досяг найсильнішої позначки з весни 2025 року.</p>",
-     "<h3>Облігації як притулок</h3>",
-     "<p>Якісні державні облігації в листопаді відіграли роль безпечного притулку. Дохідність американських десятирічних облігацій завершила місяць близько 4,93%, німецьких 3,27%. Дохідність чеської десятирічної облігації знизилася з 5,39% у жовтні до 5,23%, але залишається поблизу двадцятирічних максимумів. Дохідність понад 5% річних при інфляції близько 2,5% це пропозиція, якої не було багато років.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Як змінилися чеські пайові фонди в листопаді 2026 року?",
-      "a": "Акційні фонди PIF-AK втратили в середньому близько 1%, спеціалізовані PIF-SPEC 1,2%, змішані PIF-MIX 0,8%. Облігаційні фонди PIF-DLUH додали 0,8%, фонди ризикованих облігацій PIF-HY 0,4%."
-     },
-     {
-      "q": "Що сталося з акціями Nvidia в листопаді 2026 року?",
-      "a": "12 листопада засновник Jensen Huang залишив компанію через скандал, акції впали на 48% від жовтневого максимуму. 23 листопада його повернули на посаду, і акції виросли на 31,5% за один день."
-     },
-     {
-      "q": "Чи підвищила ČNB ставку в листопаді 2026 року?",
-      "a": "Так, 5 листопада ČNB підвищила репо-ставку на 0,25 процентного пункту до 4%. Голосування було 4:3, губернатор Aleš Michl заявив, що це не початок нового циклу підвищення."
-     },
-     {
-      "q": "Як змінився курс крони в листопаді 2026 року?",
-      "a": "Крона ослабла до євро з 24,33 до 24,47 крони за євро, місяць закрила близько 24,42. До долара ослабла з 21,84 до приблизно 22,34 крони за долар."
-     }
-    ],
-    "impact": "Владельцы чешских паевых фондов увидели в ноябре снижение стоимости паёв на 0,8-1,2% в зависимости от типа фонда, но за последние 12 месяцев все категории остаются в плюсе. Ставка ČNB на уровне 4% означает более дорогие кредиты и привлекательные депозиты для вкладчиков.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "У листопаді 2026 року світові акції закрилися приблизно на 4% нижче, попри сильне відновлення в останній тиждень.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Індекс PIF-AK, що об'єднує близько 140 глобально диверсифікованих акційних фондів у кронах, у листопаді втратив у середньому близько 1%.",
-       "target": {
-        "block": 7,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Якісні облігаційні фонди (PIF-DLUH) за листопад додали 0,8%, але за рік заробили лише 1%.",
-       "target": {
-        "block": 8,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "5 листопада Чеський національний банк підвищив репо-ставку на 0,25 процентного пункту до 4%.",
-       "target": {
-        "block": 10,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [
-      {
-       "term": "репо-ставку",
-       "definition": "Ставка, яку Чеський національний банк встановлює своїм рішенням; у листопаді її підвищили на 0,25 процентного пункту до 4%.",
-       "target": {
-        "block": 10,
-        "paragraph": 1
-       }
-      }
-     ],
-     "checklist": null,
-     "body_sha256": "a29d0c8f2471db0b4672341860628602525f18b48b3376b1fdcd488a895d2a6a"
-    },
-    "context": {
-     "v": 1,
-     "before": "",
-     "assessment": "",
-     "refs": [],
-     "links": [
-      {
-       "slug": "nvidia-udvoila-vyruchku-do-115-8-mlrd-dollarov-za-kvartal",
-       "title": "Nvidia подвоїла виторг до 115,8 млрд доларів за квартал",
-       "desc": "Виторг Nvidia за третій квартал зріс на 103% до 115,8 млрд доларів, прибуток на 105% до 65,3 млрд. Компанія дала прогноз на Q4 вище очікувань…",
-       "date": "18 листопада 2026, 03:45",
-       "img": "https://img.24n.cz/p/2026/11/nvidia-udvoila-vyruchku-do-115-8-mlrd-dollarov-za-kvartal-9bbe78f0b8a6d357.webp",
-       "block": 4,
-       "phrase": "виручка склала 115,8 млрд доларів"
-      }
-     ],
-     "also": [
-      {
-       "slug": "openai-poteriala-10-9-mlrd-dollarov-za-kvartal-i-otlozhila-ipo",
-       "title": "OpenAI втратила 10,9 млрд доларів за квартал і відклала IPO",
-       "desc": "OpenAI у Q3 2026 отримала 10 млрд виручки при збитку 10,9 млрд, Anthropic виходить на біржу з оцінкою 1,26-1,41 трлн доларів, а CEO Nvidia Дженсен Хуанг…",
-       "date": "12 листопада 2026, 08:15",
-       "img": ""
-      },
-      {
-       "slug": "osnovatel-nvidia-dzhensen-khuang-zaiavil-o-zhelanii-vernutsia-v-kompan",
-       "title": "Засновник Nvidia Дженсен Хуанг заявив про бажання повернутися в компанію",
-       "desc": "Засновник Nvidia Дженсен Хуанг після відходу з посади CEO заявив про готовність повернутися. Петиція за нього зібрала 190 тисяч підписів, але рада…",
-       "date": "17 листопада 2026, 18:43",
-       "img": "https://img.24n.cz/p/2026/11/osnovatel-nvidia-dzhensen-khuang-zaiavil-o-zhelanii-vernutsi-84673e3f2e6c1f8f.webp"
-      }
-     ]
-    }
-   },
-   "rank": 35.0,
-   "thread": {
-    "slug": "shpionskii-skandal-vokrug-nvidia",
-    "title": {
-     "ru": "Шпионский скандал вокруг Nvidia",
-     "uk": "Шпигунський скандал навколо Nvidia"
-    },
-    "count": 5
-   },
-   "story": [
-    {
-     "slug": "osnovatel-nvidia-dzhensen-khuang-zaiavil-o-zhelanii-vernutsia-v-kompan",
-     "ru": "Основатель Nvidia Дженсен Хуанг заявил о желании вернуться в компанию",
-     "uk": "Засновник Nvidia Дженсен Хуанг заявив про бажання повернутися в компанію",
-     "published_at": "2026-11-17T18:43:29.579403+01:00",
-     "date": {
-      "ru": "17 ноября 2026, 18:43",
-      "uk": "17 листопада 2026, 18:43"
-     }
-    },
-    {
-     "slug": "openai-i-nvidia-naniali-ekspertov-po-kontrrazvedke-iz-za-ugroz",
-     "ru": "OpenAI и Nvidia наняли экспертов по контрразведке из-за угроз",
-     "uk": "OpenAI і Nvidia найняли експертів з контррозвідки через загрози",
-     "published_at": "2026-11-17T08:58:21.775422+01:00",
-     "date": {
-      "ru": "17 ноября 2026, 08:58",
-      "uk": "17 листопада 2026, 08:58"
-     }
-    },
-    {
-     "slug": "glava-nvidia-ensen-guang-ushel-v-otstavku-iz-za-romanov",
-     "ru": "Глава Nvidia Енсен Гуанг ушел в отставку из-за романов",
-     "uk": "Глава Nvidia Дженсен Гуанг пішов у відставку через романи",
-     "published_at": "2026-11-15T01:04:36.247507+01:00",
-     "date": {
-      "ru": "15 ноября 2026, 01:04",
-      "uk": "15 листопада 2026, 01:04"
-     }
-    },
-    {
-     "slug": "spetssluzhby-zapodozrili-znakomuiu-ensena-guanga-v-shpionazhe-v-polzu",
-     "ru": "Спецслужбы заподозрили знакомую Енсена Гуанга в шпионаже в пользу КНР",
-     "uk": "Спецслужби запідозрили знайому Jensen Huang у шпигунстві на користь КНР",
-     "published_at": "2026-11-09T01:44:08.531147+01:00",
-     "date": {
-      "ru": "9 ноября 2026, 01:44",
-      "uk": "9 листопада 2026, 01:44"
-     }
-    }
-   ]
   }
  ],
  "stories": [
