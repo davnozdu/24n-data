@@ -1,8 +1,257 @@
 {
- "updated_at": "2026-12-16T16:58:10+00:00",
+ "updated_at": "2026-12-16T17:24:17+00:00",
  "count": 300,
  "generated_by": "autopost",
  "articles": [
+  {
+   "id": "n10506",
+   "ai_assisted": true,
+   "slug": "obval-skaly-ostanovil-poezda-mezhdu-davle-i-iilove-do-voskresenia",
+   "source": "prazsky.denik.cz",
+   "original_url": "https://prazsky.denik.cz/kraj-a-okoli/vlaky-mezi-davli-a-jilovym-u-prahy-kvuli-sesuvu-pudy-nepojedou-az-do-nedele/?utm_source=rss&utm_medium=feed-vse&utm_campaign=prazsky.denik.cz&utm_content=kraj-a-okoli",
+   "top": true,
+   "tags": [
+    "kriminal",
+    "praha"
+   ],
+   "published_at": "2026-12-16T18:24:16.484182+01:00",
+   "time": {
+    "ru": "только что",
+    "uk": "щойно"
+   },
+   "date": {
+    "ru": "16 декабря 2026, 18:24",
+    "uk": "16 грудня 2026, 18:24"
+   },
+   "ru": {
+    "title": "Обвал скалы остановил поезда между Давле и Йилове до воскресенья",
+    "lede": "Движение поездов на участке Давле - Йилове остановлено до воскресенья из-за обвала скалы на железнодорожный путь, сообщила Администрация железных дорог.",
+    "meta_description": "Обвал скалы на железной дороге между Давлей и Йиловым привел к остановке движения поездов до воскресенья. Действует замещающая автобусная перевозка.",
+    "paras": [
+     "Движение поездов на участке Давле - Йилове у Праги остановлено из-за обвала скалы на железнодорожный путь. Инцидент был зафиксирован во вторник, 13 декабря, около 16:00. По данным Справы железница, движение не возобновится до воскресенья, 17 декабря.",
+     "<h3>Работы по устранению последствий</h3><p>В среду утром на месте происшествия геодезист проверил состояние пути и склона. Сейчас идут изыскания и расчистка; когда восстановят движение, станет ясно после оценки устойчивости грунта.</p>",
+     "<h3>Замещающая автобусная перевозка</h3><p>Для пассажиров организованы две линии замещающей автобусной перевозки. Первая линия курсирует между Давле и Йилове у Праги, вторая - между Лука под Медник и Йилове у Праги на площади, с возможностью пересадки на первую линию. Автобусы также останавливаются в Петров, в части Хломека. В Лука под Медник автобусы отправляются на пять минут раньше запланированного времени отправления поездов.",
+     "<h3>Дополнительная информация</h3><p>Пассажиры могут пользоваться регулярными автобусными линиями PID 441 и 444, где признаются проездные документы Ческе драг. Железнодорожная трасса из Праги до Черчаны, известная как Посазавски пацифик, проходит по живописным долинам Влтавы и Сазавы.</p>",
+     "<blockquote>«На месте продолжаются изыскательские и расчистные работы. Предполагаемый срок восстановления движения - до воскресенья, время будет уточняться по оценке стабильности грунта», отметил Мартин Кавка из Справы железница.</blockquote>"
+    ],
+    "faq": [
+     {
+      "q": "Когда снова поедут поезда между Давлей и Йиловым у Праги?",
+      "a": "По данным Správa železnic, движение планируют восстановить до воскресенья; точное время будут уточнять по оценке устойчивости грунта."
+     },
+     {
+      "q": "Ходят ли автобусы вместо поездов?",
+      "a": "Да, действуют две линии замещающей автобусной перевозки: Davle - Jílové u Prahy и Luka pod Medníkem - Jílové u Prahy náměstí с пересадкой на первую линию."
+     },
+     {
+      "q": "Где останавливаются замещающие автобусы?",
+      "a": "Среди остановок: Davle, obec; Petrov, Chlomek; Petrov; Jílové u Prahy, Náměstí; Jílové u Prahy, Borek; Jílové u Prahy, Luka pod Medníkem, Nádraží (только линия 2)."
+     },
+     {
+      "q": "Принимают ли проездные České dráhy в обычных автобусах?",
+      "a": "Да, проездные документы ČD признаются в регулярных линиях PID 441 и 444."
+     }
+    ],
+    "impact": "Передвижение на участке между Давлей и Йиловым будет ограничено до воскресенья, но доступны альтернативные маршруты на автобусах. Пассажиры могут использовать проездные на регулярных автобусах PID.",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Движение на участке Давле - Йилове остановлено из-за обвала скалы на путь, произошедшего во вторник 13 декабря около 16:00.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "По данным Справы железница, движение не возобновится до воскресенья, 17 декабря.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "В среду утром геодезист проверил состояние пути и склона, сейчас идут изыскания и расчистка.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Пассажиры могут пользоваться автобусными линиями PID 441 и 444, где признаются проездные документы Ческе драг.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [
+      {
+       "term": "Справы железница",
+       "definition": "Администрация железных дорог — ведомство, которое сообщило о сроках остановки движения.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "term": "PID",
+       "definition": "Пражская интегрированная транспортная система, в которую входят упомянутые автобусные линии.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      },
+      {
+       "term": "Посазавски пацифик",
+       "definition": "Посазавски пацифик — народное название двух чешских железнодорожных линий: Прага — Вране над Влтавой — Черчаны (210) и Черчаны — Светла над Сазавой (212).",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      }
+     ],
+     "checklist": null,
+     "body_sha256": "85d1c6187c76939bd5ab1b6578130609493a461b0a0a46a1c83fb0b8911184a4"
+    },
+    "context": {
+     "v": 1,
+     "before": "",
+     "assessment": "",
+     "refs": [],
+     "links": [],
+     "also": [
+      {
+       "slug": "na-piati-zheleznodorozhnykh-uchastkakh-chekhii-derevia-zablokirovali-p",
+       "title": "На пяти железнодорожных участках Чехии деревья заблокировали поезда",
+       "desc": "Из-за размягченной почвы упавшие деревья заблокировали движение поездов в нескольких краях Чехии. Читайте подробности о происшествиях и восстановлении…",
+       "date": "11 декабря 2026, 01:43",
+       "img": "https://img.24n.cz/p/2026/12/na-piati-zheleznodorozhnykh-uchastkakh-chekhii-derevia-zablo-5bb54a474f36aeda.jpeg"
+      }
+     ]
+    }
+   },
+   "uk": {
+    "title": "Обвал скелі зупинив потяги між Давле та Їлове до неділі",
+    "lede": "Рух потягів на ділянці Давле - Їлове зупинено до неділі через обвал скелі на залізничну колію, повідомила Адміністрація залізниць.",
+    "meta_description": "Обвал скелі на залізниці між Давле та Їлове призвів до зупинки руху потягів до неділі. Діє замісне автобусне перевезення.",
+    "paras": [
+     "Рух потягів на ділянці Давле - Їлове під Прагою зупинено через обвал скелі на залізничну колію. Інцидент зафіксували у вівторок, 13 грудня, близько 16:00. За даними Správa železnic, рух не відновлять до неділі, 17 грудня.",
+     "<h3>Роботи з усунення наслідків</h3><p>У середу вранці на місці події геодезист перевірив стан колії та схилу. Зараз тривають дослідження й розчищення; коли відновлять рух, стане зрозуміло після оцінки стійкості ґрунту.</p>",
+     "<h3>Замісне автобусне перевезення</h3><p>Для пасажирів організували дві лінії замісного автобусного перевезення. Перша лінія курсує між Давле та Їлове під Прагою, друга - між Лука під Медніком і Їлове під Прагою на площі, з можливістю пересадки на першу лінію. Автобуси також зупиняються в Петрові, у частині Хломека. У Лука під Медніком автобуси вирушають на п'ять хвилин раніше за запланований час відправлення потягів.",
+     "<h3>Додаткова інформація</h3><p>Пасажири можуть користуватися регулярними автобусними лініями PID 441 і 444, де визнаються проїзні документи České dráhy. Залізнична траса з Праги до Черчани, відома як Посазавський пацифік, проходить мальовничими долинами Влтави й Сазави.</p>",
+     "<blockquote>«На місці тривають дослідницькі та розчисні роботи. Орієнтовний термін відновлення руху - до неділі, час уточнюватимуть за оцінкою стабільності ґрунту», зазначив Мартін Кавка з Správa železnic.</blockquote>"
+    ],
+    "faq": [
+     {
+      "q": "Коли знову поїдуть потяги між Давле та Їлове під Прагою?",
+      "a": "За даними Správa železnic, рух планують відновити до неділі; точний час уточнюватимуть за оцінкою стійкості ґрунту."
+     },
+     {
+      "q": "Чи ходять автобуси замість потягів?",
+      "a": "Так, діють дві лінії замісного автобусного перевезення: Davle - Jílové u Prahy і Luka pod Medníkem - Jílové u Prahy náměstí з пересадкою на першу лінію."
+     },
+     {
+      "q": "Де зупиняються замісні автобуси?",
+      "a": "Серед зупинок: Davle, obec; Petrov, Chlomek; Petrov; Jílové u Prahy, Náměstí; Jílové u Prahy, Borek; Jílové u Prahy, Luka pod Medníkem, Nádraží (лише лінія 2)."
+     },
+     {
+      "q": "Чи приймають проїзні České dráhy у звичайних автобусах?",
+      "a": "Так, проїзні документи ČD визнаються в регулярних лініях PID 441 і 444."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Рух потягів на ділянці Давле - Їлове зупинено через обвал скелі на колію, і до неділі 17 грудня його не відновлять.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "У середу вранці геодезист перевірив стан колії та схилу, тривають дослідження й розчищення.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Пасажири можуть користуватися автобусними лініями PID 441 і 444, де діють проїзні документи České dráhy.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [
+      {
+       "term": "Správa železnic",
+       "definition": "Адміністрація залізниць, яка за даними тексту повідомила, що рух не відновлять до неділі.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "term": "PID",
+       "definition": "Празька інтегрована транспортна система, до регулярних автобусних ліній якої належать 441 і 444.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      }
+     ],
+     "checklist": null,
+     "body_sha256": "e7f93be337b956397e5c7b3331ab8d16b73619a89e4f865f83429f5190fe4d02"
+    },
+    "context": {
+     "v": 1,
+     "before": "",
+     "assessment": "",
+     "refs": [],
+     "links": [],
+     "also": [
+      {
+       "slug": "na-piati-zheleznodorozhnykh-uchastkakh-chekhii-derevia-zablokirovali-p",
+       "title": "На п'яти залізничних ділянках Чехії дерева заблокували поїзди",
+       "desc": "Через розм'яклий ґрунт повалені дерева заблокували рух поїздів у кількох краях Чехії. Читайте подробиці про пригоди та відновлення руху.",
+       "date": "11 грудня 2026, 01:43",
+       "img": "https://img.24n.cz/p/2026/12/na-piati-zheleznodorozhnykh-uchastkakh-chekhii-derevia-zablo-5bb54a474f36aeda.jpeg"
+      }
+     ]
+    }
+   },
+   "rank": 125.0,
+   "sources": [
+    {
+     "domain": "cd.cz",
+     "official": true,
+     "url": "https://www.cd.cz/jizdni-rad/omezeni-provozu/mimoradnost/26555/",
+     "title": "Mimořádnost v provozu | České dráhy"
+    },
+    {
+     "domain": "irozhlas.cz",
+     "official": false,
+     "url": "https://www.irozhlas.cz/zpravy-domov/kvuli-sesuvu-skaly-bude-zeleznice-u-prahy-az-do-nedele-neprujezdna-odklizeci_2612161314_eml",
+     "title": "Železniční trať u Prahy zůstává po sesuvu skály neprůjezdná |  iROZHLAS - spolehlivé zprávy"
+    },
+    {
+     "domain": "mastodon.rozhlas.cz",
+     "official": false,
+     "url": "https://mastodon.rozhlas.cz/@irozhlas/117796178535731545",
+     "title": "iROZHLAS.cz: \"Železniční trať mezi Davlí a J…\" - Český rozhlas"
+    }
+   ],
+   "show_sources": true,
+   "corroboration": 3,
+   "official_url": "https://www.cd.cz/jizdni-rad/omezeni-provozu/mimoradnost/26555/",
+   "image_url": "https://img.24n.cz/p/2026/12/obval-skaly-ostanovil-poezda-mezhdu-davle-i-iilove-do-voskre-01a38bf4acfe1dca.webp",
+   "image_w": 1366,
+   "image_h": 768
+  },
   {
    "id": "n10505",
    "ai_assisted": true,
@@ -16,8 +265,8 @@
    ],
    "published_at": "2026-12-16T17:58:09.307417+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "26 минут назад",
+    "uk": "26 хвилин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 17:58",
@@ -1183,8 +1432,8 @@
    ],
    "published_at": "2026-12-16T16:17:38.741744+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "16 декабря 2026, 16:17",
@@ -2353,8 +2602,8 @@
    ],
    "published_at": "2026-12-16T15:15:21.647781+01:00",
    "time": {
-    "ru": "2 часа назад",
-    "uk": "2 години тому"
+    "ru": "3 часа назад",
+    "uk": "3 години тому"
    },
    "date": {
     "ru": "16 декабря 2026, 15:15",
@@ -2612,7 +2861,7 @@
      ]
     }
    },
-   "rank": 110.0,
+   "rank": 109.764,
    "sources": [
     {
      "domain": "szpi.gov.cz",
@@ -2668,8 +2917,8 @@
    ],
    "published_at": "2026-12-16T14:13:09.041410+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "16 декабря 2026, 14:13",
@@ -2879,7 +3128,7 @@
      ]
     }
    },
-   "rank": 81.111,
+   "rank": 80.596,
    "sources": [
     {
      "domain": "spotrebitelov.cz",
@@ -2923,8 +3172,8 @@
    ],
    "published_at": "2026-12-16T14:13:09.041410+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "16 декабря 2026, 14:13",
@@ -3117,7 +3366,7 @@
      ]
     }
    },
-   "rank": 86.057,
+   "rank": 85.51,
    "sources": [
     {
      "domain": "hottub.news",
@@ -3141,8 +3390,8 @@
    ],
    "published_at": "2026-12-16T14:13:09.041410+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "16 декабря 2026, 14:13",
@@ -3352,7 +3601,7 @@
      "body_sha256": "2ce6a043bebdd07a3d90ee6e3e2ad9af4906063ec26c1602060772a1599fc0ca"
     }
    },
-   "rank": 110.786,
+   "rank": 110.082,
    "sources": [
     {
      "domain": "www2.mediaguru.cz",
@@ -3380,8 +3629,8 @@
    ],
    "published_at": "2026-12-16T13:06:56.430531+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 13:06",
@@ -3539,7 +3788,7 @@
      ]
     }
    },
-   "rank": 92.456,
+   "rank": 91.859,
    "image_url": "https://img.24n.cz/p/2026/12/praga-s-1-ianvaria-razreshit-studentam-podtverzhdat-lgotu-on-59b4c53f261ef1f1.webp",
    "images": [
     "https://www.nasepraha.cz/wp-content/uploads/2026/12/Studenti-u-tramvaje-22-v-Praze-820x590.jpg"
@@ -3560,8 +3809,8 @@
    ],
    "published_at": "2026-12-16T13:06:56.430531+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 13:06",
@@ -3799,7 +4048,7 @@
      "also": []
     }
    },
-   "rank": 121.653,
+   "rank": 120.867,
    "story": [
     {
      "slug": "sud-v-prage-vynes-prigovor-za-napadenie-na-bezdomnogo-iz-sotssetei",
@@ -3851,8 +4100,8 @@
    ],
    "published_at": "2026-12-16T13:06:56.430531+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 13:06",
@@ -4030,7 +4279,7 @@
      "body_sha256": "295a2f4be91e96d4b241b2264e6178d43ebb00ae263dd7b9ceb8a0ec3366329c"
     }
    },
-   "rank": 116.787,
+   "rank": 116.032,
    "image_url": "https://img.24n.cz/p/2026/12/sud-chekhii-priznal-arendu-bessrochnoi-iz-za-korotkikh-dogov-06c57fdee5ced220.webp",
    "image_w": 1200,
    "image_h": 674
@@ -4227,7 +4476,7 @@
      "body_sha256": "953a19425917adb868be32a4cac062a6334a5c197515fbe8287b3d7d076316e6"
     }
    },
-   "rank": 60.344,
+   "rank": 59.951,
    "image_url": "https://img.24n.cz/p/2026/10/cesky-mejdan-2025-o2-arena-predlozhit-tri-zhivykh-kontserta-512a4984304fda79.webp",
    "image_w": 630,
    "image_h": 354
@@ -4560,7 +4809,7 @@
      ]
     }
    },
-   "rank": 111.916,
+   "rank": 111.18,
    "thread": {
     "slug": "rost-tsen-na-gaz-v-evrope",
     "title": {
@@ -5105,7 +5354,7 @@
      "body_sha256": "b77405f1e2051a0ff577e48d1643de689c59090061bab42dded3e7abc86c145d"
     }
    },
-   "rank": 96.891,
+   "rank": 96.249,
    "sources": [
     {
      "domain": "prazskypatriot.cz",
@@ -5378,7 +5627,7 @@
      ]
     }
    },
-   "rank": 94.991,
+   "rank": 94.362,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -5689,7 +5938,7 @@
      ]
     }
    },
-   "rank": 83.849,
+   "rank": 83.289,
    "story": [
     {
      "slug": "ryanair-predupredil-o-roste-tsen-na-aviabilety-zimoi-neft-bet-rekordy",
@@ -5991,7 +6240,7 @@
      ]
     }
    },
-   "rank": 58.412,
+   "rank": 58.022,
    "sources": [
     {
      "domain": "novina.cz",
@@ -6365,7 +6614,7 @@
      ]
     }
    },
-   "rank": 81.965,
+   "rank": 81.418,
    "thread": {
     "slug": "proryvy-v-kvantovykh-vychisleniiakh",
     "title": {
@@ -6479,8 +6728,8 @@
    ],
    "published_at": "2026-12-16T10:23:28.920811+01:00",
    "time": {
-    "ru": "7 часов назад",
-    "uk": "7 годин тому"
+    "ru": "8 часов назад",
+    "uk": "8 годин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 10:23",
@@ -6690,7 +6939,7 @@
      ]
     }
    },
-   "rank": 95.255,
+   "rank": 94.614,
    "sources": [
     {
      "domain": "praha5.cz",
@@ -6951,7 +7200,7 @@
      ]
     }
    },
-   "rank": 112.935,
+   "rank": 112.168,
    "sources": [
     {
      "domain": "collector.com.tr",
@@ -6972,7 +7221,7 @@
    "slug": "sud-chekhii-predupredil-ob-ugroze-nezavisimosti-iz-za-reformy",
    "source": "ceskenoviny.cz",
    "original_url": "http://www.ceskenoviny.cz/zpravy/ns-plan-na-zmeny-v-odpovednosti-soudcu-ohrozi-nezavislost-i-vysetrovani-kauz/2916331?utm_source=rss&utm_medium=feed",
-   "top": true,
+   "top": false,
    "tags": [
     "zakon",
     "cesko"
@@ -7286,8 +7535,8 @@
    ],
    "published_at": "2026-12-16T09:14:21.057818+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 09:14",
@@ -7516,7 +7765,7 @@
      ]
     }
    },
-   "rank": 96.309
+   "rank": 95.649
   },
   {
    "id": "n10479",
@@ -7708,7 +7957,7 @@
      "body_sha256": "5862ca751554c575cdec5828523503b19befc2927e04024a6ed99b3f798d5c3d"
     }
    },
-   "rank": 93.018,
+   "rank": 92.364,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -7742,8 +7991,8 @@
    ],
    "published_at": "2026-12-16T07:11:24.924305+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 07:11",
@@ -7960,7 +8209,7 @@
      ]
     }
    },
-   "rank": 93.201
+   "rank": 92.541
   },
   {
    "id": "n10477",
@@ -7975,8 +8224,8 @@
    ],
    "published_at": "2026-12-16T07:11:24.924305+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 07:11",
@@ -8168,7 +8417,7 @@
      ]
     }
    },
-   "rank": 88.763,
+   "rank": 88.135,
    "sources": [
     {
      "domain": "novinky.cz",
@@ -8208,8 +8457,8 @@
    ],
    "published_at": "2026-12-16T07:11:24.924305+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 07:11",
@@ -8403,7 +8652,7 @@
      "also": []
     }
    },
-   "rank": 75.449,
+   "rank": 74.914,
    "story": [
     {
      "slug": "premer-andrei-babish-poobeshchal-ne-zakryvat-roddoma-v-chekhii",
@@ -8429,8 +8678,8 @@
    ],
    "published_at": "2026-12-16T06:01:52.504577+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 06:01",
@@ -8789,7 +9038,7 @@
      ]
     }
    },
-   "rank": 87.089,
+   "rank": 86.46,
    "image_url": "https://img.24n.cz/p/2026/12/plzenskii-krai-ishchet-desiatki-priemnykh-semei-dlia-sester-1dd604f935ee1a7e.webp",
    "image_w": 1200,
    "image_h": 675
@@ -8807,8 +9056,8 @@
    ],
    "published_at": "2026-12-16T04:23:00.008416+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 04:23",
@@ -9006,7 +9255,7 @@
      "body_sha256": "fc107f1aa5ff5f815c24039a0db999292f6bbadc0b31f1199d19750538912e60"
     }
    },
-   "rank": 78.356,
+   "rank": 77.774,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -9222,7 +9471,7 @@
      ]
     }
    },
-   "rank": 58.72,
+   "rank": 58.279,
    "sources": [
     {
      "domain": "pardubice.rozhlas.cz",
@@ -9561,7 +9810,7 @@
      ]
     }
    },
-   "rank": 71.302,
+   "rank": 70.768,
    "image_url": "https://img.24n.cz/p/2026/12/veterinary-napomnili-o-zaprete-kormit-kur-ostatkami-so-stola-79694f5a0ea52b24.webp",
    "image_w": 1366,
    "image_h": 768
@@ -9579,8 +9828,8 @@
    ],
    "published_at": "2026-12-16T03:14:36.678739+01:00",
    "time": {
-    "ru": "14 часов назад",
-    "uk": "14 годин тому"
+    "ru": "15 часов назад",
+    "uk": "15 годин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 03:14",
@@ -9835,7 +10084,7 @@
      ]
     }
    },
-   "rank": 91.369,
+   "rank": 90.677,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -10082,7 +10331,7 @@
      "body_sha256": "c1aac5372b2b436ac8b61bb76c01cfd852e0c8403bfa0fd8c6ca542d3aa4fc2b"
     }
    },
-   "rank": 78.091,
+   "rank": 77.494,
    "sources": [
     {
      "domain": "hottub.news",
@@ -10111,8 +10360,8 @@
    ],
    "published_at": "2026-12-16T02:11:33.760528+01:00",
    "time": {
-    "ru": "15 часов назад",
-    "uk": "15 годин тому"
+    "ru": "16 часов назад",
+    "uk": "16 годин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 02:11",
@@ -10473,7 +10722,7 @@
      ]
     }
    },
-   "rank": 95.407,
+   "rank": 94.672,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -10567,8 +10816,8 @@
    ],
    "published_at": "2026-12-16T01:05:28.800218+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 01:05",
@@ -10756,7 +11005,7 @@
      ]
     }
    },
-   "rank": 79.954,
+   "rank": 79.325,
    "image_url": "https://img.24n.cz/p/2026/12/praga-voshla-v-top-12-gorodov-evropy-dlia-gostinichnogo-bizn-fac1a78c97eb11ca.webp",
    "image_w": 1200,
    "image_h": 674
@@ -10774,8 +11023,8 @@
    ],
    "published_at": "2026-12-16T01:05:28.800218+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 01:05",
@@ -11155,7 +11404,7 @@
      ]
     }
    },
-   "rank": 73.557,
+   "rank": 72.979,
    "thread": {
     "slug": "antinarkoticheskaia-politika-perekhodit-v-minzdrav",
     "title": {
@@ -11230,8 +11479,8 @@
    ],
    "published_at": "2026-12-16T00:01:50.551746+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 00:01",
@@ -11531,7 +11780,7 @@
      ]
     }
    },
-   "rank": 90.185,
+   "rank": 89.462,
    "story": [
     {
      "slug": "sud-v-litomerzhitse-nachal-protsess-o-vziatke-za-uvolnenie",
@@ -11849,7 +12098,7 @@
      ]
     }
    },
-   "rank": 73.818,
+   "rank": 73.221,
    "thread": {
     "slug": "smena-getmana-v-liberetskom-krae",
     "title": {
@@ -11965,8 +12214,8 @@
    ],
    "published_at": "2026-12-15T22:23:46.969655+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "15 декабря 2026, 22:23",
@@ -12324,7 +12573,7 @@
      "also": []
     }
    },
-   "rank": 102.682,
+   "rank": 101.834,
    "thread": {
     "slug": "spory-o-finansirovanii-cheshskogo-zdravookhraneniia",
     "title": {
@@ -12817,7 +13066,7 @@
      ]
     }
    },
-   "rank": 70.703,
+   "rank": 70.112,
    "thread": {
     "slug": "ano-pobezhdaet-na-vyborakh-no-teriaet-vlast",
     "title": {
@@ -12921,8 +13170,8 @@
    ],
    "published_at": "2026-12-15T21:17:51.635878+01:00",
    "time": {
-    "ru": "20 часов назад",
-    "uk": "20 годин тому"
+    "ru": "21 час назад",
+    "uk": "21 годину тому"
    },
    "date": {
     "ru": "15 декабря 2026, 21:17",
@@ -13146,7 +13395,7 @@
      ]
     }
    },
-   "rank": 81.177,
+   "rank": 80.491,
    "sources": [
     {
      "domain": "npi.cz",
@@ -13177,8 +13426,8 @@
    ],
    "published_at": "2026-12-15T21:17:51.635878+01:00",
    "time": {
-    "ru": "20 часов назад",
-    "uk": "20 годин тому"
+    "ru": "21 час назад",
+    "uk": "21 годину тому"
    },
    "date": {
     "ru": "15 декабря 2026, 21:17",
@@ -13480,7 +13729,7 @@
      ]
     }
    },
-   "rank": 67.838,
+   "rank": 67.629,
    "sources": [
     {
      "domain": "zastarouprahu.cz",
@@ -13507,8 +13756,8 @@
    ],
    "published_at": "2026-12-15T21:01:10.944071+01:00",
    "time": {
-    "ru": "20 часов назад",
-    "uk": "20 годин тому"
+    "ru": "21 час назад",
+    "uk": "21 годину тому"
    },
    "date": {
     "ru": "15 декабря 2026, 21:01",
@@ -13566,7 +13815,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 62.221
+   "rank": 61.693
   },
   {
    "id": "n10459",
@@ -13772,7 +14021,7 @@
      "body_sha256": "945e765c3a87ab57d1b767059e236dd8740f015facf5452c44625ba661de9b50"
     }
    },
-   "rank": 66.252,
+   "rank": 65.686,
    "image_url": "https://img.24n.cz/p/2026/12/palata-deputatov-odobrila-zakon-protiv-slapp-iskov-21bef19f87cd6690.webp",
    "image_w": 1200,
    "image_h": 675
@@ -14030,7 +14279,7 @@
      ]
     }
    },
-   "rank": 75.709
+   "rank": 75.049
   },
   {
    "id": "n10457",
@@ -14257,7 +14506,7 @@
      "body_sha256": "e4c0fa05bbe375529511842f296882f9b934a9f27b4972a203d280fecf0bd6be"
     }
    },
-   "rank": 59.98,
+   "rank": 59.446,
    "image_url": "https://img.24n.cz/p/2026/12/waste-solutions-poluchila-57-starykh-shpal-spravy-zeleznic-21930f030c567611.webp",
    "image_w": 1600,
    "image_h": 1066
@@ -14468,7 +14717,7 @@
      ]
     }
    },
-   "rank": 92.415
+   "rank": 92.124
   },
   {
    "id": "n10455",
@@ -14527,7 +14776,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 57.829,
+   "rank": 57.313,
    "forecast": true
   },
   {
@@ -14903,7 +15152,7 @@
      ]
     }
    },
-   "rank": 44.828,
+   "rank": 44.419,
    "image_url": "https://img.24n.cz/p/2026/12/logitech-vypustil-krasnye-astro-a50-x-s-khabom-na-dve-konsol-751dc1ba8f3ae47d.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -15119,7 +15368,7 @@
      ]
     }
    },
-   "rank": 61.345,
+   "rank": 60.779,
    "image_url": "https://img.24n.cz/p/2026/12/iungvirt-sozdal-biriuzovye-vazy-dlia-prazhskoi-kofeini-tsafe-397efc33deae852c.webp",
    "image_w": 1366,
    "image_h": 768
@@ -15311,7 +15560,7 @@
      "body_sha256": "565083d77c0ddca8225b3da0ef0102cbfec31231a5e2752ff01eb8774ff4e3fe"
     }
    },
-   "rank": 57.937,
+   "rank": 57.403,
    "image_url": "https://img.24n.cz/p/2026/12/foodora-prekratila-dostavku-robotami-v-prage-iz-za-nizkogo-s-50faa8d4ed8ef2f8.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -15504,7 +15753,7 @@
      "body_sha256": "9ac960d4c045d6b3d10ff55f439ca67abad80ad2d5efa56026e7f64c9944856c"
     }
    },
-   "rank": 69.956,
+   "rank": 69.296,
    "image_url": "https://img.24n.cz/p/2026/12/sud-v-takhove-opravdal-okhrannika-tureka-po-delu-o-smerti-rz-d103c98d20f4baa8.webp",
    "image_w": 1200,
    "image_h": 675
@@ -15945,7 +16194,7 @@
      ]
     }
    },
-   "rank": 76.619,
+   "rank": 75.896,
    "thread": {
     "slug": "biudzhetnyi-defitsit-i-rost-gosdolga-chekhii",
     "title": {
@@ -16233,7 +16482,7 @@
      ]
     }
    },
-   "rank": 72.484,
+   "rank": 71.792,
    "image_url": "https://img.24n.cz/p/2026/12/ferrari-iz-avtosalona-advantage-cars-sbilo-liudei-na-ostanov-f72f141180380f8b.webp",
    "image_w": 1200,
    "image_h": 675
@@ -16717,7 +16966,7 @@
      ]
     }
    },
-   "rank": 75.779,
+   "rank": 75.056,
    "thread": {
     "slug": "edinoe-sotsialnoe-posobie-v-chekhii",
     "title": {
@@ -17204,7 +17453,7 @@
      "also": []
     }
    },
-   "rank": 65.895,
+   "rank": 65.266,
    "thread": {
     "slug": "edinoe-sotsialnoe-posobie-v-chekhii",
     "title": {
@@ -17517,7 +17766,7 @@
      ]
     }
    },
-   "rank": 65.895,
+   "rank": 65.266,
    "image_url": "https://img.24n.cz/p/2026/12/iz-veny-v-znoimo-pustili-vechernii-poezd-s-pribytiem-v-22-36-75d2fc53482a0143.webp",
    "image_w": 1600,
    "image_h": 902
@@ -17714,7 +17963,7 @@
      ]
     }
    },
-   "rank": 61.709,
+   "rank": 61.112,
    "image_url": "https://img.24n.cz/p/2026/12/v-dolni-brzhezhanakh-otkryli-dom-dlia-liudei-s-dementsiei-na-945d9c83c5475fa3.webp",
    "image_w": 1366,
    "image_h": 768
@@ -18084,7 +18333,7 @@
      ]
     }
    },
-   "rank": 63.905,
+   "rank": 63.276,
    "thread": {
     "slug": "antinarkoticheskaia-politika-perekhodit-v-minzdrav",
     "title": {
@@ -18386,7 +18635,7 @@
      ]
     }
    },
-   "rank": 71.574,
+   "rank": 70.87,
    "sources": [
     {
      "domain": "prazska.drbna.cz",
@@ -18654,7 +18903,7 @@
      "also": []
     }
    },
-   "rank": 53.657,
+   "rank": 53.123,
    "thread": {
     "slug": "premery-kino-do-kontsa-2026",
     "title": {
@@ -18918,7 +19167,7 @@
      ]
     }
    },
-   "rank": 70.701,
+   "rank": 69.997,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -19213,7 +19462,7 @@
      ]
     }
    },
-   "rank": 74.299,
+   "rank": 73.551,
    "thread": {
     "slug": "epidemiia-grippa-v-chekhii",
     "title": {
@@ -19787,7 +20036,7 @@
      ]
     }
    },
-   "rank": 79.797,
+   "rank": 79.536,
    "thread": {
     "slug": "reforma-stroitelnogo-zakona-v-chekhii",
     "title": {
@@ -20100,7 +20349,7 @@
      ]
     }
    },
-   "rank": 65.558
+   "rank": 64.898
   },
   {
    "id": "n10437",
@@ -20316,7 +20565,7 @@
      ]
     }
    },
-   "rank": 69.929,
+   "rank": 69.225,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -20550,7 +20799,7 @@
      "body_sha256": "88d4b1b770db4726cc5972e77041ec9d7887d33b44b451ce5725d1451bae686b"
     }
    },
-   "rank": 55.398
+   "rank": 54.832
   },
   {
    "id": "n10435",
@@ -20934,7 +21183,7 @@
      ]
     }
    },
-   "rank": 81.454,
+   "rank": 80.611,
    "thread": {
     "slug": "urozhai-v-chekhii-upal-iz-za-zasukhi",
     "title": {
@@ -21207,7 +21456,7 @@
      ]
     }
    },
-   "rank": 63.826,
+   "rank": 63.165,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -21309,7 +21558,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 50.683
+   "rank": 50.148
   },
   {
    "id": "n10432",
@@ -21569,7 +21818,7 @@
      ]
     }
    },
-   "rank": 59.213,
+   "rank": 58.584,
    "story": [
     {
      "slug": "chekhiia-dostroit-35-km-trassy-d35-za-71-milliard-kron-pravitelstvo-od",
@@ -21803,7 +22052,7 @@
      ]
     }
    },
-   "rank": 43.844,
+   "rank": 43.373,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-zaderzhala-podzhigatelia-iz-bruntalsko-s-ushcherbo-a902f70cdc3c3529.webp",
    "image_w": 691,
    "image_h": 461
@@ -22104,7 +22353,7 @@
      ]
     }
    },
-   "rank": 68.689,
+   "rank": 67.941,
    "story": [
     {
      "slug": "naselenie-chekhii-sokratilos-vpervye-za-piat-let-minus-12-tysiach-za-p",
@@ -22373,7 +22622,7 @@
      ]
     }
    },
-   "rank": 48.383
+   "rank": 47.849
   },
   {
    "id": "n10428",
@@ -22579,7 +22828,7 @@
      "body_sha256": "ab4c5c736904766b93e7fdf0eddcc7474791c9c60fe232eac7b62923239a9967"
     }
    },
-   "rank": 50.502,
+   "rank": 49.936,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-zaderzhala-chetverykh-posle-vzloma-20-iacheek-poch-ec9021a876c30a45.webp",
    "video": {
     "kind": "iframe",
@@ -22905,7 +23154,7 @@
      ]
     }
    },
-   "rank": 62.846,
+   "rank": 62.142,
    "thread": {
     "slug": "snizhenie-komissii-i-reiting-provaiderov-dip",
     "title": {
@@ -23229,7 +23478,7 @@
      ]
     }
    },
-   "rank": 42.958,
+   "rank": 42.455,
    "image_url": "https://img.24n.cz/p/2026/12/travma-kolena-lishila-tsvachkovu-garvarda-i-ona-sozdala-star-21eafe9876e56998.webp",
    "video": {
     "kind": "iframe",
@@ -23513,7 +23762,7 @@
      ]
     }
    },
-   "rank": 52.902,
+   "rank": 52.273,
    "thread": {
     "slug": "chipy-dlia-oplaty-v-nogtiakh",
     "title": {
@@ -23974,7 +24223,7 @@
      ]
     }
    },
-   "rank": 53.969,
+   "rank": 53.309,
    "thread": {
     "slug": "reforma-stroitelnogo-zakona-v-chekhii",
     "title": {
@@ -24291,7 +24540,7 @@
      ]
     }
    },
-   "rank": 56.539,
+   "rank": 55.847,
    "image_url": "https://img.24n.cz/p/2026/12/pravitelstvo-andreia-babisha-vypolnilo-tret-zadach-za-pervyi-baa3e66a2910f36e.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/pravitelstvo-andreia-babisha-vypolnilo-tret-zadach-za-pervyi-2f9016fc2dbb05db.webp",
@@ -24746,7 +24995,7 @@
      ]
     }
    },
-   "rank": 52.328,
+   "rank": 51.668,
    "image_url": "https://img.24n.cz/p/2026/12/pochti-27-molodykh-chekhov-perezhili-v-detstve-seksualnoe-na-f1d26c01e484d7c5.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/pochti-27-molodykh-chekhov-perezhili-v-detstve-seksualnoe-na-68afbd8264894e64.webp"
@@ -25049,7 +25298,7 @@
      ]
     }
    },
-   "rank": 50.653,
+   "rank": 49.993,
    "sources": [
     {
      "domain": "plus.rozhlas.cz",
@@ -25468,7 +25717,7 @@
      ]
     }
    },
-   "rank": 45.829,
+   "rank": 45.232,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -25820,7 +26069,7 @@
      "body_sha256": "c75b05abbe606f17185634c151b75d5bff9662da214e6177129f6bb751f205b1"
     }
    },
-   "rank": 56.971,
+   "rank": 56.216,
    "sources": [
     {
      "domain": "ct24.ceskatelevize.cz",
@@ -26129,7 +26378,7 @@
      ]
     }
    },
-   "rank": 41.211
+   "rank": 40.646
   },
   {
    "id": "n10417",
@@ -26533,7 +26782,7 @@
      ]
     }
    },
-   "rank": 39.838,
+   "rank": 39.291,
    "sources": [
     {
      "domain": "newsagentdata.com",
@@ -26882,7 +27131,7 @@
      ]
     }
    },
-   "rank": 47.244,
+   "rank": 46.584,
    "sources": [
     {
      "domain": "zpravy.aktualne.cz",
@@ -27111,7 +27360,7 @@
      ]
     }
    },
-   "rank": 47.244
+   "rank": 46.584
   },
   {
    "id": "n10414",
@@ -27347,7 +27596,7 @@
      "also": []
     }
    },
-   "rank": 31.858,
+   "rank": 31.405,
    "sources": [
     {
      "domain": "idnes.cz",
@@ -27687,7 +27936,7 @@
      ]
     }
    },
-   "rank": 65.819,
+   "rank": 65.582,
    "sources": [
     {
      "domain": "media24.cz",
@@ -28064,7 +28313,7 @@
      "body_sha256": "f6d27ecfda483a4549640f237c8098d5ec53886fd706a8cd73bb0e70b608ec4a"
     }
    },
-   "rank": 28.76
+   "rank": 28.352
   },
   {
    "id": "n10411",
@@ -28357,7 +28606,7 @@
      ]
     }
    },
-   "rank": 46.971,
+   "rank": 46.267,
    "thread": {
     "slug": "besplatnyi-veloprokat-dlia-litacka",
     "title": {
@@ -28526,7 +28775,7 @@
      "body_sha256": "90cfc53fdf1ab3a28627ca0f315c46ac9e4f88739ef8fa674ca321a231fc61da"
     }
    },
-   "rank": 40.68,
+   "rank": 40.07,
    "sources": [
     {
      "domain": "vut.cz",
@@ -28824,7 +29073,7 @@
      ]
     }
    },
-   "rank": 50.326,
+   "rank": 49.571,
    "thread": {
     "slug": "nekhvatka-poezdov-cityelefant-pod-pragoi",
     "title": {
@@ -29106,7 +29355,7 @@
      "body_sha256": "3fb8b0950abd8eceabff7b9d64904a34bd2342d665f151e4e94ac1c4a473d326"
     }
    },
-   "rank": 47.255,
+   "rank": 46.532,
    "sources": [
     {
      "domain": "businessnews24.cz",
@@ -29302,7 +29551,7 @@
      "body_sha256": "879693d3bb50936ca793ea0f46da6085f2c970f5254f26894349eb9d4f9e0fb5"
     }
    },
-   "rank": 30.164,
+   "rank": 29.692,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -29610,7 +29859,7 @@
      ]
     }
    },
-   "rank": 45.045,
+   "rank": 44.341,
    "sources": [
     {
      "domain": "pardubicky.denik.cz",
@@ -29895,7 +30144,7 @@
      ]
     }
    },
-   "rank": 37.167,
+   "rank": 36.576,
    "sources": [
     {
      "domain": "prazsky.denik.cz",
@@ -30013,7 +30262,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 33.105
+   "rank": 32.576
   },
   {
    "id": "n10403",
@@ -30234,7 +30483,7 @@
      ]
     }
    },
-   "rank": 38.343,
+   "rank": 37.721,
    "sources": [
     {
      "domain": "policie.gov.cz",
@@ -30693,7 +30942,7 @@
      "also": []
     }
    },
-   "rank": 50.35,
+   "rank": 49.533,
    "thread": {
     "slug": "ano-pobezhdaet-na-vyborakh-no-teriaet-vlast",
     "title": {
@@ -31068,7 +31317,7 @@
      ]
     }
    },
-   "rank": 45.469,
+   "rank": 44.715,
    "sources": [
     {
      "domain": "zpravy.aktualne.cz",
@@ -31427,7 +31676,7 @@
      ]
     }
    },
-   "rank": 36.364,
+   "rank": 35.736,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskie-zastroishchiki-dariat-garazhi-i-skidyvaiut-do-mill-1305399289c07dd7.webp",
    "image_w": 1366,
    "image_h": 768
@@ -31489,7 +31738,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 29.39,
+   "rank": 28.875,
    "forecast": true
   },
   {
@@ -31505,8 +31754,8 @@
    ],
    "published_at": "2026-12-14T18:21:15.465449+01:00",
    "time": {
-    "ru": "1 день назад",
-    "uk": "1 день тому"
+    "ru": "2 дня назад",
+    "uk": "2 дні тому"
    },
    "date": {
     "ru": "14 декабря 2026, 18:21",
@@ -31810,7 +32059,7 @@
      ]
     }
    },
-   "rank": 23.822,
+   "rank": 23.45,
    "story": [
     {
      "slug": "800-chelovek-besplatno-posetili-dvortsovye-sady-pod-prazhskim-gradom",
@@ -38916,7 +39165,7 @@
      ]
     }
    },
-   "rank": 53.437,
+   "rank": 53.219,
    "story": [
     {
      "slug": "slaviia-primet-liberets-v-edene-s-otryvom-v-deviat-ochkov",
@@ -43900,7 +44149,7 @@
      "also": []
     }
    },
-   "rank": 77.021,
+   "rank": 76.696,
    "thread": {
     "slug": "borba-za-liderstvo-v-ods",
     "title": {
@@ -58282,8 +58531,8 @@
    ],
    "published_at": "2026-12-11T18:01:04.648252+01:00",
    "time": {
-    "ru": "4 дня назад",
-    "uk": "4 дні тому"
+    "ru": "5 дней назад",
+    "uk": "5 днів тому"
    },
    "date": {
     "ru": "11 декабря 2026, 18:01",
@@ -58693,8 +58942,8 @@
    ],
    "published_at": "2026-12-11T18:01:04.648252+01:00",
    "time": {
-    "ru": "4 дня назад",
-    "uk": "4 дні тому"
+    "ru": "5 дней назад",
+    "uk": "5 днів тому"
    },
    "date": {
     "ru": "11 декабря 2026, 18:01",
@@ -77222,256 +77471,6 @@
    "image_url": "https://img.24n.cz/p/2026/12/veterinary-ne-pustili-v-es-kitaiskie-lakomstva-dlia-zhivotny-f4c7d5b61338e0cc.webp",
    "image_w": 1366,
    "image_h": 768
-  },
-  {
-   "id": "n10204",
-   "ai_assisted": true,
-   "slug": "studenty-vshkhta-pragi-svarili-kimchi-pivo-i-poluchili-20-000-kron",
-   "source": "nasregion.cz",
-   "original_url": "https://nasregion.cz/studenti-navrhli-kimchi-pivo-z-odpadu-a-aplikace-pro-diabetiky-475598/",
-   "top": false,
-   "tags": [
-    "praha",
-    "it",
-    "ekonomika"
-   ],
-   "published_at": "2026-12-10T13:27:56.703389+01:00",
-   "time": {
-    "ru": "6 дней назад",
-    "uk": "6 днів тому"
-   },
-   "date": {
-    "ru": "10 декабря 2026, 13:27",
-    "uk": "10 грудня 2026, 13:27"
-   },
-   "ru": {
-    "title": "Студенты ВШХТа Праги сварили кимчи-пиво и получили 20 000 крон",
-    "lede": "Студенты пражского вуза презентовали инновационные решения для пищевых компаний в рамках финала Challenge Lab 2026. Победителем стала команда, предложившая делать пиво из кимчи-рассола.",
-    "meta_description": "Студенты VŠCHT Praha представили проекты для пищевых компаний на Challenge Lab 2026. Команда GenZ победила с концептом кимчи-пива.",
-    "paras": [
-     "<p>В начале декабря в пражском пространстве Угельны ВШХТа прошел финальный день программы <b>Challenge Lab 2026</b>. Шесть студенческих команд Высшей школы химической технологии ВШХТа Праги в течение нескольких недель работали над реальными задачами от коммерческих компаний из сферы пищевой промышленности.</p>",
-     "<p>Инициативу организует ДЕКС Инноватион Центре совместно с вузом под эгидой проекта ЭИТ Фоод, который поддерживается Европейским институтом инноваций и технологий. Как сообщают чешские СМИ, работа над проектами стартовала 20 октября.</p>",
-     "<h3>Задачи от бизнеса и безотходное производство</h3>",
-     "<p>Четыре студенческие команды получили техническое задание от производителя кимчи Беавии. Перед ними стояла задача найти способы сделать процесс создания этого ферментированного блюда полностью безотходным. Еще две группы участников выполняли заказ цифрового нутриционного сервиса Йидельни плана и разрабатывали умные мобильные приложения, которые должны облегчить повседневное питание людям с диабетом.</p>",
-     "<p>Лучшей среди всех участников была признана команда под названием Генз. Студенты предложили использовать кимчи-рассол, который в больших объемах образуется на производстве как побочный продукт. Из этой жидкости они разработали концепт необычного кимчи-пива и сопутствующих продуктов питания.</p>",
-     "<h3>Приз для победителей</h3>",
-     "<p>За свой инновационный проект команда Генз получила денежный приз. Организаторы вручили победителям чек на 20 000 крон.</p>",
-     "<p>Проректор по связям с промышленностью и международным отношениям Моника Томаниова, которая также представляет инициативу ЭИТ Фоод в Чехии, высоко оценила результаты студенческой работы.</p>",
-     "<blockquote>Студенты за пару недель пришли с идеями, которые компании действительно могут использовать. Именно о таком соединении университетов с практикой EIT Food и стремится.</blockquote>",
-     "<p>Так прокомментировала итоги финала Моники Томаниовой в интервью и60.цза, отметив практическую пользу студенческих разработок для бизнеса.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Какая команда победила в Challenge Lab 2026?",
-      "a": "Победу одержала команда GenZ, которая предложила концепт кимчи-пива из побочного продукта производства."
-     },
-     {
-      "q": "Какой денежный приз получили победители?",
-      "a": "Команда GenZ получила чек на 20 000 крон."
-     },
-     {
-      "q": "Сколько команд участвовало в финале?",
-      "a": "В итоговом дне Demo Day приняли участие шесть студенческих команд VŠCHT Praha."
-     },
-     {
-      "q": "Какие компании предоставили задания студентам?",
-      "a": "Задания для участников подготовили производитель кимчи Beavia и нутриционный сервис Jídelní plán."
-     }
-    ],
-    "impact": "Мероприятие носит образовательный и презентационный характер для студентов и пищевых компаний Чехии, не вводя новых обязательств для широкого круга потребителей.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "В финале Challenge Lab 2026 шесть студенческих команд ВШХТа Праги работали над реальными задачами пищевых компаний.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Четыре команды должны были сделать производство кимчи полностью безотходным, ещё две разрабатывали приложения для питания людей с диабетом.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Победителем стала команда Генз, предложившая делать кимчи-пиво из кимчи-рассола — побочного продукта производства.",
-       "target": {
-        "block": 5,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "За проект команда Генз получила от организаторов чек на 20 000 крон.",
-       "target": {
-        "block": 7,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [
-      {
-       "term": "кимчи-рассол",
-       "definition": "Жидкость, которая в больших объёмах образуется на производстве кимчи как побочный продукт.",
-       "target": {
-        "block": 5,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "Угельны ВШХТа",
-       "definition": "Угельны ВШХТа — это реконструированное пространство бывшей котельной-угольной в Праге 6 — Дейвице, используемое для лекций и встреч.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "ДЕКС Инноватион Центре",
-       "definition": "DEX Innovation Centre — некоммерческая инновационная организация, которая помогает стартапам, вузам и компаниям с финансированием и совместной разработкой проектов; базируется в Либерце.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "Беавии",
-       "definition": "Beavia — чешский производитель ферментированных продуктов (кимчи) и хумуса, выпускающий продукцию под брендом Beavia.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      }
-     ],
-     "checklist": null,
-     "body_sha256": "2dabd44178675bcd5ed0c0bb234c8d898927608f29fa0582379591714fc511ad"
-    }
-   },
-   "uk": {
-    "title": "Студенти ВШХТ у Празі зварили кімчі-пиво і отримали 20 000 крон",
-    "lede": "Студенти празького вишу презентували інноваційні рішення для харчових компаній у фіналі Challenge Lab 2026. Переможцем стала команда, яка запропонувала робити пиво з кімчі-розсолу.",
-    "meta_description": "Студенти VŠCHT Praha представили проєкти для харчових компаній на Challenge Lab 2026. Команда GenZ перемогла з концептом кімчі-пива.",
-    "paras": [
-     "<p>На початку грудня у празькому просторі Uhelna ВШХТ відбувся фінальний день програми <b>Challenge Lab 2026</b>. Шість студентських команд Вищої школи хімічної технології ВШХТ Праги кілька тижнів працювали над реальними завданнями від комерційних компаній харчової промисловості.</p>",
-     "<p>Ініціативу організовує DEX Innovation Centre разом із вишем під егідою проєкту EIT Food, який підтримує Європейський інститут інновацій і технологій. Як повідомляють чеські ЗМІ, робота над проєктами стартувала 20 жовтня.</p>",
-     "<h3>Завдання від бізнесу та безвідходне виробництво</h3>",
-     "<p>Чотири студентські команди отримали технічне завдання від виробника кімчі Beavia. Перед ними стояло завдання знайти способи зробити процес створення цієї ферментованої страви повністю безвідходним. Ще дві групи учасників виконували замовлення цифрового нутриційного сервісу Jídelní plán і розробляли розумні мобільні застосунки, які мають полегшити повсякденне харчування людям з діабетом.</p>",
-     "<p>Найкращою серед усіх учасників визнали команду під назвою GenZ. Студенти запропонували використовувати кімчі-розсіл, який у великих обсягах утворюється на виробництві як побічний продукт. З цієї рідини вони розробили концепт незвичайного кімчі-пива та супутніх харчових продуктів.</p>",
-     "<h3>Приз для переможців</h3>",
-     "<p>За свій інноваційний проєкт команда GenZ отримала грошовий приз. Організатори вручили переможцям чек на 20 000 крон.</p>",
-     "<p>Проректорка зі зв'язків з промисловістю та міжнародних відносин Monika Tomaniová, яка також представляє ініціативу EIT Food у Чехії, високо оцінила результати студентської роботи.</p>",
-     "<blockquote>Студенти за пару тижнів прийшли з ідеями, які компанії справді можуть використовувати. Саме про таке поєднання університетів із практикою EIT Food і прагне.</blockquote>",
-     "<p>Так прокоментувала підсумки фіналу Monika Tomaniová в інтерв'ю i60.cz, відзначивши практичну користь студентських розробок для бізнесу.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Яка команда перемогла в Challenge Lab 2026?",
-      "a": "Перемогу здобула команда GenZ, яка запропонувала концепт кімчі-пива з побічного продукту виробництва."
-     },
-     {
-      "q": "Який грошовий приз отримали переможці?",
-      "a": "Команда GenZ отримала чек на 20 000 крон."
-     },
-     {
-      "q": "Скільки команд брало участь у фіналі?",
-      "a": "В итоговом дне Demo Day приняли участие шесть студенческих команд VŠCHT Praha."
-     },
-     {
-      "q": "Які компанії надали завдання студентам?",
-      "a": "Завдання для учасників підготували виробник кімчі Beavia і нутриційний сервіс Jídelní plán."
-     }
-    ],
-    "impact": "Мероприятие носит образовательный и презентационный характер для студентов и пищевых компаний Чехии, не вводя новых обязательств для широкого круга потребителей.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "У фіналі Challenge Lab 2026 шість студентських команд ВШХТ Праги працювали над реальними завданнями харчових компаній.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Чотири команди шукали способи зробити виробництво кімчі повністю безвідходним, а дві розробляли застосунки для людей з діабетом.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Переможна команда GenZ запропонувала робити кімчі-пиво з кімчі-розсолу, що утворюється на виробництві як побічний продукт.",
-       "target": {
-        "block": 5,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "За проєкт команда GenZ отримала від організаторів чек на 20 000 крон.",
-       "target": {
-        "block": 7,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [
-      {
-       "term": "кімчі-розсіл",
-       "definition": "Рідина, яка у великих обсягах утворюється на виробництві кімчі як побічний продукт.",
-       "target": {
-        "block": 5,
-        "paragraph": 1
-       }
-      }
-     ],
-     "checklist": null,
-     "body_sha256": "4195045ed88455476a72d670f2073e2a43c47f935d8d1d6ed11adf83798c82a1"
-    }
-   },
-   "rank": 28.0,
-   "sources": [
-    {
-     "domain": "i60.cz",
-     "official": false,
-     "url": "https://www.i60.cz/protext/2083/studentske-napady-pro-potravinarstvi-challenge-lab-2026-zna-viteze",
-     "title": "Studentské nápady pro potravinářství: Challenge Lab 2026 zná vítěze | i60"
-    },
-    {
-     "domain": "svethospodarstvi.cz",
-     "official": false,
-     "url": "https://svethospodarstvi.cz/ctk-protext/studentske-napady-pro-potravinarstvi-challenge-lab-2026-zna-viteze/",
-     "title": "Studentské nápady pro potravinářství: Challenge Lab 2026 zná vítěze - Svět hospodářství"
-    },
-    {
-     "domain": "kvalifikace-kurzy.cz",
-     "official": false,
-     "url": "https://www.kvalifikace-kurzy.cz/studentske-napady-pro-potravinarstvi-challenge-lab-2026-zna-viteze/",
-     "title": "Studentské nápady pro potravinářství: Challenge Lab 2026 zná vítěze – Studijní portál"
-    }
-   ],
-   "show_sources": true,
-   "corroboration": 3,
-   "image_url": "https://img.24n.cz/p/2026/12/studenty-vshkhta-pragi-svarili-kimchi-pivo-i-poluchili-20-00-fe0ecac0f572c375.webp",
-   "images": [
-    "https://img.24n.cz/p/2026/12/studenty-vshkhta-pragi-svarili-kimchi-pivo-i-poluchili-20-00-b839b8f27475ef04.webp"
-   ],
-   "photo_spots": [
-    {
-     "url": "https://img.24n.cz/p/2026/12/studenty-vshkhta-pragi-svarili-kimchi-pivo-i-poluchili-20-00-b839b8f27475ef04.webp",
-     "after": 4,
-     "caption": "Победители Challenge Lab с дипломом"
-    }
-   ],
-   "image_w": 1600,
-   "image_h": 1067,
-   "images_wh": [
-    [
-     800,
-     600
-    ]
-   ]
   }
  ],
  "stories": [
