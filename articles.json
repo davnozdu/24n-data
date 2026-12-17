@@ -1,8 +1,223 @@
 {
- "updated_at": "2026-12-17T17:44:19+00:00",
+ "updated_at": "2026-12-17T18:16:53+00:00",
  "count": 300,
  "generated_by": "autopost",
  "articles": [
+  {
+   "id": "n10575",
+   "ai_assisted": true,
+   "slug": "el-so-strossmayerovo-namesti-vyshla-v-final-konkursa-za-250-tysiach-kr",
+   "source": "prazsky.denik.cz",
+   "original_url": "https://prazsky.denik.cz/zpravy-region/hlasujte-ve-finale-pro-strom-od-nas-strom-z-prahy-bojuje-o-ctvrt-milionu/?utm_source=rss&utm_medium=feed-vse&utm_campaign=prazsky.denik.cz&utm_content=zpravy-region",
+   "top": false,
+   "tags": [
+    "praha",
+    "cesko",
+    "dosug"
+   ],
+   "published_at": "2026-12-17T19:16:52.990815+01:00",
+   "time": {
+    "ru": "только что",
+    "uk": "щойно"
+   },
+   "date": {
+    "ru": "17 декабря 2026, 19:16",
+    "uk": "17 грудня 2026, 19:16"
+   },
+   "ru": {
+    "title": "Ель со Строссмаыэрово намести вышла в финал конкурса за 250 тысяч крон",
+    "lede": "Дерево с пражской Строссмаыэрово намести площади поборется за победу в общенациональном конкурсе рождественских елок и денежный приз для города.",
+    "meta_description": "Рождественская ель с пражской площади Строссмаыэрово намести вышла в финал конкурса Деника. Победитель получит 250 тысяч крон.",
+    "paras": [
+     "<p>Главная рождественская ель со Строссмаыэрово намести площади успешно преодолела региональный отбор и представляет Прагу в общенациональном финале конкурса Деника Ваночни стром Денику 2026. За победу в решающем этапе борются четырнадцать деревьев, которые стали лучшими в своих краях.</p>",
+     "<p>Конкурс проходит в несколько этапов. Сначала организаторы собирали заявки, после чего прошли районные и областные туры. Финальное голосование стартовало в четверг, 17 декабря, и продлится до понедельника, 21 декабря, до 12:00. Всего в пятом по счету сезоне приняло участие около тысячи деревьев со всей страны.</p>",
+     "<h3>На кону ценные призы для города</h3>",
+     "<p>По правилам конкурса, главный победитель получает денежную премию в размере 250 тысяч крон для своего муниципалитета. Кроме того, город-победитель получит целую страницу в субботнем журнале Викенда Денику для презентации своих проектов, мероприятий или привлечения туристов. Эту возможность можно использовать до конца июня 2027 года.</p>",
+     "<p>Организаторы уделяют особое внимание честной борьбе. Голосовать могут только зарегистрированные пользователи издания Влтавой Лабе Медией с ограничением один раз в час. Как отмечается в правилах, система автоматически отслеживает подозрительную активность. Организаторы оставляют за собой право снять с соревнований любое дерево, если выяснится, что за него массово голосуют с фальшивых или повторно созданных аккаунтов.</p>",
+     "<p>Имя общего победителя будет торжественно объявлено в среду, 23 декабря, на страницах печатного издания и на официальном сайте газеты.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Как поддержать пражскую ель в конкурсе?",
+      "a": "Нужно зарегистрироваться на сайте издания Деника и отдать свой голос за дерево в период с 17 по 21 декабря до 12:00."
+     },
+     {
+      "q": "Что получает победитель конкурса?",
+      "a": "Город-победитель получает денежный приз в размере 250 000 крон и презентационную страницу в субботнем журнале Викенда Денику."
+     },
+     {
+      "q": "Когда объявят победителя?",
+      "a": "Имя победителя общенационального финала будет названо в среду, 23 декабря 2026 года."
+     }
+    ],
+    "impact": "Жители Праги могут поддержать городское дерево в финале конкурса, проголосовав на сайте издания Деника до 12:00 21 декабря 2026 года. Победитель принесет в городской бюджет 250 тысяч крон и рекламную публикацию в прессе.",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Главная рождественская ель с пражской площади Строссмаыэрово намести вышла в общенациональный финал конкурса Деника Ваночни стром Денику 2026.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Финальное голосование продлится с четверга, 17 декабря, до понедельника, 21 декабря, до 12:00.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Победитель конкурса получит денежную премию в размере 250 тысяч крон для своего муниципалитета.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Имя общего победителя будет объявлено в среду, 23 декабря, в печатном издании и на сайте газеты.",
+       "target": {
+        "block": 6,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [
+      {
+       "term": "Строссмаыэрово намести",
+       "definition": "Площадь и важный транспортный узел в пражских Голешовицах.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "term": "Деника Ваночни стром",
+       "definition": "«Деника Ваночни стром» — это ежегодная общенациональная анкета-конкурс газеты на самый красивый рождественский собор или дерево в городах и селах Чехии.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "term": "Влтавой Лабе Медией",
+       "definition": "Чешское мультимедийное издательство, включающее сайты, региональные газеты, журналы и типографии.",
+       "target": {
+        "block": 5,
+        "paragraph": 1
+       }
+      }
+     ],
+     "checklist": null,
+     "body_sha256": "e9fe6457de43c22a213bc1f1b35447df02f78a53015bbde576c7ad56745c9358"
+    }
+   },
+   "uk": {
+    "title": "Ялина зі Строссмайерової площі вийшла у фінал конкурсу за 250 тисяч крон",
+    "lede": "Дерево з празької площі Строссмайерово наместі боротиметься за перемогу в загальнонаціональному конкурсі різдвяних ялинок і грошовий приз для міста.",
+    "meta_description": "Різдвяна ялина з празької площі Строссмайерово наместі вийшла у фінал конкурсу Деника. Переможець отримає 250 тисяч крон.",
+    "paras": [
+     "<p>Головна різдвяна ялина з площі Строссмайерово наместі успішно подолала регіональний відбір і представляє Прагу в загальнонаціональному фіналі конкурсу Деника Ваночні стром Денику 2026. За перемогу у вирішальному етапі борються чотирнадцять дерев, які стали найкращими у своїх краях.</p>",
+     "<p>Конкурс проходить у кілька етапів. Спочатку організатори збирали заявки, після чого відбулися районні та обласні тури. Фінальне голосування стартувало в четвер, 17 грудня, і триватиме до понеділка, 21 грудня, до 12:00. Загалом у п'ятому за ліком сезоні взяло участь близько тисячі дерев з усієї країни.</p>",
+     "<h3>На кону цінні призи для міста</h3>",
+     "<p>За правилами конкурсу, головний переможець отримує грошову премію в розмірі 250 тисяч крон для свого муніципалітету. Крім того, місто-переможець отримає цілу сторінку в суботньому журналі Вікенда Денику для презентації своїх проєктів, заходів або приваблення туристів. Цю можливість можна використати до кінця червня 2027 року.</p>",
+     "<p>Організатори приділяють особливу увагу чесній боротьбі. Голосувати можуть лише зареєстровані користувачі видання Влтавой Лабе Медіей з обмеженням один раз на годину. Як зазначається в правилах, система автоматично відстежує підозрілу активність. Організатори залишають за собою право зняти зі змагань будь-яке дерево, якщо з'ясується, що за нього масово голосують із фальшивих або повторно створених акаунтів.</p>",
+     "<p>Ім'я загального переможця буде урочисто оголошено в середу, 23 грудня, на сторінках друкованого видання та на офіційному сайті газети.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Як підтримати празьку ялину в конкурсі?",
+      "a": "Потрібно зареєструватися на сайті видання Деника і віддати свій голос за дерево в період з 17 по 21 грудня до 12:00."
+     },
+     {
+      "q": "Що отримує переможець конкурсу?",
+      "a": "Місто-переможець отримує грошовий приз у розмірі 250 000 крон і презентаційну сторінку в суботньому журналі Вікенда Денику."
+     },
+     {
+      "q": "Коли оголосять переможця?",
+      "a": "Ім'я переможця загальнонаціонального фіналу буде названо в середу, 23 грудня 2026 року."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Головна різдвяна ялина з празької площі Строссмаєрово наместі вийшла у загальнонаціональний фінал конкурсу Деніка Ваночні стром Деніку 2026.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Фінальне голосування триватиме з четверга, 17 грудня, до понеділка, 21 грудня, до 12:00.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Переможець конкурсу отримає грошову премію у розмірі 250 тисяч крон для свого муніципалітету.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Ім'я загального переможця буде оголошено в середу, 23 грудня, у друкованому виданні та на сайті газети.",
+       "target": {
+        "block": 6,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [],
+     "checklist": null,
+     "body_sha256": "29e8964c87105acc7064486f62ad65d97209019d25f5a25812b06e78afc3e7b5"
+    }
+   },
+   "rank": 97.0,
+   "sources": [
+    {
+     "domain": "denik.cz",
+     "official": false,
+     "url": "https://www.denik.cz/cesko/vanocni-strom-deniku-2026-celostatni-finale-hlasovani/",
+     "title": "Finále ANKETY Vánoční stromu Deníku je tu. Hlasujte, vítěz bere vše – Deník.cz"
+    }
+   ],
+   "show_sources": true,
+   "corroboration": 1,
+   "image_url": "https://img.24n.cz/p/2026/12/el-so-strossmayerovo-namesti-vyshla-v-final-konkursa-za-250-f00c17acf85cab75.webp",
+   "images": [
+    "https://img.24n.cz/p/2026/12/el-so-strossmayerovo-namesti-vyshla-v-final-konkursa-za-250-210e80ec2c299f78.webp",
+    "https://img.24n.cz/p/2026/12/el-so-strossmayerovo-namesti-vyshla-v-final-konkursa-za-250-6556d3690ad003da.webp"
+   ],
+   "photo_spots": [
+    {
+     "url": "https://img.24n.cz/p/2026/12/el-so-strossmayerovo-namesti-vyshla-v-final-konkursa-za-250-210e80ec2c299f78.webp",
+     "after": 2,
+     "caption": "Большая украшенная рождественская елка на площади"
+    },
+    {
+     "url": "https://img.24n.cz/p/2026/12/el-so-strossmayerovo-namesti-vyshla-v-final-konkursa-za-250-6556d3690ad003da.webp",
+     "after": 4,
+     "caption": "Ночная украшенная огнями рождественская елка"
+    }
+   ],
+   "image_w": 1366,
+   "image_h": 768,
+   "images_wh": [
+    [
+     640,
+     426
+    ],
+    [
+     640,
+     426
+    ]
+   ]
+  },
   {
    "id": "n10574",
    "ai_assisted": true,
@@ -16,8 +231,8 @@
    ],
    "published_at": "2026-12-17T18:44:18.847032+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "32 минуты назад",
+    "uk": "32 хвилини тому"
    },
    "date": {
     "ru": "17 декабря 2026, 18:44",
@@ -282,8 +497,8 @@
    ],
    "published_at": "2026-12-17T18:33:17.044074+01:00",
    "time": {
-    "ru": "11 минут назад",
-    "uk": "11 хвилин тому"
+    "ru": "43 минуты назад",
+    "uk": "43 хвилини тому"
    },
    "date": {
     "ru": "17 декабря 2026, 18:33",
@@ -343,8 +558,8 @@
    ],
    "published_at": "2026-12-17T18:14:15.698780+01:00",
    "time": {
-    "ru": "30 минут назад",
-    "uk": "30 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "17 декабря 2026, 18:14",
@@ -1219,8 +1434,8 @@
    ],
    "published_at": "2026-12-17T17:10:57.244442+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "17 декабря 2026, 17:10",
@@ -1516,8 +1731,8 @@
    ],
    "published_at": "2026-12-17T16:08:28.030623+01:00",
    "time": {
-    "ru": "2 часа назад",
-    "uk": "2 години тому"
+    "ru": "3 часа назад",
+    "uk": "3 години тому"
    },
    "date": {
     "ru": "17 декабря 2026, 16:08",
@@ -1666,7 +1881,7 @@
      "body_sha256": "81e48d95a96180bb218208808caec1f61f2f5b90c18327863e79eae74a369fb6"
     }
    },
-   "rank": 129.0,
+   "rank": 128.738,
    "sources": [
     {
      "domain": "m.echo24.cz",
@@ -1696,8 +1911,8 @@
    ],
    "published_at": "2026-12-17T16:08:28.030623+01:00",
    "time": {
-    "ru": "2 часа назад",
-    "uk": "2 години тому"
+    "ru": "3 часа назад",
+    "uk": "3 години тому"
    },
    "date": {
     "ru": "17 декабря 2026, 16:08",
@@ -1860,7 +2075,7 @@
      "body_sha256": "0582dccf737083f3768c65b5dbc34cd3b702bccdc5ced50e07ad876c7ff4d18f"
     }
    },
-   "rank": 75.0,
+   "rank": 74.848,
    "image_url": "https://img.24n.cz/p/2026/12/ods-top-09-i-stan-sozdaiut-koalitsiiu-v-prage-9-4b7c07019b4d215d.webp",
    "image_w": 750,
    "image_h": 300
@@ -1878,8 +2093,8 @@
    ],
    "published_at": "2026-12-17T16:08:28.030623+01:00",
    "time": {
-    "ru": "2 часа назад",
-    "uk": "2 години тому"
+    "ru": "3 часа назад",
+    "uk": "3 години тому"
    },
    "date": {
     "ru": "17 декабря 2026, 16:08",
@@ -2102,7 +2317,7 @@
      ]
     }
    },
-   "rank": 129.0,
+   "rank": 128.738,
    "sources": [
     {
      "domain": "zpravy.aktualne.cz",
@@ -2384,7 +2599,7 @@
      ]
     }
    },
-   "rank": 104.668
+   "rank": 103.845
   },
   {
    "id": "n10564",
@@ -2620,7 +2835,7 @@
      ]
     }
    },
-   "rank": 64.795,
+   "rank": 64.285,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskaia-shliapnitsa-shkorpilova-stala-tretei-v-konkurse-p-801d973b657e6207.webp",
    "image_w": 1366,
    "image_h": 768
@@ -2866,7 +3081,7 @@
      ]
     }
    },
-   "rank": 83.726,
+   "rank": 83.059,
    "image_url": "https://img.24n.cz/p/2026/12/chekh-iansa-zanial-16-e-mesto-na-chempionate-mira-po-warhamm-fcb048d6bfde6538.webp",
    "video": {
     "kind": "iframe",
@@ -2889,8 +3104,8 @@
    ],
    "published_at": "2026-12-17T14:02:29.985376+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 14:02",
@@ -3096,7 +3311,7 @@
      ]
     }
    },
-   "rank": 92.671
+   "rank": 91.926
   },
   {
    "id": "n10561",
@@ -3300,7 +3515,7 @@
      "also": []
     }
    },
-   "rank": 96.779,
+   "rank": 95.995,
    "image_url": "https://img.24n.cz/p/2026/12/kazhdyi-sedmoi-deviatiklassnik-v-chekhii-uzhe-imel-seks-565eecaf9279dd5a.webp",
    "image_w": 630,
    "image_h": 350
@@ -3318,8 +3533,8 @@
    ],
    "published_at": "2026-12-17T12:56:31.710655+01:00",
    "time": {
-    "ru": "5 часов назад",
-    "uk": "5 годин тому"
+    "ru": "6 часов назад",
+    "uk": "6 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 12:56",
@@ -3613,7 +3828,7 @@
      ]
     }
    },
-   "rank": 107.476,
+   "rank": 106.598,
    "thread": {
     "slug": "ogranicheniia-na-alkogol-i-zapret-kratoma",
     "title": {
@@ -3681,8 +3896,8 @@
    ],
    "published_at": "2026-12-17T12:56:31.710655+01:00",
    "time": {
-    "ru": "5 часов назад",
-    "uk": "5 годин тому"
+    "ru": "6 часов назад",
+    "uk": "6 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 12:56",
@@ -3985,7 +4200,7 @@
      ]
     }
    },
-   "rank": 71.97
+   "rank": 71.382
   },
   {
    "id": "n10558",
@@ -4233,7 +4448,7 @@
      ]
     }
    },
-   "rank": 99.97,
+   "rank": 99.146,
    "sources": [
     {
      "domain": "magazin.aktualne.cz",
@@ -4504,7 +4719,7 @@
      ]
     }
    },
-   "rank": 97.113,
+   "rank": 96.314,
    "sources": [
     {
      "domain": "wn24.cz",
@@ -4528,8 +4743,8 @@
    ],
    "published_at": "2026-12-17T12:01:26.676543+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 12:01",
@@ -4603,7 +4818,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 83.278
+   "rank": 82.588
   },
   {
    "id": "n10555",
@@ -4618,8 +4833,8 @@
    ],
    "published_at": "2026-12-17T11:51:43.959600+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 11:51",
@@ -4772,7 +4987,7 @@
      "body_sha256": "854a307c4990c2bda5f94dabf42556b637416e1ec6ffa42e28395e17485a1cc7"
     }
    },
-   "rank": 99.121,
+   "rank": 98.297,
    "image_url": "https://img.24n.cz/p/2026/12/nutritsiolog-iakeshova-rasskazala-kak-pitatsia-v-nochnuiu-sm-764508a4a1c8f1c7.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/nutritsiolog-iakeshova-rasskazala-kak-pitatsia-v-nochnuiu-sm-c2ec627c5e7a55f9.webp"
@@ -4806,8 +5021,8 @@
    ],
    "published_at": "2026-12-17T11:51:43.959600+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 11:51",
@@ -5128,7 +5343,7 @@
      ]
     }
    },
-   "rank": 105.729,
+   "rank": 104.85,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -5478,7 +5693,7 @@
      ]
     }
    },
-   "rank": 70.288,
+   "rank": 69.7,
    "image_url": "https://img.24n.cz/p/2026/12/digital-broadcasting-narastit-antenny-na-prazhskoi-city-towe-56dd2c3d1fdaf704.webp",
    "image_w": 670,
    "image_h": 377
@@ -5888,7 +6103,7 @@
      ]
     }
    },
-   "rank": 93.718,
+   "rank": 92.934,
    "thread": {
     "slug": "izmeneniia-v-sisteme-posobii-po-bezrabotitse-v-chekhii",
     "title": {
@@ -6328,7 +6543,7 @@
      ]
     }
    },
-   "rank": 79.66,
+   "rank": 78.994,
    "thread": {
     "slug": "novye-raspisaniia-i-izmeneniia-na-zheleznoi-doroge",
     "title": {
@@ -6599,7 +6814,7 @@
      "body_sha256": "8397227f525f049ea4431acc367b99c9f4f7e0941ab851ad7e43304c15570ed6"
     }
    },
-   "rank": 79.66,
+   "rank": 78.994,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-zaderzhala-muzhchinu-porezavshego-nozhom-dvukh-dru-00c4b312c575bb13.webp",
    "image_w": 1200,
    "image_h": 798
@@ -6817,7 +7032,7 @@
      ]
     }
    },
-   "rank": 95.592,
+   "rank": 94.792,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -6843,8 +7058,8 @@
    ],
    "published_at": "2026-12-17T09:56:39.816964+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 09:56",
@@ -7086,7 +7301,7 @@
      ]
     }
    },
-   "rank": 109.04,
+   "rank": 108.107,
    "thread": {
     "slug": "novye-raspisaniia-i-izmeneniia-na-zheleznoi-doroge",
     "title": {
@@ -7206,8 +7421,8 @@
    ],
    "published_at": "2026-12-17T09:56:39.816964+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 09:56",
@@ -7362,7 +7577,7 @@
      "body_sha256": "b6ed5b53e57471db9586fc124eac0300fa1334a3edda8eecc51ee2abb1d9c136"
     }
    },
-   "rank": 96.212,
+   "rank": 95.389,
    "image_url": "https://img.24n.cz/p/2026/12/sud-v-esenike-perekvalifitsiroval-delo-na-pokushenie-na-ubii-94130af47feb3aa6.webp",
    "image_w": 1200,
    "image_h": 675
@@ -7380,8 +7595,8 @@
    ],
    "published_at": "2026-12-17T09:56:39.816964+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 09:56",
@@ -7750,7 +7965,7 @@
      ]
     }
    },
-   "rank": 104.459,
+   "rank": 103.565,
    "story": [
     {
      "slug": "28-oktiabria-2026-kakie-magaziny-v-chekhii-budut-zakryty-na-gosudarstv",
@@ -7794,8 +8009,8 @@
    ],
    "published_at": "2026-12-17T09:56:39.816964+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 09:56",
@@ -8020,7 +8235,7 @@
      ]
     }
    },
-   "rank": 102.626,
+   "rank": 101.748,
    "sources": [
     {
      "domain": "praha.eu",
@@ -8241,7 +8456,7 @@
      ]
     }
    },
-   "rank": 71.468,
+   "rank": 70.841,
    "image_url": "https://img.24n.cz/p/2026/12/bolee-60-tysiach-detei-v-chekhii-stolknulis-s-zhilishchnoi-n-9f7a93805b527779.webp",
    "image_w": 620,
    "image_h": 349
@@ -8543,7 +8758,7 @@
      ]
     }
    },
-   "rank": 93.802
+   "rank": 92.978
   },
   {
    "id": "n10542",
@@ -8558,8 +8773,8 @@
    ],
    "published_at": "2026-12-17T07:50:26.286878+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 07:50",
@@ -8949,7 +9164,7 @@
      ]
     }
    },
-   "rank": 119.599,
+   "rank": 118.54,
    "thread": {
     "slug": "rost-stan-v-oprosakh-kantar",
     "title": {
@@ -9322,7 +9537,7 @@
      ]
     }
    },
-   "rank": 79.015,
+   "rank": 78.309,
    "image_url": "https://img.24n.cz/p/2026/12/arkhitektor-ianout-pokazhet-v-knige-luchshie-proekty-i-liapy-f8f8f5458d32289d.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -9340,8 +9555,8 @@
    ],
    "published_at": "2026-12-17T06:47:20.260136+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 06:47",
@@ -9541,7 +9756,7 @@
      ]
     }
    },
-   "rank": 47.89,
+   "rank": 47.459,
    "image_url": "https://img.24n.cz/p/2026/12/zhurnal-the-hollywood-reporter-raskritikoval-avengers-doomsd-7465ddce11ac4ba4.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/zhurnal-the-hollywood-reporter-raskritikoval-avengers-doomsd-57800d4ee2751e1b.webp",
@@ -9590,8 +9805,8 @@
    ],
    "published_at": "2026-12-17T06:47:20.260136+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 06:47",
@@ -9833,7 +10048,7 @@
      ]
     }
    },
-   "rank": 78.365,
+   "rank": 77.66,
    "story": [
     {
      "slug": "chekh-rene-bystron-prodal-ai-startap-deltagen-v-ssha-za-100-mln-kron",
@@ -10103,7 +10318,7 @@
      "body_sha256": "4335067ea7311b77fcbc94580bfec81efcdfd6b9abcac377ba7ab9039d76acef"
     }
    },
-   "rank": 64.155,
+   "rank": 63.567,
    "image_url": "https://img.24n.cz/p/2026/12/sovetnik-babisha-po-romam-zakhvatil-zaborom-zemliu-pardubits-5fa850d740c818c1.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/sovetnik-babisha-po-romam-zakhvatil-zaborom-zemliu-pardubits-adf234aba0e0653f.webp"
@@ -10447,7 +10662,7 @@
      ]
     }
    },
-   "rank": 93.239,
+   "rank": 92.384,
    "sources": [
     {
      "domain": "fakturaonline.cz",
@@ -10478,8 +10693,8 @@
    ],
    "published_at": "2026-12-17T05:12:53.525264+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 05:12",
@@ -10687,7 +10902,7 @@
      ]
     }
    },
-   "rank": 76.319,
+   "rank": 75.613,
    "story": [
     {
      "slug": "nku-v-ikem-nashli-narusheniia-na-sotni-millionov-kron-pri-zakupkakh",
@@ -10717,8 +10932,8 @@
    ],
    "published_at": "2026-12-17T05:12:53.525264+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 05:12",
@@ -10994,7 +11209,7 @@
      ]
     }
    },
-   "rank": 93.279,
+   "rank": 92.416,
    "image_url": "https://img.24n.cz/p/2026/12/semia-adama-vychity-trebuet-ot-bolnitsy-v-pardubitse-49-8-ml-556d66f18304c8c1.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/semia-adama-vychity-trebuet-ot-bolnitsy-v-pardubitse-49-8-ml-fabcfdb272c4620d.webp"
@@ -11235,7 +11450,7 @@
      ]
     }
    },
-   "rank": 71.384,
+   "rank": 70.717,
    "image_url": "https://img.24n.cz/p/2026/12/v-bratislave-postroiat-207-metrovyi-neboskreb-one-eurovea-6f500080f874ac9f.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -11519,7 +11734,7 @@
      ]
     }
    },
-   "rank": 75.583,
+   "rank": 74.877,
    "image_url": "https://img.24n.cz/p/2026/12/cheshskie-semi-potratiat-na-rozhdestvenskoe-pechene-1157-kro-7dfeef08f9e8191a.webp",
    "image_w": 1366,
    "image_h": 768
@@ -11761,7 +11976,7 @@
      ]
     }
    },
-   "rank": 76.833,
+   "rank": 76.088,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -12074,7 +12289,7 @@
      ]
     }
    },
-   "rank": 97.052,
+   "rank": 96.112,
    "sources": [
     {
      "domain": "ct24.ceskatelevize.cz",
@@ -12115,8 +12330,8 @@
    ],
    "published_at": "2026-12-17T01:54:06.341218+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 01:54",
@@ -12405,7 +12620,7 @@
      ]
     }
    },
-   "rank": 76.013,
+   "rank": 75.268,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -12445,8 +12660,8 @@
    ],
    "published_at": "2026-12-17T01:54:06.341218+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 01:54",
@@ -12617,7 +12832,7 @@
      "body_sha256": "5babfc682fd941b1bf46d8f3fed1b855133fd503257a0c93856c0aa624c0f88f"
     }
    },
-   "rank": 95.216,
+   "rank": 94.283,
    "sources": [
     {
      "domain": "mf.gov.cz",
@@ -12965,7 +13180,7 @@
      ]
     }
    },
-   "rank": 91.099,
+   "rank": 90.198,
    "thread": {
     "slug": "kontserty-pamiati-zuzany-navarovoi",
     "title": {
@@ -13289,7 +13504,7 @@
      ]
     }
    },
-   "rank": 102.982,
+   "rank": 101.963,
    "story": [
     {
      "slug": "glava-etsb-christine-lagardeova-mozhet-pokinut-post-v-noiabre",
@@ -13342,8 +13557,8 @@
    ],
    "published_at": "2026-12-17T00:48:30.994689+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 00:48",
@@ -13605,7 +13820,7 @@
      ]
     }
    },
-   "rank": 94.121,
+   "rank": 93.18,
    "thread": {
     "slug": "izmeneniia-pensionnykh-pravil-v-chekhii",
     "title": {
@@ -13712,8 +13927,8 @@
    ],
    "published_at": "2026-12-17T00:48:30.994689+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 00:48",
@@ -13958,7 +14173,7 @@
      ]
     }
    },
-   "rank": 43.139
+   "rank": 42.708
   },
   {
    "id": "n10524",
@@ -13973,8 +14188,8 @@
    ],
    "published_at": "2026-12-17T00:48:30.994689+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 00:48",
@@ -14332,7 +14547,7 @@
      ]
     }
    },
-   "rank": 91.768,
+   "rank": 90.851,
    "thread": {
     "slug": "stavki-cheshskogo-natsionalnogo-banka",
     "title": {
@@ -14785,7 +15000,7 @@
      ]
     }
    },
-   "rank": 66.022,
+   "rank": 65.356,
    "video": {
     "kind": "iframe",
     "url": "https://www.youtube-nocookie.com/embed/_0D5lXDjNpw"
@@ -15150,7 +15365,7 @@
      ]
     }
    },
-   "rank": 66.022,
+   "rank": 65.356,
    "story": [
     {
      "slug": "novyi-investitsionnyi-fond-pomozhet-chekham-podgotovitsia-k-starosti",
@@ -15373,7 +15588,7 @@
      "body_sha256": "5e0bfd82bd0fe92751bcc7c112fbb5cb8948bb44ddd726b5c7c599361f3ef8d5"
     }
    },
-   "rank": 69.906,
+   "rank": 69.2,
    "image_url": "https://img.24n.cz/p/2026/12/entuziast-zamenil-proshivku-telstra-5g-modem-2-na-openwrt-25-60d86f5776c9471e.webp",
    "image_w": 670,
    "image_h": 377
@@ -15391,8 +15606,8 @@
    ],
    "published_at": "2026-12-16T23:10:03.031738+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "16 декабря 2026, 23:10",
@@ -15588,7 +15803,7 @@
      ]
     }
    },
-   "rank": 75.303,
+   "rank": 74.527,
    "story": [
     {
      "slug": "cheshskaia-politsiia-smozhet-zakryvat-magaziny-iz-za-opasnykh-tovarov",
@@ -15921,7 +16136,7 @@
      ]
     }
    },
-   "rank": 89.625,
+   "rank": 88.692,
    "story": [
     {
      "slug": "chekhiia-ne-verit-v-5-vvp-na-oboronu-pravitelstvo-schitaet-tsel-nereal",
@@ -16211,7 +16426,7 @@
      ]
     }
    },
-   "rank": 71.55,
+   "rank": 70.805,
    "image_url": "https://img.24n.cz/p/2026/10/v-zabrzhege-muzhchina-ugrozhal-sotrudnitse-urad-prace-topori-c873dd1cd5a1811a.webp",
    "image_w": 1200,
    "image_h": 798
@@ -16457,7 +16672,7 @@
      ]
     }
    },
-   "rank": 41.424,
+   "rank": 40.992,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskie-lvitsy-proigrali-miunsteru-1-3-v-1-8-kubka-vyzova-a50fd08dc595116a.webp",
    "image_w": 1366,
    "image_h": 768
@@ -16803,7 +17018,7 @@
      ]
     }
    },
-   "rank": 80.39,
+   "rank": 79.535,
    "sources": [
     {
      "domain": "breclavsky.denik.cz",
@@ -17051,7 +17266,7 @@
      ]
     }
    },
-   "rank": 80.39,
+   "rank": 79.535,
    "sources": [
     {
      "domain": "kladensky.denik.cz",
@@ -17085,8 +17300,8 @@
    ],
    "published_at": "2026-12-16T21:05:59.857684+01:00",
    "time": {
-    "ru": "21 час назад",
-    "uk": "21 годину тому"
+    "ru": "22 часа назад",
+    "uk": "22 години тому"
    },
    "date": {
     "ru": "16 декабря 2026, 21:05",
@@ -17287,7 +17502,7 @@
      ]
     }
    },
-   "rank": 72.347,
+   "rank": 71.57,
    "story": [
     {
      "slug": "cheshskie-voennye-poproshchalis-s-legendarnym-l-39c-albatros-samolet-u",
@@ -17358,8 +17573,8 @@
    ],
    "published_at": "2026-12-16T21:00:49.344419+01:00",
    "time": {
-    "ru": "21 час назад",
-    "uk": "21 годину тому"
+    "ru": "22 часа назад",
+    "uk": "22 години тому"
    },
    "date": {
     "ru": "16 декабря 2026, 21:00",
@@ -17417,7 +17632,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 61.28
+   "rank": 60.622
   },
   {
    "id": "n10512",
@@ -17607,7 +17822,7 @@
      ]
     }
    },
-   "rank": 79.566,
+   "rank": 78.703,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -18048,7 +18263,7 @@
      ]
     }
    },
-   "rank": 93.309,
+   "rank": 92.298,
    "thread": {
     "slug": "spory-o-naloge-na-neftepererabotku-v-chekhii",
     "title": {
@@ -18395,7 +18610,7 @@
      ]
     }
    },
-   "rank": 78.843,
+   "rank": 77.988,
    "story": [
     {
      "slug": "zdenek-grzhib-sokhranil-post-v-dpp-i-vyzval-spory-o-sovmeshchenii-dolz",
@@ -18442,8 +18657,8 @@
    ],
    "published_at": "2026-12-16T19:58:17.249707+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "16 декабря 2026, 19:58",
@@ -18847,7 +19062,7 @@
      ]
     }
    },
-   "rank": 83.593,
+   "rank": 82.676,
    "thread": {
     "slug": "izmeneniia-pensionnykh-pravil-v-chekhii",
     "title": {
@@ -18946,8 +19161,8 @@
    ],
    "published_at": "2026-12-16T18:56:47.654527+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "16 декабря 2026, 18:56",
@@ -19105,7 +19320,7 @@
      "body_sha256": "0ec5315e7066f26fcd2576d119195a9ac120ba78a2cc7b2ad45bace11746938c"
     }
    },
-   "rank": 76.264,
+   "rank": 75.409,
    "sources": [
     {
      "domain": "archiv.hn.cz",
@@ -19183,7 +19398,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 56.901,
+   "rank": 56.258,
    "forecast": true
   },
   {
@@ -19407,7 +19622,7 @@
      ]
     }
    },
-   "rank": 86.48,
+   "rank": 85.5,
    "sources": [
     {
      "domain": "cd.cz",
@@ -19679,7 +19894,7 @@
      ]
     }
    },
-   "rank": 83.637,
+   "rank": 82.681,
    "thread": {
     "slug": "besplatnyi-veloprokat-dlia-litacka",
     "title": {
@@ -19938,7 +20153,7 @@
      ]
     }
    },
-   "rank": 74.98,
+   "rank": 74.102,
    "sources": [
     {
      "domain": "pvk.cz",
@@ -20222,7 +20437,7 @@
      ]
     }
    },
-   "rank": 78.328,
+   "rank": 77.41,
    "story": [
     {
      "slug": "v-pravitelstve-chekhii-izmenenii-poka-ne-planiruiut",
@@ -20587,7 +20802,7 @@
      ]
     }
    },
-   "rank": 64.938,
+   "rank": 64.178,
    "sources": [
     {
      "domain": "chip.cz",
@@ -20994,7 +21209,7 @@
      ]
     }
    },
-   "rank": 42.507,
+   "rank": 41.997,
    "thread": {
     "slug": "zabastovka-sotrudnikov-ct-i-cro",
     "title": {
@@ -21396,7 +21611,7 @@
      ]
     }
    },
-   "rank": 65.395,
+   "rank": 64.611,
    "image_url": "https://img.24n.cz/p/2026/12/na-chertevke-21-dekabria-pokazhut-bibleiskii-spektakl-s-lodo-c71532e2db504a5e.webp",
    "image_w": 750,
    "image_h": 300
@@ -21673,7 +21888,7 @@
      ]
     }
    },
-   "rank": 71.1,
+   "rank": 70.237,
    "sources": [
     {
      "domain": "szpi.gov.cz",
@@ -21940,7 +22155,7 @@
      ]
     }
    },
-   "rank": 51.773,
+   "rank": 51.131,
    "sources": [
     {
      "domain": "spotrebitelov.cz",
@@ -22178,7 +22393,7 @@
      ]
     }
    },
-   "rank": 54.93,
+   "rank": 54.248,
    "sources": [
     {
      "domain": "hottub.news",
@@ -22413,7 +22628,7 @@
      "body_sha256": "2ce6a043bebdd07a3d90ee6e3e2ad9af4906063ec26c1602060772a1599fc0ca"
     }
    },
-   "rank": 70.715,
+   "rank": 69.837,
    "sources": [
     {
      "domain": "www2.mediaguru.cz",
@@ -22600,7 +22815,7 @@
      ]
     }
    },
-   "rank": 58.467,
+   "rank": 57.722,
    "image_url": "https://img.24n.cz/p/2026/12/praga-s-1-ianvaria-razreshit-studentam-podtverzhdat-lgotu-on-59b4c53f261ef1f1.webp",
    "images": [
     "https://www.nasepraha.cz/wp-content/uploads/2026/12/Studenti-u-tramvaje-22-v-Praze-820x590.jpg"
@@ -22860,7 +23075,7 @@
      "also": []
     }
    },
-   "rank": 76.931,
+   "rank": 75.95,
    "story": [
     {
      "slug": "sud-v-prage-vynes-prigovor-za-napadenie-na-bezdomnogo-iz-sotssetei",
@@ -23091,7 +23306,7 @@
      "body_sha256": "295a2f4be91e96d4b241b2264e6178d43ebb00ae263dd7b9ceb8a0ec3366329c"
     }
    },
-   "rank": 73.853,
+   "rank": 72.912,
    "image_url": "https://img.24n.cz/p/2026/12/sud-chekhii-priznal-arendu-bessrochnoi-iz-za-korotkikh-dogov-06c57fdee5ced220.webp",
    "image_w": 1200,
    "image_h": 674
@@ -23288,7 +23503,7 @@
      "body_sha256": "953a19425917adb868be32a4cac062a6334a5c197515fbe8287b3d7d076316e6"
     }
    },
-   "rank": 37.983,
+   "rank": 37.493,
    "image_url": "https://img.24n.cz/p/2026/10/cesky-mejdan-2025-o2-arena-predlozhit-tri-zhivykh-kontserta-512a4984304fda79.webp",
    "image_w": 630,
    "image_h": 354
@@ -23621,7 +23836,7 @@
      ]
     }
    },
-   "rank": 70.056,
+   "rank": 69.138,
    "thread": {
     "slug": "rost-tsen-na-gaz-v-evrope",
     "title": {
@@ -23935,7 +24150,7 @@
      ]
     }
    },
-   "rank": 61.023,
+   "rank": 60.769,
    "image_url": "https://img.24n.cz/p/2026/12/szpi-nashla-poddelnyi-med-v-action-i-dzhem-s-sorbitom-v-norm-003878760db6ecd3.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/szpi-nashla-poddelnyi-med-v-action-i-dzhem-s-sorbitom-v-norm-23d4397f7b487ae5.webp",
@@ -24166,7 +24381,7 @@
      "body_sha256": "b77405f1e2051a0ff577e48d1643de689c59090061bab42dded3e7abc86c145d"
     }
    },
-   "rank": 60.397,
+   "rank": 59.598,
    "sources": [
     {
      "domain": "prazskypatriot.cz",
@@ -24439,7 +24654,7 @@
      ]
     }
    },
-   "rank": 59.213,
+   "rank": 58.429,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -24750,7 +24965,7 @@
      ]
     }
    },
-   "rank": 52.007,
+   "rank": 51.309,
    "story": [
     {
      "slug": "ryanair-predupredil-o-roste-tsen-na-aviabilety-zimoi-neft-bet-rekordy",
@@ -25052,7 +25267,7 @@
      ]
     }
    },
-   "rank": 36.229,
+   "rank": 35.743,
    "sources": [
     {
      "domain": "novina.cz",
@@ -25426,7 +25641,7 @@
      ]
     }
    },
-   "rank": 50.838,
+   "rank": 50.156,
    "thread": {
     "slug": "proryvy-v-kvantovykh-vychisleniiakh",
     "title": {
@@ -25751,7 +25966,7 @@
      ]
     }
    },
-   "rank": 58.762,
+   "rank": 57.962,
    "sources": [
     {
      "domain": "praha5.cz",
@@ -26012,7 +26227,7 @@
      ]
     }
    },
-   "rank": 69.286,
+   "rank": 68.329,
    "sources": [
     {
      "domain": "collector.com.tr",
@@ -26303,7 +26518,7 @@
      ]
     }
    },
-   "rank": 106.711,
+   "rank": 106.263,
    "story": [
     {
      "slug": "miniust-chekhii-uprostit-vzyskanie-ushcherba-s-sudei-i-prokurorov",
@@ -26577,7 +26792,7 @@
      ]
     }
    },
-   "rank": 58.742
+   "rank": 57.919
   },
   {
    "id": "n10479",
@@ -26769,7 +26984,7 @@
      "body_sha256": "5862ca751554c575cdec5828523503b19befc2927e04024a6ed99b3f798d5c3d"
     }
    },
-   "rank": 55.809,
+   "rank": 54.993,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -27021,7 +27236,7 @@
      ]
     }
    },
-   "rank": 55.635
+   "rank": 54.812
   },
   {
    "id": "n10477",
@@ -27229,7 +27444,7 @@
      ]
     }
    },
-   "rank": 52.986,
+   "rank": 52.201,
    "sources": [
     {
      "domain": "novinky.cz",
@@ -27464,7 +27679,7 @@
      "also": []
     }
    },
-   "rank": 45.038,
+   "rank": 44.371,
    "story": [
     {
      "slug": "premer-andrei-babish-poobeshchal-ne-zakryvat-roddoma-v-chekhii",
@@ -27850,7 +28065,7 @@
      ]
     }
    },
-   "rank": 51.311,
+   "rank": 50.527,
    "image_url": "https://img.24n.cz/p/2026/12/plzenskii-krai-ishchet-desiatki-priemnykh-semei-dlia-sester-1dd604f935ee1a7e.webp",
    "image_w": 1200,
    "image_h": 675
@@ -28067,7 +28282,7 @@
      "body_sha256": "fc107f1aa5ff5f815c24039a0db999292f6bbadc0b31f1199d19750538912e60"
     }
    },
-   "rank": 45.261,
+   "rank": 44.536,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -28283,7 +28498,7 @@
      ]
     }
    },
-   "rank": 33.675,
+   "rank": 33.126,
    "sources": [
     {
      "domain": "pardubice.rozhlas.cz",
@@ -28622,7 +28837,7 @@
      ]
     }
    },
-   "rank": 40.891,
+   "rank": 40.225,
    "image_url": "https://img.24n.cz/p/2026/12/veterinary-napomnili-o-zaprete-kormit-kur-ostatkami-so-stola-79694f5a0ea52b24.webp",
    "image_w": 1366,
    "image_h": 768
@@ -28896,7 +29111,7 @@
      ]
     }
    },
-   "rank": 52.013,
+   "rank": 51.151,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -29143,7 +29358,7 @@
      "body_sha256": "c1aac5372b2b436ac8b61bb76c01cfd852e0c8403bfa0fd8c6ca542d3aa4fc2b"
     }
    },
-   "rank": 44.102,
+   "rank": 43.357,
    "sources": [
     {
      "domain": "hottub.news",
@@ -29534,7 +29749,7 @@
      ]
     }
    },
-   "rank": 53.547,
+   "rank": 52.63,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -29817,7 +30032,7 @@
      ]
     }
    },
-   "rank": 44.176,
+   "rank": 43.392,
    "image_url": "https://img.24n.cz/p/2026/12/praga-voshla-v-top-12-gorodov-evropy-dlia-gostinichnogo-bizn-fac1a78c97eb11ca.webp",
    "image_w": 1200,
    "image_h": 674
@@ -30216,7 +30431,7 @@
      ]
     }
    },
-   "rank": 40.642,
+   "rank": 39.921,
    "thread": {
     "slug": "antinarkoticheskaia-politika-perekhodit-v-minzdrav",
     "title": {
@@ -30592,7 +30807,7 @@
      ]
     }
    },
-   "rank": 49.041,
+   "rank": 48.139,
    "story": [
     {
      "slug": "sud-v-litomerzhitse-nachal-protsess-o-vziatke-za-uvolnenie",
@@ -30910,7 +31125,7 @@
      ]
     }
    },
-   "rank": 39.829,
+   "rank": 39.084,
    "thread": {
     "slug": "smena-getmana-v-liberetskom-krae",
     "title": {
@@ -31385,7 +31600,7 @@
      "also": []
     }
    },
-   "rank": 54.382,
+   "rank": 53.324,
    "thread": {
     "slug": "spory-o-finansirovanii-cheshskogo-zdravookhraneniia",
     "title": {
@@ -31878,7 +32093,7 @@
      ]
     }
    },
-   "rank": 37.072,
+   "rank": 36.335,
    "thread": {
     "slug": "ano-pobezhdaet-na-vyborakh-no-teriaet-vlast",
     "title": {
@@ -32207,7 +32422,7 @@
      ]
     }
    },
-   "rank": 42.179,
+   "rank": 41.324,
    "sources": [
     {
      "domain": "npi.cz",
@@ -32541,7 +32756,7 @@
      ]
     }
    },
-   "rank": 55.948,
+   "rank": 55.688,
    "sources": [
     {
      "domain": "zastarouprahu.cz",
@@ -32627,7 +32842,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 32.168
+   "rank": 31.509
   },
   {
    "id": "n10459",
@@ -32833,7 +33048,7 @@
      "body_sha256": "945e765c3a87ab57d1b767059e236dd8740f015facf5452c44625ba661de9b50"
     }
    },
-   "rank": 34.052,
+   "rank": 33.346,
    "image_url": "https://img.24n.cz/p/2026/12/palata-deputatov-odobrila-zakon-protiv-slapp-iskov-21bef19f87cd6690.webp",
    "image_w": 1200,
    "image_h": 675
@@ -33091,7 +33306,7 @@
      ]
     }
    },
-   "rank": 38.142
+   "rank": 37.319
   },
   {
    "id": "n10457",
@@ -33529,7 +33744,7 @@
      ]
     }
    },
-   "rank": 75.902
+   "rank": 75.54
   },
   {
    "id": "n10455",
@@ -38830,7 +39045,7 @@
      ]
     }
    },
-   "rank": 64.935,
+   "rank": 64.609,
    "thread": {
     "slug": "reforma-stroitelnogo-zakona-v-chekhii",
     "title": {
@@ -46504,7 +46719,7 @@
      ]
     }
    },
-   "rank": 52.279,
+   "rank": 51.982,
    "sources": [
     {
      "domain": "media24.cz",
@@ -49925,8 +50140,8 @@
    ],
    "published_at": "2026-12-14T18:54:50.998881+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "14 декабря 2026, 18:54",
@@ -66244,8 +66459,8 @@
    ],
    "published_at": "2026-12-13T19:00:25.003726+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "13 декабря 2026, 19:00",
@@ -76660,8 +76875,8 @@
    ],
    "published_at": "2026-12-11T19:11:50.210229+01:00",
    "time": {
-    "ru": "5 дней назад",
-    "uk": "5 днів тому"
+    "ru": "6 дней назад",
+    "uk": "6 днів тому"
    },
    "date": {
     "ru": "11 декабря 2026, 19:11",
@@ -76843,188 +77058,6 @@
    ],
    "show_sources": true,
    "corroboration": 3
-  },
-  {
-   "id": "n10271",
-   "ai_assisted": true,
-   "slug": "politsiia-brno-nashla-shutnika-sorvavshego-rabotu-galerie-vankovka",
-   "source": "novinky.cz",
-   "original_url": "https://www.novinky.cz/clanek/krimi-anonymni-hrozbou-vyhnal-tisice-lidi-z-brnenskeho-obchodaku-policie-ukazala-jak-si-pro-nej-prisla-na-zahradu-40613487",
-   "top": false,
-   "tags": [
-    "cesko",
-    "kriminal"
-   ],
-   "published_at": "2026-12-11T18:37:19.327765+01:00",
-   "time": {
-    "ru": "6 дней назад",
-    "uk": "6 днів тому"
-   },
-   "date": {
-    "ru": "11 декабря 2026, 18:37",
-    "uk": "11 грудня 2026, 18:37"
-   },
-   "ru": {
-    "title": "Полиция Брно нашла шутника, сорвавшего работу Galerie Vaňkovka",
-    "lede": "Анонимный телефонный звонок о заложенном взрывном устройстве парализовал работу торгового центра Galerie Vaňkovka в Брно незадолго до полудня. Из здания пришлось экстренно вывести около четырёх с половиной тысяч человек.",
-    "meta_description": "Эвакуация торгового центра Galerie Vaňkovka в Брно из-за ложного сообщения о бомбе. Полиция быстро задержала подозреваемого.",
-    "paras": [
-     "<p>Около полудня посетители и сотрудники крупного торгового центра услышали аудиообъявления на чешском и английском языках. Продавщица рассказала, что администрация велела всем покинуть здание из-за технических проблем. Люди закрыли павильоны и вышли на улицу. Там уже стояли пожарные машины и дежурили патрули.</p>",
-     "<p>К центральным входам со стороны автовокзала стянулись охранники и городские стражники. Они следили за порядком. Эвакуированным выдали термофольги для сугрева, как пишет brnensky.denik.cz.</p>",
-     "<blockquote>Полицейские сразу начали искать в торговом центре человека, который позвонил с угрозами. Подозрительного мужчину выследили в рекордно короткие сроки и задержали уже во второй половине дня, сообщили в полиции.</blockquote>",
-     "<p>Кинологи с собаками обошли всю галерею. Взрывчатки не нашли. Командир операции подтвердил, что вызов поступил из-за угрозы взрыва, но тревога оказалась ложной.</p>",
-     "<h3>Возвращение покупателей и поимка шутника</h3>",
-     "<p>Двери торгового центра отперли через два часа. Сначала внутрь пустили арендаторов, а через десять минут зашли и покупатели. К двум часам дня галерея снова заполнилась людьми. Предновогодние покупки возобновились.</p>",
-     "<p>Полицейские выследили подозреваемого в одной из садово-огородных колоний города. На опубликованном правоохранителями видео задержанный ответил на вопрос о том, зачем он угрожал взрывом перед Рождеством:</p>",
-     "<blockquote>Это такой рождественский юмор, заявил задержанный мужчина.</blockquote>",
-     "<p>В случае обвинения и официального осуждения за опасное угрожание и распространение панических слухов мужчине грозит до трёх лет тюрьмы. Кроме того, владельцы магазинов могут предъявить ему иски о возмещении материального ущерба.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Почему эвакуировали Galerie Vaňkovka в Брно?",
-      "a": "Торговый центр эвакуировали из-за анонимного телефонного звонка с угрозой о заложенном взрывном устройстве."
-     },
-     {
-      "q": "Сколько людей пришлось эвакуировать?",
-      "a": "Здание были вынуждены покинуть около 4 500 человек."
-     },
-     {
-      "q": "Нашли ли бомбу в торговом центре?",
-      "a": "Нет, после двухчасовой проверки саперы и полиция не обнаружили никаких опасных предметов."
-     },
-     {
-      "q": "Поймали ли злоумышленника?",
-      "a": "Да, полиция оперативно вычислила и задержала подозреваемого в тот же день в одной из садово-огородных колоний Брно."
-     }
-    ],
-    "impact": "Инцидент не повёл за собой долгосрочных ограничений для горожан: торговый центр возобновил работу в тот же день через два часа после эвакуации.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Из-за угрозы взрыва из торгового центра Galerie Vaňkovka экстренно вывели около четырёх с половиной тысяч человек.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Кинологи обследовали галерею, но взрывчатки не обнаружили, и тревога оказалась ложной.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Полиция нашла подозреваемого в садово-огородной колонии города.",
-       "target": {
-        "block": 7,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "За опасное угрожание и распространение панических слухов мужчине грозит до трёх лет тюрьмы, а владельцы магазинов могут потребовать возместить ущерб.",
-       "target": {
-        "block": 9,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [],
-     "checklist": null,
-     "body_sha256": "eef51202ddcbd16af0973d9c7e427df71a83732111a264860a8793005d8a5a40"
-    }
-   },
-   "uk": {
-    "title": "Поліція Брно знайшла жартівника, який зірвав роботу Galerie Vaňkovka",
-    "lede": "Анонімний телефонний дзвінок про закладений вибуховий пристрій паралізував роботу торгового центру Galerie Vaňkovka в Брно незадовго до полудня. З будівлі довелося екстрено вивести близько чотирьох з половиною тисяч людей.",
-    "meta_description": "Евакуація торгового центру Galerie Vaňkovka в Брно через хибне повідомлення про бомбу. Поліція швидко затримала підозрюваного.",
-    "paras": [
-     "<p>Близько полудня відвідувачі та співробітники великого торгового центру почули аудіооголошення чеською та англійською мовами. Продавчиня розповіла, що адміністрація веліла всім залишити будівлю через технічні проблеми. Люди закрили павільйони та вийшли на вулицю. Там уже стояли пожежні машини та чергували патрулі.</p>",
-     "<p>До центральних входів з боку автовокзалу стягнулися охоронці та міські вартові. Вони стежили за порядком. Евакуйованим видали термофольгу для обігріву, як пише brnensky.denik.cz.</p>",
-     "<blockquote>Поліцейські одразу почали шукати в торговому центрі людину, яка зателефонувала з погрозами. Підозрілого чоловіка вистежили в рекордні терміни й затримали вже у другій половині дня, повідомили в поліції.</blockquote>",
-     "<p>Кінологи з собаками обійшли всю галерею. Вибухівки не знайшли. Командир операції підтвердив, що виклик надійшов через загрозу вибуху, але тривога виявилася хибною.</p>",
-     "<h3>Повернення покупців і піймання жартівника</h3>",
-     "<p>Двері торгового центру відімкнули за дві години. Спочатку всередину пустили орендарів, а за десять хвилин зайшли й покупці. До другої години дня галерея знову заповнилася людьми. Передсвяткові покупки відновилися.</p>",
-     "<p>Поліцейські вистежили підозрюваного в одній із садово-городніх колоній міста. На опублікованому правоохоронцями відео затриманий відповів на запитання про те, навіщо він погрожував вибухом перед Різдвом:</p>",
-     "<blockquote>Це такий різдвяний гумор, заявив затриманий чоловік.</blockquote>",
-     "<p>У разі обвинувачення та офіційного засудження за небезпечне погрожування та поширення панічних чуток чоловікові загрожує до трьох років тюрми. Крім того, власники магазинів можуть пред'явити йому позови про відшкодування матеріальних збитків.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Чому евакуювали Galerie Vaňkovka в Брно?",
-      "a": "Торговий центр евакуювали через анонімний телефонний дзвінок із погрозою про закладений вибуховий пристрій."
-     },
-     {
-      "q": "Скільки людей довелося евакуювати?",
-      "a": "Будівлю були змушені залишити близько 4 500 осіб."
-     },
-     {
-      "q": "Чи знайшли бомбу в торговому центрі?",
-      "a": "Ні, після двогодинної перевірки сапери та поліція не виявили жодних небезпечних предметів."
-     },
-     {
-      "q": "Чи спіймали зловмисника?",
-      "a": "Так, поліція оперативно вирахувала та затримала підозрюваного того ж дня в одній із садово-городніх колоній Брно."
-     }
-    ],
-    "impact": "Инцидент не повёл за собой долгосрочных ограничений для горожан: торговый центр возобновил работу в тот же день через два часа после эвакуации.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Через анонімний дзвінок про загрозу вибуху з торгового центру Galerie Vaňkovka евакуювали близько чотирьох з половиною тисяч людей.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Кінологи з собаками перевірили будівлю, проте жодної вибухівки не виявили, і тривога виявилася хибною.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Поліція знайшла підозрюваного в садово-городній колонії міста, за небезпечне погрожування та поширення панічних чуток йому загрожує до трьох років ув'язнення.",
-       "target": {
-        "block": 9,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [],
-     "checklist": null,
-     "body_sha256": "1daa5f181a206ab341d52031dbf134e1fcd38feb86a897ca90fbb24e4d05ac5b"
-    }
-   },
-   "rank": 47.25,
-   "sources": [
-    {
-     "domain": "brnensky.denik.cz",
-     "official": false,
-     "url": "https://brnensky.denik.cz/krimi/vankovka-kolony-evakuace-zvonarka-bomba-policie-poplach-patek-dnes-prosinec-2026/",
-     "title": "4500 lidí evakuovali z Vaňkovky kvůli anonymu. Kdo volal? Policie už má indicie – Brněnský deník"
-    },
-    {
-     "domain": "nasregion.cz",
-     "official": false,
-     "url": "https://nasregion.cz/z-brnensko-vankovky-muselo-byt-evakuovano-4500-lidi-476699/",
-     "title": "Z brněnsko Vaňkovky muselo být evakuováno 4500 lidí | Náš REGION"
-    },
-    {
-     "domain": "crimesite.com",
-     "official": false,
-     "url": "https://crimesite.com/cz/falesny-poplach-vybomboval-vankovku-4-500-lidi-muselo-opustit-brnenske-centrum-60464827",
-     "title": "Falešný poplach vybomboval Vaňkovku: 4 500 lidí muselo opustit brněnské centrum — Crimesite International"
-    }
-   ],
-   "show_sources": true,
-   "corroboration": 3,
-   "image_url": "https://img.24n.cz/p/2026/12/politsiia-brno-nashla-shutnika-sorvavshego-rabotu-galerie-va-2f2003bafa61c615.webp",
-   "image_w": 1200,
-   "image_h": 675
   }
  ],
  "stories": [
