@@ -1,8 +1,165 @@
 {
- "updated_at": "2026-12-18T21:01:21+00:00",
+ "updated_at": "2026-12-18T21:32:33+00:00",
  "count": 300,
  "generated_by": "autopost",
  "articles": [
+  {
+   "id": "n10639",
+   "ai_assisted": true,
+   "slug": "v-iaromerzhe-nachali-stroit-bazu-skoroi-pomoshchi-za-53-milliona-kron",
+   "source": "irozhlas.cz",
+   "original_url": "https://www.irozhlas.cz/zpravy-domov/zachranari-v-jaromeri-budou-mit-novou-vyjezdovou-zakladnu-stavba-v-arealu-byvale_2612181642_tkp",
+   "top": false,
+   "tags": [
+    "cesko",
+    "zdorovie"
+   ],
+   "published_at": "2026-12-18T22:32:32.283623+01:00",
+   "time": {
+    "ru": "только что",
+    "uk": "щойно"
+   },
+   "date": {
+    "ru": "18 декабря 2026, 22:32",
+    "uk": "18 грудня 2026, 22:32"
+   },
+   "ru": {
+    "title": "В Яромерже начали строить базу скорой помощи за 53 миллиона крон",
+    "lede": "На территории бывшей больницы в Яромерже началось строительство новой базы скорой помощи. Двухэтажное здание с гаражами для четырёх машин должно быть готово к концу февраля 2028 года.",
+    "meta_description": "В Яромержи на территории бывшей больницы строят новую двухэтажную базу скорой помощи за 53 миллиона крон. Завершить строительство планируют к février 2028 года.",
+    "paras": [
+     "<p>Новую базу разместят в двухэтажном здании с современным оснащением для бригад и их автомобилей.</p>",
+     "<p>Сейчас скорые работают в старом помещении, которое уже не отвечает требованиям службы. Сотрудники проводят там время до выезда и после возвращения с вызовов, поэтому им нужно более качественное пространство. Новая база даст большие гаражи для машин и достаточно места для медицинского оборудования.</p>",
+     "<p>В здании разместятся гаражи для трёх автомобилей скорой помощи и одного автомобиля неотложной врачебной помощи, бокс для дезинфекции, комнаты отдыха для бригад, а также учебная и общественная комната с террасой. На территории сделают парковки и подъездные дороги.</p>",
+     "<blockquote>«Новая станция в Яромерже спроектирована так, чтобы отвечать современным эксплуатационным требованиям и обеспечивать спасателям подходящее техническое и пространственное оснащение», заявил член совета по инвестициям Зденек Праус из движения ANO.</blockquote>",
+     "<p>Строительство обойдётся в 53 миллиона крон без НДС. Край при этом претендует на европейскую субсидию. Модернизация баз идёт и в других местах региона: этой весной завершили строительство в Робоусах на Йичинско, ещё одна база строится при нахожской больнице, а в первом квартале следующего года заработает база в Рокитнице в Орлицке горах.</p>",
+     "<p>Служба скорой помощи Краловеградецкого края сейчас управляет 34 выездными группами на 17 базах по всему региону. Помимо наземных бригад, здесь и за пределами края работают авиационные спасатели из Градец-Кралове. Ежегодно служба совершает около 60 тысяч выездов.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Когда откроется новая база скорой помощи в Яромержи?",
+      "a": "К концу февраля 2028 года."
+     },
+     {
+      "q": "Во сколько обойдётся строительство?",
+      "a": "53 миллиона крон без НДС, край рассчитывает получить европейскую dotaci."
+     },
+     {
+      "q": "Сколько машин поместится в новой базе?",
+      "a": "Три автомобиля скорой помощи и один автомобиль неотложной врачебной помощи."
+     }
+    ],
+    "impact": "С конца февраля 2028 года бригады скорой помощи в Яромержи будут работать в новом двухэтажном здании на территории бывшей больницы. Там разместятся гаражи для четырёх машин, комнаты отдыха и учебный класс.",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Новую базу скорой помощи разместят в двухэтажном здании с современным оснащением для бригад и автомобилей.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Строительство обойдётся в 53 миллиона крон без НДС, а край претендует на европейскую субсидию.",
+       "target": {
+        "block": 5,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Служба скорой помощи края управляет 34 выездными группами на 17 базах и ежегодно совершает около 60 тысяч выездов.",
+       "target": {
+        "block": 6,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [
+      {
+       "term": "неотложной врачебной помощи",
+       "definition": "Отдельный вид автомобиля, для которого на новой базе предусмотрен гараж наряду с тремя машинами скорой помощи.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      }
+     ],
+     "checklist": null,
+     "body_sha256": "270838a0cb9bd006dae94872eda5a4018b6f61deb6b62e99a1f67611771b1ac7"
+    }
+   },
+   "uk": {
+    "title": "У Яромержі почали будувати базу швидкої допомоги за 53 мільйони крон",
+    "lede": "На території колишньої лікарні в Яромержі розпочалося будівництво нової бази швидкої допомоги. Двоповерхову будівлю з гаражами для чотирьох машин мають завершити до кінця лютого 2028 року.",
+    "meta_description": "У Яромержі на території колишньої лікарні будують нову двоповерхову базу швидкої допомоги за 53 мільйони крон. Завершити будівництво планують до лютого 2028 року.",
+    "paras": [
+     "<p>Нову базу розмістять у двоповерховій будівлі із сучасним оснащенням для бригад та їхніх автомобілів.</p>",
+     "<p>Зараз швидкі працюють у старому приміщенні, яке вже не відповідає вимогам служби. Співробітники проводять там час до виїзду і після повернення з викликів, тому їм потрібен якісніший простір. Нова база дасть великі гаражі для машин і достатньо місця для медичного обладнання.</p>",
+     "<p>У будівлі розмістяться гаражі для трьох автомобілів швидкої допомоги та одного автомобіля невідкладної лікарської допомоги, бокс для дезінфекції, кімнати відпочинку для бригад, а також навчальна і громадська кімната з терасою. На території зроблять парковки та під'їзні дороги.</p>",
+     "<blockquote>«Нову станцію в Яромержі спроєктовано так, щоб відповідати сучасним експлуатаційним вимогам і забезпечувати рятувальникам належне технічне та просторове оснащення», заявив член ради з інвестицій Зденек Праус із руху ANO.</blockquote>",
+     "<p>Будівництво обійдеться в 53 мільйони крон без ПДВ. Край при цьому претендує на європейську субсидію. Модернізація баз триває і в інших місцях регіону: цієї весни завершили будівництво в Робоусах на Їчинську, ще одна база будується при нахожській лікарні, а в першому кварталі наступного року запрацює база в Рокитниці в Орлицьких горах.</p>",
+     "<p>Служба швидкої допомоги Краловеградецького краю зараз керує 34 виїзними групами на 17 базах по всьому регіону. Крім наземних бригад, тут і за межами краю працюють авіаційні рятувальники з Градец-Кралове. Щороку служба здійснює близько 60 тисяч виїздів.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Коли відкриється нова база швидкої допомоги в Яромержі?",
+      "a": "До кінця лютого 2028 року."
+     },
+     {
+      "q": "Скільки коштуватиме будівництво?",
+      "a": "53 мільйони крон без ПДВ, край розраховує отримати європейську субсидію."
+     },
+     {
+      "q": "Скільки машин поміститься в новій базі?",
+      "a": "Три автомобілі швидкої допомоги та один автомобіль невідкладної лікарської допомоги."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Нову базу швидкої допомоги розмістять у двоповерховій будівлі з сучасним оснащенням для бригад і автомобілів.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Будівництво коштуватиме 53 мільйони крон без ПДВ, а край претендує на європейську субсидію.",
+       "target": {
+        "block": 5,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Служба швидкої допомоги краю керує 34 виїзними групами на 17 базах і щороку здійснює близько 60 тисяч виїздів.",
+       "target": {
+        "block": 6,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [
+      {
+       "term": "невідкладної лікарської допомоги",
+       "definition": "Окремий вид автомобіля, для якого на новій базі передбачено гараж поряд із трьома машинами швидкої допомоги.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      }
+     ],
+     "checklist": null,
+     "body_sha256": "81672e616fceb049b9d2fdce639f26c01196ca0655d37a87023eba3ce2cdd174"
+    }
+   },
+   "rank": 70.0,
+   "image_url": "https://img.24n.cz/p/2026/12/v-iaromerzhe-nachali-stroit-bazu-skoroi-pomoshchi-za-53-mill-458cdd7b2ad2e120.webp",
+   "image_w": 620,
+   "image_h": 349
+  },
   {
    "id": "n10638",
    "ai_assisted": true,
@@ -15,8 +172,8 @@
    ],
    "published_at": "2026-12-18T22:01:20.804809+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "31 минуту назад",
+    "uk": "31 хвилину тому"
    },
    "date": {
     "ru": "18 декабря 2026, 22:01",
@@ -180,8 +337,8 @@
    ],
    "published_at": "2026-12-18T21:28:07.824316+01:00",
    "time": {
-    "ru": "33 минуты назад",
-    "uk": "33 хвилини тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "18 декабря 2026, 21:28",
@@ -1033,8 +1190,8 @@
    ],
    "published_at": "2026-12-18T20:13:59.721038+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "18 декабря 2026, 20:13",
@@ -1302,8 +1459,8 @@
    ],
    "published_at": "2026-12-18T20:13:59.721038+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "18 декабря 2026, 20:13",
@@ -1754,8 +1911,8 @@
    ],
    "published_at": "2026-12-18T20:13:59.721038+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "18 декабря 2026, 20:13",
@@ -2379,8 +2536,8 @@
    ],
    "published_at": "2026-12-18T19:07:59.809149+01:00",
    "time": {
-    "ru": "2 часа назад",
-    "uk": "2 години тому"
+    "ru": "3 часа назад",
+    "uk": "3 години тому"
    },
    "date": {
     "ru": "18 декабря 2026, 19:07",
@@ -2643,7 +2800,7 @@
      "body_sha256": "ac775401cfb517c547fa0dd6ff34c9aabc77bc2578d47a83f8fd9adb255cc35a"
     }
    },
-   "rank": 99.0,
+   "rank": 98.415,
    "sources": [
     {
      "domain": "zlin.cz",
@@ -2713,8 +2870,8 @@
    ],
    "published_at": "2026-12-18T19:07:59.809149+01:00",
    "time": {
-    "ru": "2 часа назад",
-    "uk": "2 години тому"
+    "ru": "3 часа назад",
+    "uk": "3 години тому"
    },
    "date": {
     "ru": "18 декабря 2026, 19:07",
@@ -2929,7 +3086,7 @@
      ]
     }
    },
-   "rank": 115.0,
+   "rank": 114.32,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -3065,7 +3222,7 @@
      "body_sha256": "c2928ae13d5fa70ad520a901079b4f8a962330a3f62d11714c2fdf9c87b04c6f"
     }
    },
-   "rank": 94.395,
+   "rank": 93.682,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-zaderzhala-v-prage-ugonshchikov-shkody-superba-na-3d8e5f772355763a.webp",
    "image_w": 640,
    "image_h": 365
@@ -3304,7 +3461,7 @@
      ]
     }
    },
-   "rank": 111.287,
+   "rank": 110.446,
    "thread": {
     "slug": "vystrchil-pereizbran-glavoi-senata-chekhii",
     "title": {
@@ -3403,7 +3560,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 81.462,
+   "rank": 80.846,
    "forecast": true
   },
   {
@@ -3419,8 +3576,8 @@
    ],
    "published_at": "2026-12-18T17:32:05.788681+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 17:32",
@@ -3668,7 +3825,7 @@
      ]
     }
    },
-   "rank": 109.593,
+   "rank": 108.752,
    "sources": [
     {
      "domain": "collector.com.tr",
@@ -3696,8 +3853,8 @@
    ],
    "published_at": "2026-12-18T17:32:05.788681+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 17:32",
@@ -3904,7 +4061,7 @@
      ]
     }
    },
-   "rank": 132.099,
+   "rank": 131.085,
    "story": [
     {
      "slug": "smartwings-i-tui-prodlili-sotrudnichestvo-na-tri-goda-novye-reisy-iz-p",
@@ -3955,8 +4112,8 @@
    ],
    "published_at": "2026-12-18T17:32:05.788681+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 17:32",
@@ -4192,7 +4349,7 @@
      ]
     }
    },
-   "rank": 112.529,
+   "rank": 111.665,
    "sources": [
     {
      "domain": "novina.cz",
@@ -4247,8 +4404,8 @@
    ],
    "published_at": "2026-12-18T17:32:05.788681+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 17:32",
@@ -4457,7 +4614,7 @@
      ]
     }
    },
-   "rank": 97.851,
+   "rank": 97.1,
    "sources": [
     {
      "domain": "praha4.cz",
@@ -4497,8 +4654,8 @@
    ],
    "published_at": "2026-12-18T17:32:05.788681+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 17:32",
@@ -4745,7 +4902,7 @@
      ]
     }
    },
-   "rank": 92.959,
+   "rank": 92.245,
    "story": [
     {
      "slug": "cheshskaia-pochta-nazvala-krainii-srok-otpravki-podarkov",
@@ -5115,7 +5272,7 @@
      ]
     }
    },
-   "rank": 92.059,
+   "rank": 91.345,
    "thread": {
     "slug": "modernizatsiia-pasportnogo-kontrolia-v-prazhskom-aeroportu",
     "title": {
@@ -5492,7 +5649,7 @@
      ]
     }
    },
-   "rank": 95.246
+   "rank": 94.495
   },
   {
    "id": "n10617",
@@ -5830,7 +5987,7 @@
      ]
     }
    },
-   "rank": 123.82,
+   "rank": 122.844,
    "thread": {
     "slug": "nekhvatka-poezdov-cityelefant-pod-pragoi",
     "title": {
@@ -5939,8 +6096,8 @@
    ],
    "published_at": "2026-12-18T15:12:15.885114+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 15:12",
@@ -6083,7 +6240,7 @@
      "body_sha256": "787a8c9e69a749a2bb92dc3f7cfb74145b7e1dd5b612b7037f3ebb0880bed0c7"
     }
    },
-   "rank": 94.485,
+   "rank": 93.734,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-nove-mesto-nad-metuii-poluchila-polnoprivodnyi-for-cf31a65e1911e85b.webp",
    "video": {
     "kind": "iframe",
@@ -6105,8 +6262,8 @@
    ],
    "published_at": "2026-12-18T15:12:15.885114+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 15:12",
@@ -6429,7 +6586,7 @@
      ]
     }
    },
-   "rank": 98.264,
+   "rank": 97.483,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -6710,7 +6867,7 @@
      ]
     }
    },
-   "rank": 112.466,
+   "rank": 111.565,
    "sources": [
     {
      "domain": "coi.gov.cz",
@@ -6899,7 +7056,7 @@
      "body_sha256": "face53dc775ad71078cf4df6be8ffda7aa7723dd58cfb516b2d1bd084266d5b5"
     }
    },
-   "rank": 94.131,
+   "rank": 93.365,
    "sources": [
     {
      "domain": "zpravy.aktualne.cz",
@@ -7183,7 +7340,7 @@
      ]
     }
    },
-   "rank": 100.591,
+   "rank": 99.773,
    "story": [
     {
      "slug": "prazhskii-grad-zamenit-vremennye-navesy-u-vkhodov-na-stilnye-pergoly",
@@ -7431,7 +7588,7 @@
      "also": []
     }
    },
-   "rank": 86.208,
+   "rank": 85.494,
    "story": [
     {
      "slug": "ash-utverdil-biudzhet-2026-s-defitsitom-pochti-330-millionov-kron",
@@ -7793,7 +7950,7 @@
      ]
     }
    },
-   "rank": 88.023,
+   "rank": 87.294,
    "sources": [
     {
      "domain": "meta-ops.eu",
@@ -8050,7 +8207,7 @@
      ]
     }
    },
-   "rank": 89.853,
+   "rank": 89.102,
    "image_url": "https://img.24n.cz/p/2026/12/minekologii-chekhii-nachalo-proverku-gigafabriki-v-dolni-lut-406711082afb4e6c.webp",
    "image_w": 1200,
    "image_h": 675
@@ -8068,8 +8225,8 @@
    ],
    "published_at": "2026-12-18T11:26:35.219383+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 11:26",
@@ -8399,7 +8556,7 @@
      ]
     }
    },
-   "rank": 66.789
+   "rank": 66.226
   },
   {
    "id": "n10607",
@@ -8486,7 +8643,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 70.743,
+   "rank": 70.142,
    "leisure": true
   },
   {
@@ -8502,8 +8659,8 @@
    ],
    "published_at": "2026-12-18T10:19:57.178603+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 10:19",
@@ -8700,7 +8857,7 @@
      "also": []
     }
    },
-   "rank": 71.707,
+   "rank": 71.091,
    "story": [
     {
      "slug": "vypsana-fixa-vyrazi-na-ideal-tour-s-finale-v-lucerne",
@@ -8769,8 +8926,8 @@
    ],
    "published_at": "2026-12-18T10:19:57.178603+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 10:19",
@@ -9196,7 +9353,7 @@
      ]
     }
    },
-   "rank": 118.054,
+   "rank": 117.041,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -9304,8 +9461,8 @@
    ],
    "published_at": "2026-12-18T09:14:57.698824+01:00",
    "time": {
-    "ru": "12 часов назад",
-    "uk": "12 годин тому"
+    "ru": "13 часов назад",
+    "uk": "13 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 09:14",
@@ -9648,7 +9805,7 @@
      ]
     }
    },
-   "rank": 104.777,
+   "rank": 103.861,
    "thread": {
     "slug": "spor-o-raspredelenii-nalogov-mezhdu-gorodami-chekhii",
     "title": {
@@ -9896,7 +10053,7 @@
      "body_sha256": "67cb2c44d24050550426a7bd54af92419b00c410f2fda1410f6f158ee4415c0e"
     }
    },
-   "rank": 97.837,
+   "rank": 96.974,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -10394,7 +10551,7 @@
      ]
     }
    },
-   "rank": 98.377,
+   "rank": 98.03,
    "thread": {
     "slug": "spory-o-naloge-na-neftepererabotku-v-chekhii",
     "title": {
@@ -10700,7 +10857,7 @@
      ]
     }
    },
-   "rank": 75.135,
+   "rank": 74.459,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -10756,8 +10913,8 @@
    ],
    "published_at": "2026-12-18T06:32:19.376842+01:00",
    "time": {
-    "ru": "15 часов назад",
-    "uk": "15 годин тому"
+    "ru": "16 часов назад",
+    "uk": "16 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 06:32",
@@ -10966,7 +11123,7 @@
      ]
     }
    },
-   "rank": 78.142
+   "rank": 77.865
   },
   {
    "id": "n10598",
@@ -10981,8 +11138,8 @@
    ],
    "published_at": "2026-12-18T06:02:38.004091+01:00",
    "time": {
-    "ru": "15 часов назад",
-    "uk": "15 годин тому"
+    "ru": "16 часов назад",
+    "uk": "16 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 06:02",
@@ -11227,7 +11384,7 @@
      ]
     }
    },
-   "rank": 74.753,
+   "rank": 74.062,
    "thread": {
     "slug": "rozhdestvenskie-skazki-na-cheshskom-televidenii",
     "title": {
@@ -11301,8 +11458,8 @@
    ],
    "published_at": "2026-12-18T05:32:14.996328+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 05:32",
@@ -11527,7 +11684,7 @@
      ]
     }
    },
-   "rank": 90.184,
+   "rank": 89.343,
    "sources": [
     {
      "domain": "collector.com.tr",
@@ -11556,8 +11713,8 @@
    ],
    "published_at": "2026-12-18T05:32:14.996328+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 05:32",
@@ -11832,7 +11989,7 @@
      ]
     }
    },
-   "rank": 72.469,
+   "rank": 71.794,
    "image_url": "https://img.24n.cz/p/2026/12/piataia-chast-samozaniatykh-v-chekhii-rabotaet-menshe-radi-p-5abce4f6bde6ffd2.webp",
    "image_w": 1200,
    "image_h": 660
@@ -11850,8 +12007,8 @@
    ],
    "published_at": "2026-12-18T05:32:14.996328+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 05:32",
@@ -12044,7 +12201,7 @@
      ]
     }
    },
-   "rank": 83.742,
+   "rank": 82.961,
    "story": [
     {
      "slug": "lvi-pragi-vyshli-v-polufinal-kubka-posle-pobedy-nad-liberetsem",
@@ -12117,8 +12274,8 @@
    ],
    "published_at": "2026-12-18T04:29:19.675677+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 04:29",
@@ -12307,7 +12464,7 @@
      ]
     }
    },
-   "rank": 79.007,
+   "rank": 78.256,
    "sources": [
     {
      "domain": "denikzruc.cz",
@@ -12346,8 +12503,8 @@
    ],
    "published_at": "2026-12-18T04:29:19.675677+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 04:29",
@@ -12735,7 +12892,7 @@
      ]
     }
    },
-   "rank": 71.106
+   "rank": 70.43
   },
   {
    "id": "n10592",
@@ -12952,7 +13109,7 @@
      "body_sha256": "1eb7593758e87a0e5144bc055e70335959921c348367086dd1176dfdce5b7f19"
     }
    },
-   "rank": 62.578,
+   "rank": 61.977,
    "image_url": "https://img.24n.cz/p/2026/12/natsionalnyi-park-podyii-ustanovit-lovushki-na-enotov-polosk-64b2c2222c579a33.webp",
    "image_w": 984,
    "image_h": 553
@@ -12970,8 +13127,8 @@
    ],
    "published_at": "2026-12-18T03:23:56.530126+01:00",
    "time": {
-    "ru": "18 часов назад",
-    "uk": "18 годин тому"
+    "ru": "19 часов назад",
+    "uk": "19 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 03:23",
@@ -13225,7 +13382,7 @@
      ]
     }
    },
-   "rank": 84.402,
+   "rank": 83.583,
    "sources": [
     {
      "domain": "livesport.cz",
@@ -13419,7 +13576,7 @@
      "body_sha256": "09f264eba490466027ab3bb323a3b9413aa51124f2dcbf67a737dac3a3dda962"
     }
    },
-   "rank": 49.81
+   "rank": 49.322
   },
   {
    "id": "n10589",
@@ -13646,7 +13803,7 @@
      "also": []
     }
    },
-   "rank": 72.799,
+   "rank": 72.086,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -13686,8 +13843,8 @@
    ],
    "published_at": "2026-12-18T02:17:47.857381+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 02:17",
@@ -14137,7 +14294,7 @@
      ]
     }
    },
-   "rank": 68.256,
+   "rank": 67.58,
    "thread": {
     "slug": "novyi-shtamm-koronavirusa-pj-2-1-v-chekhii",
     "title": {
@@ -14185,8 +14342,8 @@
    ],
    "published_at": "2026-12-18T01:13:05.742176+01:00",
    "time": {
-    "ru": "20 часов назад",
-    "uk": "20 годин тому"
+    "ru": "21 час назад",
+    "uk": "21 годину тому"
    },
    "date": {
     "ru": "18 декабря 2026, 01:13",
@@ -14414,7 +14571,7 @@
      "also": []
     }
    },
-   "rank": 84.682,
+   "rank": 83.826,
    "story": [
     {
      "slug": "iablonets-sygral-vnichiu-1-1-s-rigoi-v-lige-konferentsii",
@@ -14596,7 +14753,7 @@
      "body_sha256": "d0cf745e6117978edb0777c5d373e644d906cd851c26626e0c9b0f04232747a7"
     }
    },
-   "rank": 67.652,
+   "rank": 66.961,
    "sources": [
     {
      "domain": "prahalove.cz",
@@ -14640,8 +14797,8 @@
    ],
    "published_at": "2026-12-17T23:08:27.588795+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "17 декабря 2026, 23:08",
@@ -14816,7 +14973,7 @@
      "body_sha256": "2a436a2c38f5706292484ea944e826cf6ace109a6c25b806ae241e375cae7c69"
     }
    },
-   "rank": 54.887,
+   "rank": 54.309,
    "sources": [
     {
      "domain": "newsare.net",
@@ -14870,8 +15027,8 @@
    ],
    "published_at": "2026-12-17T22:31:27.996014+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "17 декабря 2026, 22:31",
@@ -15175,7 +15332,7 @@
      ]
     }
    },
-   "rank": 85.878,
+   "rank": 84.962,
    "thread": {
     "slug": "spornye-zakonoproekty-v-polzu-babisha",
     "title": {
@@ -15562,7 +15719,7 @@
      ]
     }
    },
-   "rank": 73.056,
+   "rank": 72.268,
    "thread": {
     "slug": "chekhiia-i-tsel-nato-po-raskhodam-na-oboronu",
     "title": {
@@ -15995,7 +16152,7 @@
      ]
     }
    },
-   "rank": 66.772,
+   "rank": 66.043,
    "thread": {
     "slug": "money-maker-2026-i-investitsii-v-anthropic",
     "title": {
@@ -16381,7 +16538,7 @@
      ]
     }
    },
-   "rank": 88.111,
+   "rank": 87.15,
    "thread": {
     "slug": "delo-o-podzhoge-zavoda-lpp-holding",
     "title": {
@@ -16503,7 +16660,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 57.294
+   "rank": 56.663
   },
   {
    "id": "n10579",
@@ -16640,7 +16797,7 @@
      "body_sha256": "191780155e2afdc563b069e04914b869d34fe3997a83f57d7cb7d0cb0296b8ec"
     }
    },
-   "rank": 71.499,
+   "rank": 70.711,
    "sources": [
     {
      "domain": "e15.cz",
@@ -16966,7 +17123,7 @@
      ]
     }
    },
-   "rank": 74.223,
+   "rank": 73.405,
    "thread": {
     "slug": "kritika-ministra-oborony-zuny",
     "title": {
@@ -17341,7 +17498,7 @@
      ]
     }
    },
-   "rank": 61.285,
+   "rank": 60.609,
    "story": [
     {
      "slug": "pravitelstvo-chekhii-utverdit-reformu-finansirovaniia-shkolnykh-assist",
@@ -17623,7 +17780,7 @@
      ]
     }
    },
-   "rank": 83.106,
+   "rank": 82.167,
    "story": [
     {
      "slug": "v-pravitelstve-chekhii-izmenenii-poka-ne-planiruiut",
@@ -17836,7 +17993,7 @@
      "body_sha256": "29e8964c87105acc7064486f62ad65d97209019d25f5a25812b06e78afc3e7b5"
     }
    },
-   "rank": 63.736,
+   "rank": 63.007,
    "sources": [
     {
      "domain": "denik.cz",
@@ -18123,7 +18280,7 @@
      ]
     }
    },
-   "rank": 57.781,
+   "rank": 57.113,
    "sources": [
     {
      "domain": "metro.cz",
@@ -18201,7 +18358,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 53.019,
+   "rank": 52.403,
    "forecast": true
   },
   {
@@ -18343,7 +18500,7 @@
      ]
     }
    },
-   "rank": 35.31,
+   "rank": 34.897,
    "image_url": "https://img.24n.cz/p/2026/12/miasozavod-v-modletitsakh-gotovit-vinnuiu-kolbasu-po-retsept-c6c25181b02fbedc.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -18678,7 +18835,7 @@
      ]
     }
    },
-   "rank": 93.596,
+   "rank": 93.233,
    "thread": {
     "slug": "klempirzh-uvolniaet-rukovoditelei-uchrezhdenii-kultury",
     "title": {
@@ -19028,7 +19185,7 @@
      ]
     }
    },
-   "rank": 48.871,
+   "rank": 48.293,
    "thread": {
     "slug": "vybor-novogo-glavy-natsionalnoi-galerei-pragi",
     "title": {
@@ -19350,7 +19507,7 @@
      ]
     }
    },
-   "rank": 84.612,
+   "rank": 83.598,
    "sources": [
     {
      "domain": "ctk.cz",
@@ -19540,7 +19697,7 @@
      "body_sha256": "81e48d95a96180bb218208808caec1f61f2f5b90c18327863e79eae74a369fb6"
     }
    },
-   "rank": 78.911,
+   "rank": 77.942,
    "sources": [
     {
      "domain": "m.echo24.cz",
@@ -19734,7 +19891,7 @@
      "body_sha256": "0582dccf737083f3768c65b5dbc34cd3b702bccdc5ced50e07ad876c7ff4d18f"
     }
    },
-   "rank": 45.878,
+   "rank": 45.315,
    "image_url": "https://img.24n.cz/p/2026/12/ods-top-09-i-stan-sozdaiut-koalitsiiu-v-prage-9-4b7c07019b4d215d.webp",
    "image_w": 750,
    "image_h": 300
@@ -19976,7 +20133,7 @@
      ]
     }
    },
-   "rank": 78.911,
+   "rank": 77.942,
    "sources": [
     {
      "domain": "zpravy.aktualne.cz",
@@ -20258,7 +20415,7 @@
      ]
     }
    },
-   "rank": 63.288
+   "rank": 62.499
   },
   {
    "id": "n10564",
@@ -20494,7 +20651,7 @@
      ]
     }
    },
-   "rank": 39.178,
+   "rank": 38.69,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskaia-shliapnitsa-shkorpilova-stala-tretei-v-konkurse-p-801d973b657e6207.webp",
    "image_w": 1366,
    "image_h": 768
@@ -20740,7 +20897,7 @@
      ]
     }
    },
-   "rank": 50.227,
+   "rank": 49.589,
    "image_url": "https://img.24n.cz/p/2026/12/chekh-iansa-zanial-16-e-mesto-na-chempionate-mira-po-warhamm-fcb048d6bfde6538.webp",
    "video": {
     "kind": "iframe",
@@ -20970,7 +21127,7 @@
      ]
     }
    },
-   "rank": 55.232
+   "rank": 54.518
   },
   {
    "id": "n10561",
@@ -21174,7 +21331,7 @@
      "also": []
     }
    },
-   "rank": 57.369,
+   "rank": 56.619,
    "image_url": "https://img.24n.cz/p/2026/12/kazhdyi-sedmoi-deviatiklassnik-v-chekhii-uzhe-imel-seks-565eecaf9279dd5a.webp",
    "image_w": 630,
    "image_h": 350
@@ -21487,7 +21644,7 @@
      ]
     }
    },
-   "rank": 63.336,
+   "rank": 62.495,
    "thread": {
     "slug": "ogranicheniia-na-alkogol-i-zapret-kratoma",
     "title": {
@@ -21859,7 +22016,7 @@
      ]
     }
    },
-   "rank": 42.413
+   "rank": 41.85
   },
   {
    "id": "n10558",
@@ -22107,7 +22264,7 @@
      ]
     }
    },
-   "rank": 58.589,
+   "rank": 57.801,
    "sources": [
     {
      "domain": "magazin.aktualne.cz",
@@ -22378,7 +22535,7 @@
      ]
     }
    },
-   "rank": 56.915,
+   "rank": 56.149,
    "sources": [
     {
      "domain": "wn24.cz",
@@ -22477,7 +22634,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 48.597
+   "rank": 47.937
   },
   {
    "id": "n10555",
@@ -22646,7 +22803,7 @@
      "body_sha256": "854a307c4990c2bda5f94dabf42556b637416e1ec6ffa42e28395e17485a1cc7"
     }
    },
-   "rank": 57.74,
+   "rank": 56.952,
    "image_url": "https://img.24n.cz/p/2026/12/nutritsiolog-iakeshova-rasskazala-kak-pitatsia-v-nochnuiu-sm-764508a4a1c8f1c7.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/nutritsiolog-iakeshova-rasskazala-kak-pitatsia-v-nochnuiu-sm-c2ec627c5e7a55f9.webp"
@@ -23002,7 +23159,7 @@
      ]
     }
    },
-   "rank": 61.589,
+   "rank": 60.748,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -23352,7 +23509,7 @@
      ]
     }
    },
-   "rank": 40.731,
+   "rank": 40.168,
    "image_url": "https://img.24n.cz/p/2026/12/digital-broadcasting-narastit-antenny-na-prazhskoi-city-towe-56dd2c3d1fdaf704.webp",
    "image_w": 670,
    "image_h": 377
@@ -23762,7 +23919,7 @@
      ]
     }
    },
-   "rank": 54.308,
+   "rank": 53.557,
    "thread": {
     "slug": "izmeneniia-v-sisteme-posobii-po-bezrabotitse-v-chekhii",
     "title": {
@@ -24202,7 +24359,7 @@
      ]
     }
    },
-   "rank": 46.161,
+   "rank": 45.523,
    "thread": {
     "slug": "novye-raspisaniia-i-izmeneniia-na-zheleznoi-doroge",
     "title": {
@@ -24473,7 +24630,7 @@
      "body_sha256": "8397227f525f049ea4431acc367b99c9f4f7e0941ab851ad7e43304c15570ed6"
     }
    },
-   "rank": 46.161,
+   "rank": 45.523,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-zaderzhala-muzhchinu-porezavshego-nozhom-dvukh-dru-00c4b312c575bb13.webp",
    "image_w": 1200,
    "image_h": 798
@@ -24691,7 +24848,7 @@
      ]
     }
    },
-   "rank": 55.394,
+   "rank": 54.628,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -24960,7 +25117,7 @@
      ]
     }
    },
-   "rank": 62.142,
+   "rank": 61.249,
    "thread": {
     "slug": "novye-raspisaniia-i-izmeneniia-na-zheleznoi-doroge",
     "title": {
@@ -25236,7 +25393,7 @@
      "body_sha256": "b6ed5b53e57471db9586fc124eac0300fa1334a3edda8eecc51ee2abb1d9c136"
     }
    },
-   "rank": 54.831,
+   "rank": 54.043,
    "image_url": "https://img.24n.cz/p/2026/12/sud-v-esenike-perekvalifitsiroval-delo-na-pokushenie-na-ubii-94130af47feb3aa6.webp",
    "image_w": 1200,
    "image_h": 675
@@ -25624,7 +25781,7 @@
      ]
     }
    },
-   "rank": 59.531,
+   "rank": 58.675,
    "story": [
     {
      "slug": "28-oktiabria-2026-kakie-magaziny-v-chekhii-budut-zakryty-na-gosudarstv",
@@ -25894,7 +26051,7 @@
      ]
     }
    },
-   "rank": 58.487,
+   "rank": 57.646,
    "sources": [
     {
      "domain": "praha.eu",
@@ -26115,7 +26272,7 @@
      ]
     }
    },
-   "rank": 39.94,
+   "rank": 39.339,
    "image_url": "https://img.24n.cz/p/2026/12/bolee-60-tysiach-detei-v-chekhii-stolknulis-s-zhilishchnoi-n-9f7a93805b527779.webp",
    "image_w": 620,
    "image_h": 349
@@ -26417,7 +26574,7 @@
      ]
     }
    },
-   "rank": 52.421
+   "rank": 51.633
   },
   {
    "id": "n10542",
@@ -26823,7 +26980,7 @@
      ]
     }
    },
-   "rank": 66.395,
+   "rank": 65.381,
    "thread": {
     "slug": "rost-stan-v-oprosakh-kantar",
     "title": {
@@ -27196,7 +27353,7 @@
      ]
     }
    },
-   "rank": 43.546,
+   "rank": 42.87,
    "image_url": "https://img.24n.cz/p/2026/12/arkhitektor-ianout-pokazhet-v-knige-luchshie-proekty-i-liapy-f8f8f5458d32289d.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -27415,7 +27572,7 @@
      ]
     }
    },
-   "rank": 26.214,
+   "rank": 25.801,
    "image_url": "https://img.24n.cz/p/2026/12/zhurnal-the-hollywood-reporter-raskritikoval-avengers-doomsd-7465ddce11ac4ba4.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/zhurnal-the-hollywood-reporter-raskritikoval-avengers-doomsd-57800d4ee2751e1b.webp",
@@ -27707,7 +27864,7 @@
      ]
     }
    },
-   "rank": 42.896,
+   "rank": 42.22,
    "story": [
     {
      "slug": "chekh-rene-bystron-prodal-ai-startap-deltagen-v-ssha-za-100-mln-kron",
@@ -27977,7 +28134,7 @@
      "body_sha256": "4335067ea7311b77fcbc94580bfec81efcdfd6b9abcac377ba7ab9039d76acef"
     }
    },
-   "rank": 34.598,
+   "rank": 34.034,
    "image_url": "https://img.24n.cz/p/2026/12/sovetnik-babisha-po-romam-zakhvatil-zaborom-zemliu-pardubits-5fa850d740c818c1.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/sovetnik-babisha-po-romam-zakhvatil-zaborom-zemliu-pardubits-adf234aba0e0653f.webp"
@@ -28321,7 +28478,7 @@
      ]
     }
    },
-   "rank": 50.282,
+   "rank": 49.463,
    "sources": [
     {
      "domain": "fakturaonline.cz",
@@ -28561,7 +28718,7 @@
      ]
     }
    },
-   "rank": 40.85,
+   "rank": 40.174,
    "story": [
     {
      "slug": "nku-v-ikem-nashli-narusheniia-na-sotni-millionov-kron-pri-zakupkakh",
@@ -28868,7 +29025,7 @@
      ]
     }
    },
-   "rank": 49.928,
+   "rank": 49.102,
    "image_url": "https://img.24n.cz/p/2026/12/semia-adama-vychity-trebuet-ot-bolnitsy-v-pardubitse-49-8-ml-556d66f18304c8c1.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/semia-adama-vychity-trebuet-ot-bolnitsy-v-pardubitse-49-8-ml-fabcfdb272c4620d.webp"
@@ -29109,7 +29266,7 @@
      ]
     }
    },
-   "rank": 37.885,
+   "rank": 37.247,
    "image_url": "https://img.24n.cz/p/2026/12/v-bratislave-postroiat-207-metrovyi-neboskreb-one-eurovea-6f500080f874ac9f.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -29393,7 +29550,7 @@
      ]
     }
    },
-   "rank": 40.114,
+   "rank": 39.438,
    "image_url": "https://img.24n.cz/p/2026/12/cheshskie-semi-potratiat-na-rozhdestvenskoe-pechene-1157-kro-7dfeef08f9e8191a.webp",
    "image_w": 1366,
    "image_h": 768
@@ -29635,7 +29792,7 @@
      ]
     }
    },
-   "rank": 39.394,
+   "rank": 38.68,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -29948,7 +30105,7 @@
      ]
     }
    },
-   "rank": 49.76,
+   "rank": 48.859,
    "sources": [
     {
      "domain": "ct24.ceskatelevize.cz",
@@ -30279,7 +30436,7 @@
      ]
     }
    },
-   "rank": 38.573,
+   "rank": 37.86,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -30491,7 +30648,7 @@
      "body_sha256": "5babfc682fd941b1bf46d8f3fed1b855133fd503257a0c93856c0aa624c0f88f"
     }
    },
-   "rank": 48.318,
+   "rank": 47.424,
    "sources": [
     {
      "domain": "mf.gov.cz",
@@ -30839,7 +30996,7 @@
      ]
     }
    },
-   "rank": 45.778,
+   "rank": 44.914,
    "thread": {
     "slug": "kontserty-pamiati-zuzany-navarovoi",
     "title": {
@@ -31163,7 +31320,7 @@
      ]
     }
    },
-   "rank": 51.749,
+   "rank": 50.773,
    "story": [
     {
      "slug": "glava-etsb-christine-lagardeova-mozhet-pokinut-post-v-noiabre",
@@ -31479,7 +31636,7 @@
      ]
     }
    },
-   "rank": 46.829,
+   "rank": 45.928,
    "thread": {
     "slug": "izmeneniia-pensionnykh-pravil-v-chekhii",
     "title": {
@@ -31832,7 +31989,7 @@
      ]
     }
    },
-   "rank": 21.463
+   "rank": 21.05
   },
   {
    "id": "n10524",
@@ -32206,7 +32363,7 @@
      ]
     }
    },
-   "rank": 45.658,
+   "rank": 44.78,
    "thread": {
     "slug": "stavki-cheshskogo-natsionalnogo-banka",
     "title": {
@@ -32659,7 +32816,7 @@
      ]
     }
    },
-   "rank": 32.524,
+   "rank": 31.885,
    "video": {
     "kind": "iframe",
     "url": "https://www.youtube-nocookie.com/embed/_0D5lXDjNpw"
@@ -33024,7 +33181,7 @@
      ]
     }
    },
-   "rank": 32.524,
+   "rank": 31.885,
    "story": [
     {
      "slug": "novyi-investitsionnyi-fond-pomozhet-chekham-podgotovitsia-k-starosti",
@@ -33247,7 +33404,7 @@
      "body_sha256": "5e0bfd82bd0fe92751bcc7c112fbb5cb8948bb44ddd726b5c7c599361f3ef8d5"
     }
    },
-   "rank": 34.437,
+   "rank": 33.761,
    "image_url": "https://img.24n.cz/p/2026/12/entuziast-zamenil-proshivku-telstra-5g-modem-2-na-openwrt-25-60d86f5776c9471e.webp",
    "image_w": 670,
    "image_h": 377
@@ -33462,7 +33619,7 @@
      ]
     }
    },
-   "rank": 36.287,
+   "rank": 35.544,
    "story": [
     {
      "slug": "cheshskaia-politsiia-smozhet-zakryvat-magaziny-iz-za-opasnykh-tovarov",
@@ -33795,7 +33952,7 @@
      ]
     }
    },
-   "rank": 42.728,
+   "rank": 41.834,
    "thread": {
     "slug": "chekhiia-i-tsel-nato-po-raskhodam-na-oboronu",
     "title": {
@@ -34093,7 +34250,7 @@
      ]
     }
    },
-   "rank": 34.11,
+   "rank": 33.397,
    "image_url": "https://img.24n.cz/p/2026/10/v-zabrzhege-muzhchina-ugrozhal-sotrudnitse-urad-prace-topori-c873dd1cd5a1811a.webp",
    "image_w": 1200,
    "image_h": 798
@@ -34339,7 +34496,7 @@
      ]
     }
    },
-   "rank": 19.748,
+   "rank": 19.335,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskie-lvitsy-proigrali-miunsteru-1-3-v-1-8-kubka-vyzova-a50fd08dc595116a.webp",
    "image_w": 1366,
    "image_h": 768
@@ -41512,7 +41669,7 @@
      ]
     }
    },
-   "rank": 48.29,
+   "rank": 48.048,
    "image_url": "https://img.24n.cz/p/2026/12/szpi-nashla-poddelnyi-med-v-action-i-dzhem-s-sorbitom-v-norm-003878760db6ecd3.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/szpi-nashla-poddelnyi-med-v-action-i-dzhem-s-sorbitom-v-norm-23d4397f7b487ae5.webp",
@@ -43880,7 +44037,7 @@
      ]
     }
    },
-   "rank": 84.157,
+   "rank": 83.727,
    "story": [
     {
      "slug": "miniust-chekhii-uprostit-vzyskanie-ushcherba-s-sudei-i-prokurorov",
@@ -48603,8 +48760,8 @@
    ],
    "published_at": "2026-12-15T22:23:46.969655+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "15 декабря 2026, 22:23",
@@ -65310,8 +65467,8 @@
    ],
    "published_at": "2026-12-14T22:11:12.140235+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "14 декабря 2026, 22:11",
@@ -85924,141 +86081,6 @@
      "official": false,
      "url": "https://zpravy.aktualne.cz/domaci/zadne-porodnice-rusit-nebudeme-slibuje-babis-postup-ministerstva-kritizuje/r~aaa29fd88452992ab2636bb5b1837baa/?lp=1",
      "title": "„Žádné porodnice rušit nebudeme,“ slibuje Babiš. Postup ministerstva kritizuje"
-    }
-   ],
-   "show_sources": true,
-   "corroboration": 3
-  },
-  {
-   "id": "n10334",
-   "ai_assisted": true,
-   "slug": "v-krakonoshakh-obiavili-vtoroi-uroven-lavinnoi-opasnosti",
-   "source": "novinky.cz",
-   "original_url": "https://www.novinky.cz/clanek/domaci-zpravy-kralovehradecky-kraj-v-krkonosich-stoupl-stupen-lavinoveho-nebezpeci-na-druhy-stupen-40613572",
-   "top": false,
-   "tags": [
-    "cesko",
-    "zakon"
-   ],
-   "published_at": "2026-12-13T10:19:14.129538+01:00",
-   "time": {
-    "ru": "5 дней назад",
-    "uk": "5 днів тому"
-   },
-   "date": {
-    "ru": "13 декабря 2026, 10:19",
-    "uk": "13 грудня 2026, 10:19"
-   },
-   "ru": {
-    "title": "В Краконошах объявили второй уровень лавинной опасности",
-    "lede": "В Краконошах 10 декабря 2026 года увеличился уровень лавинной опасности до второго, вследствие сильных снегопадов и ветра.",
-    "meta_description": "В Краконошах 10 декабря объявлен второй уровень лавинной опасности из-за снегопадов и сильного ветра.",
-    "paras": [
-     "<p>10 декабря 2026 года в Краконошах, Чехия, был объявлен второй уровень лавинной опасности. Это решение было принято Хорской службой Краконош из-за недавних снегопадов, в результате которых на хребтах выпало около <b>15 см</b> нового снега за последние 24 часа, а за весь период снегопадов - около <b>55 см</b>.</p>",
-     "<p>Второй уровень означает риск схода лавин на крутых склонах. Крупные стихийные лавины маловероятны. Ян Доубек предупредил: «во время 24 часов ожидаем дополнительные снегопады с сильным ветром, которые ухудшат лавинную ситуацию».</p>",
-     "<h3>Погодные условия</h3>",
-     "<p>На вершине Снежка на отметке <b class=\"k\">1603 метра</b> температура упала до <b class=\"k\">минус 10 градусов</b>. Из-за ветра холод ощущался как <b class=\"k\">минус 20 градусов</b>. Подъёмник простаивает из-за урагана со скоростью почти <b class=\"k\">100 км/ч</b>.</p>",
-     "<h3>Ожидания снегопадов</h3>",
-     "<p>В течение следующих 24 часов ожидаются новые снегопады, которые могут усугубить ситуацию с лавинами. Как сообщается, «первый участок канатной дороги мы могли бы запустить сегодня, актуальная информация на нашем сайте», заявил Иржи Шпетла.</p>",
-     "<h3>Что означает второй уровень лавинной опасности</h3>",
-     "<p>В Краконошах сейчас действует второй уровень лавинной опасности. Это значит, что туристам нужно быть осторожными при планировании походов и следить за местными предупреждениями.</p>",
-     "<h3>Вопросы читателей</h3>",
-     "<ul><li><b>Какой уровень лавинной опасности сейчас в Краконошах?</b> В Краконошах установлен второй уровень лавинной опасности.</li><li><b>Когда возобновится работа канатной дороги на Снежку?</b> Она возобновит работу 19 декабря.</li></ul>"
-    ],
-    "faq": [],
-    "impact": "",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "10 декабря 2026 года в Краконошах объявили второй уровень лавинной опасности из-за сильных снегопадов и ветра.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "На вершине Снежка температура упала до минус 10 градусов, а из-за ветра холод ощущался как минус 20 градусов.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [
-      {
-       "term": "Снежка",
-       "definition": "Самая высокая гора Крконош, Силезии, Чехии и всего чешского государства.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      }
-     ],
-     "checklist": null,
-     "body_sha256": "3daf7553ebbbc6cf70c4083901b6ddfaca68798e4a524baa227702833db90acc"
-    }
-   },
-   "uk": {
-    "title": "У Крконошах оголосили другий рівень лавинної небезпеки",
-    "lede": "У Крконошах 10 грудня 2026 року збільшився рівень лавинної небезпеки до другого через сильні снігопади та вітер.",
-    "meta_description": "У Крконошах 10 грудня оголошено другий рівень лавинної небезпеки через снігопади та сильний вітер.",
-    "paras": [
-     "<p>10 грудня 2026 року у Крконошах, Чехія, було оголошено другий рівень лавинної небезпеки. Це рішення ухвалила Гірська служба Крконош через недавні снігопади, в результаті яких на хребтах випало близько <b>15 см</b> нового снігу за останні 24 години, а за весь період снігопадів - близько <b>55 см</b>.</p>",
-     "<p>Другий рівень означає ризик сходження лавин на крутих схилах. Великі стихійні лавини малоймовірні. Jan Doubek попередив: «протягом 24 годин очікуємо додаткові снігопади з сильним вітром, які погіршать лавинну ситуацію».</p>",
-     "<h3>Погодні умови</h3>",
-     "<p>На вершині Снежка на позначці <b class=\"k\">1603 метри</b> температура впала до <b class=\"k\">мінус 10 градусів</b>. Через вітер холод відчувався як <b class=\"k\">мінус 20 градусів</b>. Підіймач простоює через ураган зі швидкістю майже <b class=\"k\">100 км/год</b>.</p>",
-     "<h3>Очікування снігопадів</h3>",
-     "<p>Протягом наступних 24 годин очікуються нові снігопади, які можуть ускладнити ситуацію з лавинами. Як повідомляється, «першу ділянку канатної дороги ми могли б запустити сьогодні, актуальна інформація на нашому сайті», заявив Jiří Špetla.</p>",
-     "<h3>Що означає другий рівень лавинної небезпеки</h3>",
-     "<p>У Крконошах зараз діє другий рівень лавинної небезпеки. Це означає, що туристам треба бути обережними під час планування походів і стежити за місцевими попередженнями.</p>",
-     "<h3>Питання читачів</h3>",
-     "<ul><li><b>Який рівень лавинної небезпеки зараз у Крконошах?</b> У Крконошах встановлено другий рівень лавинної небезпеки.</li><li><b>Коли відновиться робота канатної дороги на Снежку?</b> Вона відновить роботу 19 грудня.</li></ul>"
-    ],
-    "faq": [],
-    "impact": "",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "10 грудня 2026 року у Крконошах оголосили другий рівень лавинної небезпеки через снігопади та вітер.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "На вершині Снежка температура впала до мінус 10 градусів, а через вітер відчувалася як мінус 20.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [],
-     "checklist": null,
-     "body_sha256": "555c527e71e1013f6ec1239c4c0a8fcf81b45170c381be4e6a69ae269985fccd"
-    }
-   },
-   "rank": 43.75,
-   "sources": [
-    {
-     "domain": "ceskenoviny.cz",
-     "official": false,
-     "url": "https://ceskenoviny.cz/zpravy/vitr-rano-zastavil-lanovku-na-snezku-dolni-usek-na-ruzovou-horu-opet-v-provozu/2914535",
-     "title": "Vítr ráno zastavil lanovku na Sněžku, dolní úsek na Růžovou horu opět v provozu | ČeskéNoviny.cz"
-    },
-    {
-     "domain": "krkonossky.denik.cz",
-     "official": false,
-     "url": "https://krkonossky.denik.cz/zpravy-region/krkonose-vitr-pocasi-lanovka-snezka-lavina-nebezpeci",
-     "title": "Vítr zastavil lanovku na Sněžku, v Krkonoších zřejmě vzroste lavinové nebezpečí – Krkonošský deník"
-    },
-    {
-     "domain": "trutnovinky.cz",
-     "official": false,
-     "url": "https://www.trutnovinky.cz/na-hrebenech-az-60-centimetru-snehu-v-krkonosich-plati-prvni-lavinovy-stupen",
-     "title": "Na hřebenech až 60 centimetrů sněhu. V Krkonoších platí první lavinový stupeň | Trutnovinky - Zprávy z Trutnova a okolí"
     }
    ],
    "show_sources": true,
