@@ -1,8 +1,199 @@
 {
- "updated_at": "2026-12-18T21:32:33+00:00",
+ "updated_at": "2026-12-18T22:05:13+00:00",
  "count": 300,
  "generated_by": "autopost",
  "articles": [
+  {
+   "id": "n10640",
+   "ai_assisted": true,
+   "slug": "shvetsiia-pervoi-v-es-snizila-doliu-kuriashchikh-do-4-6-protsenta",
+   "source": "novinky.cz",
+   "original_url": "https://www.novinky.cz/clanek/zahranicni-svedsko-je-prvni-unijni-zemi-kde-kouri-mene-nez-pet-procent-obyvatel-40614702",
+   "top": false,
+   "tags": [
+    "svet",
+    "zdorovie",
+    "ekonomika"
+   ],
+   "published_at": "2026-12-18T23:05:11.954816+01:00",
+   "time": {
+    "ru": "только что",
+    "uk": "щойно"
+   },
+   "date": {
+    "ru": "18 декабря 2026, 23:05",
+    "uk": "18 грудня 2026, 23:05"
+   },
+   "ru": {
+    "title": "Швеция первой в ЕС снизила долю курящих до 4,6 процента",
+    "lede": "Швеция сократила долю курящих жителей до 4,6 процента и стала лидером Европейского союза по этому показателю.",
+    "meta_description": "Швеция стала первой страной Евросоюза, где курит менее пяти процентов населения, показав при этом резкое снижение смертности от рака легких.",
+    "paras": [
+     "Страна первой в ЕС вышла на уровень менее пяти процентов курящих. Для сравнения, по данным Евросоюза, в сообществе курит почти четверть населения.",
+     "Снижение уровня курения до 4,6 процента сопровождается рядом благоприятных показателей общественного здоровья. Например, смертность от рака легких у мужчин в Швеции примерно на 60 процентов ниже среднего показателя по Евросоюзу, сообщает сайт Eunews.",
+     "Заболеваемость опухолями, связанными с употреблением табака, ниже на 35-40 процентов. Общая смертность от всех болезней, связанных с табаком, на 39,6 процента ниже европейского среднего уровня.",
+     "В начале 21 века ежедневно курили более 15 процентов шведов. К 2025 году этот показатель снизился до 4,8 процента, следует из отчета Шведского совета по информации об алкоголе и других наркотиках.",
+     "Такой прогресс стал результатом давних изменений привычек взрослых пользователей, доступности бездымных альтернатив вроде никотиновых пакетиков и жестких правил, включая стандарты качества продукции.",
+     "Важную роль в шведской модели играет доступ к различным бездымным изделиям. Речь идет о снусе - традиционном шведском табачном продукте для орального применения, который доступен только в Швеции, и о никотиновых пакетиках без табака.",
+     "Секрет успеха кроется в правилах, которые разделяют табачные и никотиновые изделия с учетом их разного вреда. Такой подход включает разные налоговые ставки на сигареты и альтернативы вроде пакетиков, строгие стандарты качества и контроль за доступом к некурящим вариантам.",
+     "Это помогает взрослым курильщикам, которые не могут или не хотят бросить привычку, перейти на изделия без горения табака. Опыт Швеции используют в обсуждении будущей политики Европы, особенно в плане борьбы с раком и при пересмотре правил для табачных изделий."
+    ],
+    "faq": [
+     {
+      "q": "Какая доля населения курит в Швеции?",
+      "a": "Доля курящих жителей Швеции сократилась до 4,6 процента."
+     },
+     {
+      "q": "На сколько смертность от рака легких в Швеции ниже среднего уровня ЕС?",
+      "a": "У мужчин в Швеции этот показатель примерно на 60 процентов ниже среднего по Евросоюзу."
+     }
+    ],
+    "impact": "Опыт Швеции влияет на обсуждение новых табачных правил и акцизов в Евросоюзе, что в будущем может изменить регулирование рынка никотиновых изделий и альтернатив в других европейских странах.",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Швеция первой в ЕС вышла на уровень менее пяти процентов курящих, тогда как в сообществе курит почти четверть населения.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Смертность от рака легких у мужчин в Швеции примерно на 60 процентов ниже среднего показателя по Евросоюзу.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "В начале 21 века ежедневно курили более 15 процентов шведов, а к 2025 году показатель снизился до 4,8 процента.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Шведская модель разделяет табачные и никотиновые изделия с учетом их разного вреда, включая разные налоговые ставки.",
+       "target": {
+        "block": 7,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [
+      {
+       "term": "снусе",
+       "definition": "Традиционный шведский табачный продукт для орального применения, доступный только в Швеции.",
+       "target": {
+        "block": 6,
+        "paragraph": 1
+       }
+      }
+     ],
+     "checklist": null,
+     "body_sha256": "9d5786d1409afcdb17f3f484e63952520f08856e840f182a0584d9a11fd04bd7"
+    },
+    "context": {
+     "v": 1,
+     "before": "",
+     "assessment": "",
+     "refs": [],
+     "links": [],
+     "also": [
+      {
+       "slug": "chekhiia-poteriala-pervoe-mesto-v-reitinge-zdorovia-i-bezopasnosti-es",
+       "title": "Чехия потеряла первое место в рейтинге здоровья и безопасности ЕС",
+       "desc": "Чехия опустилась с 1-го на 4-е место в рейтинге здоровья и безопасности ЕС. Лидером стала Польша, худшие показатели у Мальты, Люксембурга и Ирландии.",
+       "date": "2 декабря 2026, 14:21",
+       "img": ""
+      }
+     ]
+    }
+   },
+   "uk": {
+    "title": "Швеція першою в ЄС знизила частку курців до 4,6 відсотка",
+    "lede": "Швеція скоротила частку курців серед населення до 4,6 відсотка і стала лідером Європейського союзу за цим показником.",
+    "meta_description": "Швеція стала першою країною Євросоюзу, де курить менше п'яти відсотків населення, показавши при цьому різке зниження смертності від раку легенів.",
+    "paras": [
+     "Країна першою в ЄС вийшла на рівень менше п'яти відсотків курців. Для порівняння, за даними Євросоюзу, у співтоваристві курить майже чверть населення.",
+     "Зниження рівня куріння до 4,6 відсотка супроводжується низкою сприятливих показників громадського здоров'я. Наприклад, смертність від раку легенів у чоловіків у Швеції приблизно на 60 відсотків нижча за середній показник по Євросоюзу, повідомляє сайт Eunews.",
+     "Захворюваність на пухлини, пов'язані зі споживанням тютюну, нижча на 35-40 відсотків. Загальна смертність від усіх хвороб, пов'язаних із тютюном, на 39,6 відсотка нижча за європейський середній рівень.",
+     "На початку 21 століття щодня курили понад 15 відсотків шведів. До 2025 року цей показник знизився до 4,8 відсотка, свідчить звіт Шведської ради з інформації про алкоголь та інші наркотики.",
+     "Такий прогрес став результатом давніх змін звичок дорослих користувачів, доступності бездимних альтернатив на кшталт нікотинових пакетиків і жорстких правил, зокрема стандартів якості продукції.",
+     "Важливу роль у шведській моделі відіграє доступ до різних бездимних виробів. Ідеться про снюс - традиційний шведський тютюновий продукт для орального застосування, який доступний лише у Швеції, і про нікотинові пакетики без тютюну.",
+     "Секрет успіху криється в правилах, які розділяють тютюнові та нікотинові вироби з огляду на їхню різну шкоду. Такий підхід включає різні податкові ставки на сигарети й альтернативи на кшталт пакетиків, суворі стандарти якості та контроль за доступом до некурних варіантів.",
+     "Це допомагає дорослим курцям, які не можуть або не хочуть кинути звичку, перейти на вироби без горіння тютюну. Досвід Швеції використовують в обговоренні майбутньої політики Європи, особливо в плані боротьби з раком і під час перегляду правил для тютюнових виробів."
+    ],
+    "faq": [
+     {
+      "q": "Яка частка населення курить у Швеції?",
+      "a": "Частка курців серед жителів Швеції скоротилася до 4,6 відсотка."
+     },
+     {
+      "q": "На скільки смертність від раку легенів у Швеції нижча за середній рівень ЄС?",
+      "a": "У чоловіків у Швеції цей показник приблизно на 60 відсотків нижчий за середній по Євросоюзу."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Швеція першою в ЄС вийшла на рівень менше п'яти відсотків курців, тоді як у співтоваристві курить майже чверть населення.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Смертність від раку легень у чоловіків у Швеції приблизно на 60 відсотків нижча за середній показник по Євросоюзу.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "На початку 21 століття щоденно курили понад 15 відсотків шведів, а до 2025 року показник знизився до 4,8 відсотка.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Шведська модель розділяє тютюнові та нікотинові вироби з урахуванням їхньої різної шкоди, включно з різними податковими ставками.",
+       "target": {
+        "block": 7,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [],
+     "checklist": null,
+     "body_sha256": "f7773efef2683ba0c23d0297389e71ecc79ad271ba97dd21ff934697a58c5c89"
+    },
+    "context": {
+     "v": 1,
+     "before": "",
+     "assessment": "",
+     "refs": [],
+     "links": [],
+     "also": [
+      {
+       "slug": "chekhiia-poteriala-pervoe-mesto-v-reitinge-zdorovia-i-bezopasnosti-es",
+       "title": "Чехія втратила перше місце в рейтингу здоров'я та безпеки ЄС",
+       "desc": "Чехія опустилася з 1-го на 4-е місце в рейтингу здоров'я та безпеки ЄС. Лідером стала Польща, найгірші показники у Мальти, Люксембургу та Ірландії.",
+       "date": "2 грудня 2026, 14:21",
+       "img": ""
+      }
+     ]
+    }
+   },
+   "rank": 75.0,
+   "image_url": "https://img.24n.cz/p/2026/12/shvetsiia-pervoi-v-es-snizila-doliu-kuriashchikh-do-4-6-prot-402858e26037d307.webp",
+   "image_w": 1200,
+   "image_h": 674
+  },
   {
    "id": "n10639",
    "ai_assisted": true,
@@ -16,8 +207,8 @@
    ],
    "published_at": "2026-12-18T22:32:32.283623+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "32 минуты назад",
+    "uk": "32 хвилини тому"
    },
    "date": {
     "ru": "18 декабря 2026, 22:32",
@@ -172,8 +363,8 @@
    ],
    "published_at": "2026-12-18T22:01:20.804809+01:00",
    "time": {
-    "ru": "31 минуту назад",
-    "uk": "31 хвилину тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "18 декабря 2026, 22:01",
@@ -630,8 +821,8 @@
    ],
    "published_at": "2026-12-18T21:00:56.650021+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "18 декабря 2026, 21:00",
@@ -687,8 +878,8 @@
    ],
    "published_at": "2026-12-18T20:57:53.142731+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "18 декабря 2026, 20:57",
@@ -1013,8 +1204,8 @@
    ],
    "published_at": "2026-12-18T20:57:53.142731+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "18 декабря 2026, 20:57",
@@ -2253,8 +2444,8 @@
    ],
    "published_at": "2026-12-18T19:37:26.808736+01:00",
    "time": {
-    "ru": "2 часа назад",
-    "uk": "2 години тому"
+    "ru": "3 часа назад",
+    "uk": "3 години тому"
    },
    "date": {
     "ru": "18 декабря 2026, 19:37",
@@ -2496,7 +2687,7 @@
      ]
     }
    },
-   "rank": 90.0,
+   "rank": 89.398,
    "sources": [
     {
      "domain": "kraj-lbc.cz",
@@ -2800,7 +2991,7 @@
      "body_sha256": "ac775401cfb517c547fa0dd6ff34c9aabc77bc2578d47a83f8fd9adb255cc35a"
     }
    },
-   "rank": 98.415,
+   "rank": 97.636,
    "sources": [
     {
      "domain": "zlin.cz",
@@ -3086,7 +3277,7 @@
      ]
     }
    },
-   "rank": 114.32,
+   "rank": 113.416,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -3125,8 +3316,8 @@
    ],
    "published_at": "2026-12-18T18:34:54.354271+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "18 декабря 2026, 18:34",
@@ -3222,7 +3413,7 @@
      "body_sha256": "c2928ae13d5fa70ad520a901079b4f8a962330a3f62d11714c2fdf9c87b04c6f"
     }
    },
-   "rank": 93.682,
+   "rank": 92.935,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-zaderzhala-v-prage-ugonshchikov-shkody-superba-na-3d8e5f772355763a.webp",
    "image_w": 640,
    "image_h": 365
@@ -3240,8 +3431,8 @@
    ],
    "published_at": "2026-12-18T18:34:54.354271+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "18 декабря 2026, 18:34",
@@ -3461,7 +3652,7 @@
      ]
     }
    },
-   "rank": 110.446,
+   "rank": 109.565,
    "thread": {
     "slug": "vystrchil-pereizbran-glavoi-senata-chekhii",
     "title": {
@@ -3515,8 +3706,8 @@
    ],
    "published_at": "2026-12-18T18:34:05.586745+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "18 декабря 2026, 18:34",
@@ -3560,7 +3751,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 80.846,
+   "rank": 80.201,
    "forecast": true
   },
   {
@@ -3825,7 +4016,7 @@
      ]
     }
    },
-   "rank": 108.752,
+   "rank": 107.872,
    "sources": [
     {
      "domain": "collector.com.tr",
@@ -4061,7 +4252,7 @@
      ]
     }
    },
-   "rank": 131.085,
+   "rank": 130.024,
    "story": [
     {
      "slug": "smartwings-i-tui-prodlili-sotrudnichestvo-na-tri-goda-novye-reisy-iz-p",
@@ -4349,7 +4540,7 @@
      ]
     }
    },
-   "rank": 111.665,
+   "rank": 110.761,
    "sources": [
     {
      "domain": "novina.cz",
@@ -4614,7 +4805,7 @@
      ]
     }
    },
-   "rank": 97.1,
+   "rank": 96.314,
    "sources": [
     {
      "domain": "praha4.cz",
@@ -4902,7 +5093,7 @@
      ]
     }
    },
-   "rank": 92.245,
+   "rank": 91.498,
    "story": [
     {
      "slug": "cheshskaia-pochta-nazvala-krainii-srok-otpravki-podarkov",
@@ -4929,8 +5120,8 @@
    ],
    "published_at": "2026-12-18T16:52:45.181716+01:00",
    "time": {
-    "ru": "5 часов назад",
-    "uk": "5 годин тому"
+    "ru": "6 часов назад",
+    "uk": "6 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 16:52",
@@ -5272,7 +5463,7 @@
      ]
     }
    },
-   "rank": 91.345,
+   "rank": 90.598,
    "thread": {
     "slug": "modernizatsiia-pasportnogo-kontrolia-v-prazhskom-aeroportu",
     "title": {
@@ -5360,8 +5551,8 @@
    ],
    "published_at": "2026-12-18T15:43:53.197042+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 15:43",
@@ -5649,7 +5840,7 @@
      ]
     }
    },
-   "rank": 94.495
+   "rank": 93.709
   },
   {
    "id": "n10617",
@@ -5665,8 +5856,8 @@
    ],
    "published_at": "2026-12-18T15:43:53.197042+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 15:43",
@@ -5987,7 +6178,7 @@
      ]
     }
    },
-   "rank": 122.844,
+   "rank": 121.821,
    "thread": {
     "slug": "nekhvatka-poezdov-cityelefant-pod-pragoi",
     "title": {
@@ -6240,7 +6431,7 @@
      "body_sha256": "787a8c9e69a749a2bb92dc3f7cfb74145b7e1dd5b612b7037f3ebb0880bed0c7"
     }
    },
-   "rank": 93.734,
+   "rank": 92.948,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-nove-mesto-nad-metuii-poluchila-polnoprivodnyi-for-cf31a65e1911e85b.webp",
    "video": {
     "kind": "iframe",
@@ -6586,7 +6777,7 @@
      ]
     }
    },
-   "rank": 97.483,
+   "rank": 96.665,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -6710,8 +6901,8 @@
    ],
    "published_at": "2026-12-18T14:40:33.604010+01:00",
    "time": {
-    "ru": "7 часов назад",
-    "uk": "7 годин тому"
+    "ru": "8 часов назад",
+    "uk": "8 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 14:40",
@@ -6867,7 +7058,7 @@
      ]
     }
    },
-   "rank": 111.565,
+   "rank": 110.621,
    "sources": [
     {
      "domain": "coi.gov.cz",
@@ -6912,8 +7103,8 @@
    ],
    "published_at": "2026-12-18T13:40:54.163555+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 13:40",
@@ -7056,7 +7247,7 @@
      "body_sha256": "face53dc775ad71078cf4df6be8ffda7aa7723dd58cfb516b2d1bd084266d5b5"
     }
    },
-   "rank": 93.365,
+   "rank": 92.563,
    "sources": [
     {
      "domain": "zpravy.aktualne.cz",
@@ -7109,8 +7300,8 @@
    ],
    "published_at": "2026-12-18T13:40:54.163555+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 13:40",
@@ -7340,7 +7531,7 @@
      ]
     }
    },
-   "rank": 99.773,
+   "rank": 98.915,
    "story": [
     {
      "slug": "prazhskii-grad-zamenit-vremennye-navesy-u-vkhodov-na-stilnye-pergoly",
@@ -7386,8 +7577,8 @@
    ],
    "published_at": "2026-12-18T12:36:54.902954+01:00",
    "time": {
-    "ru": "9 часов назад",
-    "uk": "9 годин тому"
+    "ru": "10 часов назад",
+    "uk": "10 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 12:36",
@@ -7588,7 +7779,7 @@
      "also": []
     }
    },
-   "rank": 85.494,
+   "rank": 84.747,
    "story": [
     {
      "slug": "ash-utverdil-biudzhet-2026-s-defitsitom-pochti-330-millionov-kron",
@@ -7618,8 +7809,8 @@
    ],
    "published_at": "2026-12-18T12:36:54.902954+01:00",
    "time": {
-    "ru": "9 часов назад",
-    "uk": "9 годин тому"
+    "ru": "10 часов назад",
+    "uk": "10 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 12:36",
@@ -7950,7 +8141,7 @@
      ]
     }
    },
-   "rank": 87.294,
+   "rank": 86.531,
    "sources": [
     {
      "domain": "meta-ops.eu",
@@ -7978,8 +8169,8 @@
    ],
    "published_at": "2026-12-18T11:59:51.957171+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 11:59",
@@ -8207,7 +8398,7 @@
      ]
     }
    },
-   "rank": 89.102,
+   "rank": 88.316,
    "image_url": "https://img.24n.cz/p/2026/12/minekologii-chekhii-nachalo-proverku-gigafabriki-v-dolni-lut-406711082afb4e6c.webp",
    "image_w": 1200,
    "image_h": 675
@@ -8556,7 +8747,7 @@
      ]
     }
    },
-   "rank": 66.226
+   "rank": 65.636
   },
   {
    "id": "n10607",
@@ -8570,8 +8761,8 @@
    ],
    "published_at": "2026-12-18T11:00:41.582308+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 11:00",
@@ -8643,7 +8834,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 70.142,
+   "rank": 69.513,
    "leisure": true
   },
   {
@@ -8857,7 +9048,7 @@
      "also": []
     }
    },
-   "rank": 71.091,
+   "rank": 70.447,
    "story": [
     {
      "slug": "vypsana-fixa-vyrazi-na-ideal-tour-s-finale-v-lucerne",
@@ -9353,7 +9544,7 @@
      ]
     }
    },
-   "rank": 117.041,
+   "rank": 115.979,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -9805,7 +9996,7 @@
      ]
     }
    },
-   "rank": 103.861,
+   "rank": 102.902,
    "thread": {
     "slug": "spor-o-raspredelenii-nalogov-mezhdu-gorodami-chekhii",
     "title": {
@@ -9893,8 +10084,8 @@
    ],
    "published_at": "2026-12-18T08:41:25.713192+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 08:41",
@@ -10053,7 +10244,7 @@
      "body_sha256": "67cb2c44d24050550426a7bd54af92419b00c410f2fda1410f6f158ee4415c0e"
     }
    },
-   "rank": 96.974,
+   "rank": 96.069,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -10120,8 +10311,8 @@
    ],
    "published_at": "2026-12-18T07:35:16.754861+01:00",
    "time": {
-    "ru": "14 часов назад",
-    "uk": "14 годин тому"
+    "ru": "15 часов назад",
+    "uk": "15 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 07:35",
@@ -10551,7 +10742,7 @@
      ]
     }
    },
-   "rank": 98.03,
+   "rank": 97.667,
    "thread": {
     "slug": "spory-o-naloge-na-neftepererabotku-v-chekhii",
     "title": {
@@ -10639,8 +10830,8 @@
    ],
    "published_at": "2026-12-18T07:35:16.754861+01:00",
    "time": {
-    "ru": "14 часов назад",
-    "uk": "14 годин тому"
+    "ru": "15 часов назад",
+    "uk": "15 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 07:35",
@@ -10857,7 +11048,7 @@
      ]
     }
    },
-   "rank": 74.459,
+   "rank": 73.751,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -11123,7 +11314,7 @@
      ]
     }
    },
-   "rank": 77.865
+   "rank": 77.574
   },
   {
    "id": "n10598",
@@ -11138,8 +11329,8 @@
    ],
    "published_at": "2026-12-18T06:02:38.004091+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 06:02",
@@ -11384,7 +11575,7 @@
      ]
     }
    },
-   "rank": 74.062,
+   "rank": 73.338,
    "thread": {
     "slug": "rozhdestvenskie-skazki-na-cheshskom-televidenii",
     "title": {
@@ -11684,7 +11875,7 @@
      ]
     }
    },
-   "rank": 89.343,
+   "rank": 88.462,
    "sources": [
     {
      "domain": "collector.com.tr",
@@ -11989,7 +12180,7 @@
      ]
     }
    },
-   "rank": 71.794,
+   "rank": 71.086,
    "image_url": "https://img.24n.cz/p/2026/12/piataia-chast-samozaniatykh-v-chekhii-rabotaet-menshe-radi-p-5abce4f6bde6ffd2.webp",
    "image_w": 1200,
    "image_h": 660
@@ -12201,7 +12392,7 @@
      ]
     }
    },
-   "rank": 82.961,
+   "rank": 82.144,
    "story": [
     {
      "slug": "lvi-pragi-vyshli-v-polufinal-kubka-posle-pobedy-nad-liberetsem",
@@ -12464,7 +12655,7 @@
      ]
     }
    },
-   "rank": 78.256,
+   "rank": 77.469,
    "sources": [
     {
      "domain": "denikzruc.cz",
@@ -12892,7 +13083,7 @@
      ]
     }
    },
-   "rank": 70.43
+   "rank": 69.722
   },
   {
    "id": "n10592",
@@ -12906,8 +13097,8 @@
    ],
    "published_at": "2026-12-18T03:56:44.195002+01:00",
    "time": {
-    "ru": "18 часов назад",
-    "uk": "18 годин тому"
+    "ru": "19 часов назад",
+    "uk": "19 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 03:56",
@@ -13109,7 +13300,7 @@
      "body_sha256": "1eb7593758e87a0e5144bc055e70335959921c348367086dd1176dfdce5b7f19"
     }
    },
-   "rank": 61.977,
+   "rank": 61.348,
    "image_url": "https://img.24n.cz/p/2026/12/natsionalnyi-park-podyii-ustanovit-lovushki-na-enotov-polosk-64b2c2222c579a33.webp",
    "image_w": 984,
    "image_h": 553
@@ -13382,7 +13573,7 @@
      ]
     }
    },
-   "rank": 83.583,
+   "rank": 82.726,
    "sources": [
     {
      "domain": "livesport.cz",
@@ -13416,8 +13607,8 @@
    ],
    "published_at": "2026-12-18T02:50:38.216828+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 02:50",
@@ -13576,7 +13767,7 @@
      "body_sha256": "09f264eba490466027ab3bb323a3b9413aa51124f2dcbf67a737dac3a3dda962"
     }
    },
-   "rank": 49.322
+   "rank": 48.811
   },
   {
    "id": "n10589",
@@ -13592,8 +13783,8 @@
    ],
    "published_at": "2026-12-18T02:50:38.216828+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 02:50",
@@ -13803,7 +13994,7 @@
      "also": []
     }
    },
-   "rank": 72.086,
+   "rank": 71.339,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -14294,7 +14485,7 @@
      ]
     }
    },
-   "rank": 67.58,
+   "rank": 66.873,
    "thread": {
     "slug": "novyi-shtamm-koronavirusa-pj-2-1-v-chekhii",
     "title": {
@@ -14571,7 +14762,7 @@
      "also": []
     }
    },
-   "rank": 83.826,
+   "rank": 82.93,
    "story": [
     {
      "slug": "iablonets-sygral-vnichiu-1-1-s-rigoi-v-lige-konferentsii",
@@ -14617,8 +14808,8 @@
    ],
    "published_at": "2026-12-18T00:42:01.877524+01:00",
    "time": {
-    "ru": "21 час назад",
-    "uk": "21 годину тому"
+    "ru": "22 часа назад",
+    "uk": "22 години тому"
    },
    "date": {
     "ru": "18 декабря 2026, 00:42",
@@ -14753,7 +14944,7 @@
      "body_sha256": "d0cf745e6117978edb0777c5d373e644d906cd851c26626e0c9b0f04232747a7"
     }
    },
-   "rank": 66.961,
+   "rank": 66.238,
    "sources": [
     {
      "domain": "prahalove.cz",
@@ -14973,7 +15164,7 @@
      "body_sha256": "2a436a2c38f5706292484ea944e826cf6ace109a6c25b806ae241e375cae7c69"
     }
    },
-   "rank": 54.309,
+   "rank": 53.704,
    "sources": [
     {
      "domain": "newsare.net",
@@ -15332,7 +15523,7 @@
      ]
     }
    },
-   "rank": 84.962,
+   "rank": 84.002,
    "thread": {
     "slug": "spornye-zakonoproekty-v-polzu-babisha",
     "title": {
@@ -15719,7 +15910,7 @@
      ]
     }
    },
-   "rank": 72.268,
+   "rank": 71.442,
    "thread": {
     "slug": "chekhiia-i-tsel-nato-po-raskhodam-na-oboronu",
     "title": {
@@ -16152,7 +16343,7 @@
      ]
     }
    },
-   "rank": 66.043,
+   "rank": 65.281,
    "thread": {
     "slug": "money-maker-2026-i-investitsii-v-anthropic",
     "title": {
@@ -16538,7 +16729,7 @@
      ]
     }
    },
-   "rank": 87.15,
+   "rank": 86.143,
    "thread": {
     "slug": "delo-o-podzhoge-zavoda-lpp-holding",
     "title": {
@@ -16660,7 +16851,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 56.663
+   "rank": 56.002
   },
   {
    "id": "n10579",
@@ -16797,7 +16988,7 @@
      "body_sha256": "191780155e2afdc563b069e04914b869d34fe3997a83f57d7cb7d0cb0296b8ec"
     }
    },
-   "rank": 70.711,
+   "rank": 69.885,
    "sources": [
     {
      "domain": "e15.cz",
@@ -17123,7 +17314,7 @@
      ]
     }
    },
-   "rank": 73.405,
+   "rank": 72.547,
    "thread": {
     "slug": "kritika-ministra-oborony-zuny",
     "title": {
@@ -17498,7 +17689,7 @@
      ]
     }
    },
-   "rank": 60.609,
+   "rank": 59.902,
    "story": [
     {
      "slug": "pravitelstvo-chekhii-utverdit-reformu-finansirovaniia-shkolnykh-assist",
@@ -17780,7 +17971,7 @@
      ]
     }
    },
-   "rank": 82.167,
+   "rank": 81.184,
    "story": [
     {
      "slug": "v-pravitelstve-chekhii-izmenenii-poka-ne-planiruiut",
@@ -17993,7 +18184,7 @@
      "body_sha256": "29e8964c87105acc7064486f62ad65d97209019d25f5a25812b06e78afc3e7b5"
     }
    },
-   "rank": 63.007,
+   "rank": 62.245,
    "sources": [
     {
      "domain": "denik.cz",
@@ -18280,7 +18471,7 @@
      ]
     }
    },
-   "rank": 57.113,
+   "rank": 56.413,
    "sources": [
     {
      "domain": "metro.cz",
@@ -18358,7 +18549,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 52.403,
+   "rank": 51.759,
    "forecast": true
   },
   {
@@ -18500,7 +18691,7 @@
      ]
     }
    },
-   "rank": 34.897,
+   "rank": 34.464,
    "image_url": "https://img.24n.cz/p/2026/12/miasozavod-v-modletitsakh-gotovit-vinnuiu-kolbasu-po-retsept-c6c25181b02fbedc.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -18835,7 +19026,7 @@
      ]
     }
    },
-   "rank": 93.233,
+   "rank": 92.851,
    "thread": {
     "slug": "klempirzh-uvolniaet-rukovoditelei-uchrezhdenii-kultury",
     "title": {
@@ -19185,7 +19376,7 @@
      ]
     }
    },
-   "rank": 48.293,
+   "rank": 47.687,
    "thread": {
     "slug": "vybor-novogo-glavy-natsionalnoi-galerei-pragi",
     "title": {
@@ -19507,7 +19698,7 @@
      ]
     }
    },
-   "rank": 83.598,
+   "rank": 82.537,
    "sources": [
     {
      "domain": "ctk.cz",
@@ -19697,7 +19888,7 @@
      "body_sha256": "81e48d95a96180bb218208808caec1f61f2f5b90c18327863e79eae74a369fb6"
     }
    },
-   "rank": 77.942,
+   "rank": 76.928,
    "sources": [
     {
      "domain": "m.echo24.cz",
@@ -19891,7 +20082,7 @@
      "body_sha256": "0582dccf737083f3768c65b5dbc34cd3b702bccdc5ced50e07ad876c7ff4d18f"
     }
    },
-   "rank": 45.315,
+   "rank": 44.725,
    "image_url": "https://img.24n.cz/p/2026/12/ods-top-09-i-stan-sozdaiut-koalitsiiu-v-prage-9-4b7c07019b4d215d.webp",
    "image_w": 750,
    "image_h": 300
@@ -20133,7 +20324,7 @@
      ]
     }
    },
-   "rank": 77.942,
+   "rank": 76.928,
    "sources": [
     {
      "domain": "zpravy.aktualne.cz",
@@ -20415,7 +20606,7 @@
      ]
     }
    },
-   "rank": 62.499
+   "rank": 61.673
   },
   {
    "id": "n10564",
@@ -20651,7 +20842,7 @@
      ]
     }
    },
-   "rank": 38.69,
+   "rank": 38.179,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskaia-shliapnitsa-shkorpilova-stala-tretei-v-konkurse-p-801d973b657e6207.webp",
    "image_w": 1366,
    "image_h": 768
@@ -20897,7 +21088,7 @@
      ]
     }
    },
-   "rank": 49.589,
+   "rank": 48.92,
    "image_url": "https://img.24n.cz/p/2026/12/chekh-iansa-zanial-16-e-mesto-na-chempionate-mira-po-warhamm-fcb048d6bfde6538.webp",
    "video": {
     "kind": "iframe",
@@ -21127,7 +21318,7 @@
      ]
     }
    },
-   "rank": 54.518
+   "rank": 53.771
   },
   {
    "id": "n10561",
@@ -21331,7 +21522,7 @@
      "also": []
     }
    },
-   "rank": 56.619,
+   "rank": 55.832,
    "image_url": "https://img.24n.cz/p/2026/12/kazhdyi-sedmoi-deviatiklassnik-v-chekhii-uzhe-imel-seks-565eecaf9279dd5a.webp",
    "image_w": 630,
    "image_h": 350
@@ -21644,7 +21835,7 @@
      ]
     }
    },
-   "rank": 62.495,
+   "rank": 61.615,
    "thread": {
     "slug": "ogranicheniia-na-alkogol-i-zapret-kratoma",
     "title": {
@@ -22016,7 +22207,7 @@
      ]
     }
    },
-   "rank": 41.85
+   "rank": 41.26
   },
   {
    "id": "n10558",
@@ -22264,7 +22455,7 @@
      ]
     }
    },
-   "rank": 57.801,
+   "rank": 56.975,
    "sources": [
     {
      "domain": "magazin.aktualne.cz",
@@ -22535,7 +22726,7 @@
      ]
     }
    },
-   "rank": 56.149,
+   "rank": 55.347,
    "sources": [
     {
      "domain": "wn24.cz",
@@ -22634,7 +22825,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 47.937
+   "rank": 47.245
   },
   {
    "id": "n10555",
@@ -22803,7 +22994,7 @@
      "body_sha256": "854a307c4990c2bda5f94dabf42556b637416e1ec6ffa42e28395e17485a1cc7"
     }
    },
-   "rank": 56.952,
+   "rank": 56.126,
    "image_url": "https://img.24n.cz/p/2026/12/nutritsiolog-iakeshova-rasskazala-kak-pitatsia-v-nochnuiu-sm-764508a4a1c8f1c7.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/nutritsiolog-iakeshova-rasskazala-kak-pitatsia-v-nochnuiu-sm-c2ec627c5e7a55f9.webp"
@@ -23159,7 +23350,7 @@
      ]
     }
    },
-   "rank": 60.748,
+   "rank": 59.868,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -23509,7 +23700,7 @@
      ]
     }
    },
-   "rank": 40.168,
+   "rank": 39.578,
    "image_url": "https://img.24n.cz/p/2026/12/digital-broadcasting-narastit-antenny-na-prazhskoi-city-towe-56dd2c3d1fdaf704.webp",
    "image_w": 670,
    "image_h": 377
@@ -23919,7 +24110,7 @@
      ]
     }
    },
-   "rank": 53.557,
+   "rank": 52.77,
    "thread": {
     "slug": "izmeneniia-v-sisteme-posobii-po-bezrabotitse-v-chekhii",
     "title": {
@@ -24359,7 +24550,7 @@
      ]
     }
    },
-   "rank": 45.523,
+   "rank": 44.855,
    "thread": {
     "slug": "novye-raspisaniia-i-izmeneniia-na-zheleznoi-doroge",
     "title": {
@@ -24630,7 +24821,7 @@
      "body_sha256": "8397227f525f049ea4431acc367b99c9f4f7e0941ab851ad7e43304c15570ed6"
     }
    },
-   "rank": 45.523,
+   "rank": 44.855,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-zaderzhala-muzhchinu-porezavshego-nozhom-dvukh-dru-00c4b312c575bb13.webp",
    "image_w": 1200,
    "image_h": 798
@@ -24848,7 +25039,7 @@
      ]
     }
    },
-   "rank": 54.628,
+   "rank": 53.826,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -25117,7 +25308,7 @@
      ]
     }
    },
-   "rank": 61.249,
+   "rank": 60.313,
    "thread": {
     "slug": "novye-raspisaniia-i-izmeneniia-na-zheleznoi-doroge",
     "title": {
@@ -25393,7 +25584,7 @@
      "body_sha256": "b6ed5b53e57471db9586fc124eac0300fa1334a3edda8eecc51ee2abb1d9c136"
     }
    },
-   "rank": 54.043,
+   "rank": 53.217,
    "image_url": "https://img.24n.cz/p/2026/12/sud-v-esenike-perekvalifitsiroval-delo-na-pokushenie-na-ubii-94130af47feb3aa6.webp",
    "image_w": 1200,
    "image_h": 675
@@ -25781,7 +25972,7 @@
      ]
     }
    },
-   "rank": 58.675,
+   "rank": 57.779,
    "story": [
     {
      "slug": "28-oktiabria-2026-kakie-magaziny-v-chekhii-budut-zakryty-na-gosudarstv",
@@ -26051,7 +26242,7 @@
      ]
     }
    },
-   "rank": 57.646,
+   "rank": 56.765,
    "sources": [
     {
      "domain": "praha.eu",
@@ -26272,7 +26463,7 @@
      ]
     }
    },
-   "rank": 39.339,
+   "rank": 38.71,
    "image_url": "https://img.24n.cz/p/2026/12/bolee-60-tysiach-detei-v-chekhii-stolknulis-s-zhilishchnoi-n-9f7a93805b527779.webp",
    "image_w": 620,
    "image_h": 349
@@ -26574,7 +26765,7 @@
      ]
     }
    },
-   "rank": 51.633
+   "rank": 50.807
   },
   {
    "id": "n10542",
@@ -26980,7 +27171,7 @@
      ]
     }
    },
-   "rank": 65.381,
+   "rank": 64.32,
    "thread": {
     "slug": "rost-stan-v-oprosakh-kantar",
     "title": {
@@ -27353,7 +27544,7 @@
      ]
     }
    },
-   "rank": 42.87,
+   "rank": 42.162,
    "image_url": "https://img.24n.cz/p/2026/12/arkhitektor-ianout-pokazhet-v-knige-luchshie-proekty-i-liapy-f8f8f5458d32289d.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -27572,7 +27763,7 @@
      ]
     }
    },
-   "rank": 25.801,
+   "rank": 25.369,
    "image_url": "https://img.24n.cz/p/2026/12/zhurnal-the-hollywood-reporter-raskritikoval-avengers-doomsd-7465ddce11ac4ba4.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/zhurnal-the-hollywood-reporter-raskritikoval-avengers-doomsd-57800d4ee2751e1b.webp",
@@ -27864,7 +28055,7 @@
      ]
     }
    },
-   "rank": 42.22,
+   "rank": 41.513,
    "story": [
     {
      "slug": "chekh-rene-bystron-prodal-ai-startap-deltagen-v-ssha-za-100-mln-kron",
@@ -28134,7 +28325,7 @@
      "body_sha256": "4335067ea7311b77fcbc94580bfec81efcdfd6b9abcac377ba7ab9039d76acef"
     }
    },
-   "rank": 34.034,
+   "rank": 33.445,
    "image_url": "https://img.24n.cz/p/2026/12/sovetnik-babisha-po-romam-zakhvatil-zaborom-zemliu-pardubits-5fa850d740c818c1.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/sovetnik-babisha-po-romam-zakhvatil-zaborom-zemliu-pardubits-adf234aba0e0653f.webp"
@@ -28478,7 +28669,7 @@
      ]
     }
    },
-   "rank": 49.463,
+   "rank": 48.606,
    "sources": [
     {
      "domain": "fakturaonline.cz",
@@ -28718,7 +28909,7 @@
      ]
     }
    },
-   "rank": 40.174,
+   "rank": 39.466,
    "story": [
     {
      "slug": "nku-v-ikem-nashli-narusheniia-na-sotni-millionov-kron-pri-zakupkakh",
@@ -29025,7 +29216,7 @@
      ]
     }
    },
-   "rank": 49.102,
+   "rank": 48.237,
    "image_url": "https://img.24n.cz/p/2026/12/semia-adama-vychity-trebuet-ot-bolnitsy-v-pardubitse-49-8-ml-556d66f18304c8c1.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/semia-adama-vychity-trebuet-ot-bolnitsy-v-pardubitse-49-8-ml-fabcfdb272c4620d.webp"
@@ -29266,7 +29457,7 @@
      ]
     }
    },
-   "rank": 37.247,
+   "rank": 36.578,
    "image_url": "https://img.24n.cz/p/2026/12/v-bratislave-postroiat-207-metrovyi-neboskreb-one-eurovea-6f500080f874ac9f.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -29550,7 +29741,7 @@
      ]
     }
    },
-   "rank": 39.438,
+   "rank": 38.73,
    "image_url": "https://img.24n.cz/p/2026/12/cheshskie-semi-potratiat-na-rozhdestvenskoe-pechene-1157-kro-7dfeef08f9e8191a.webp",
    "image_w": 1366,
    "image_h": 768
@@ -29792,7 +29983,7 @@
      ]
     }
    },
-   "rank": 38.68,
+   "rank": 37.933,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -30105,7 +30296,7 @@
      ]
     }
    },
-   "rank": 48.859,
+   "rank": 47.916,
    "sources": [
     {
      "domain": "ct24.ceskatelevize.cz",
@@ -30436,7 +30627,7 @@
      ]
     }
    },
-   "rank": 37.86,
+   "rank": 37.113,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -30648,7 +30839,7 @@
      "body_sha256": "5babfc682fd941b1bf46d8f3fed1b855133fd503257a0c93856c0aa624c0f88f"
     }
    },
-   "rank": 47.424,
+   "rank": 46.488,
    "sources": [
     {
      "domain": "mf.gov.cz",
@@ -30996,7 +31187,7 @@
      ]
     }
    },
-   "rank": 44.914,
+   "rank": 44.01,
    "thread": {
     "slug": "kontserty-pamiati-zuzany-navarovoi",
     "title": {
@@ -31320,7 +31511,7 @@
      ]
     }
    },
-   "rank": 50.773,
+   "rank": 49.751,
    "story": [
     {
      "slug": "glava-etsb-christine-lagardeova-mozhet-pokinut-post-v-noiabre",
@@ -31636,7 +31827,7 @@
      ]
     }
    },
-   "rank": 45.928,
+   "rank": 44.984,
    "thread": {
     "slug": "izmeneniia-pensionnykh-pravil-v-chekhii",
     "title": {
@@ -31989,7 +32180,7 @@
      ]
     }
    },
-   "rank": 21.05
+   "rank": 20.618
   },
   {
    "id": "n10524",
@@ -32363,7 +32554,7 @@
      ]
     }
    },
-   "rank": 44.78,
+   "rank": 43.86,
    "thread": {
     "slug": "stavki-cheshskogo-natsionalnogo-banka",
     "title": {
@@ -32816,7 +33007,7 @@
      ]
     }
    },
-   "rank": 31.885,
+   "rank": 31.217,
    "video": {
     "kind": "iframe",
     "url": "https://www.youtube-nocookie.com/embed/_0D5lXDjNpw"
@@ -33181,7 +33372,7 @@
      ]
     }
    },
-   "rank": 31.885,
+   "rank": 31.217,
    "story": [
     {
      "slug": "novyi-investitsionnyi-fond-pomozhet-chekham-podgotovitsia-k-starosti",
@@ -33404,7 +33595,7 @@
      "body_sha256": "5e0bfd82bd0fe92751bcc7c112fbb5cb8948bb44ddd726b5c7c599361f3ef8d5"
     }
    },
-   "rank": 33.761,
+   "rank": 33.053,
    "image_url": "https://img.24n.cz/p/2026/12/entuziast-zamenil-proshivku-telstra-5g-modem-2-na-openwrt-25-60d86f5776c9471e.webp",
    "image_w": 670,
    "image_h": 377
@@ -33619,7 +33810,7 @@
      ]
     }
    },
-   "rank": 35.544,
+   "rank": 34.765,
    "story": [
     {
      "slug": "cheshskaia-politsiia-smozhet-zakryvat-magaziny-iz-za-opasnykh-tovarov",
@@ -33665,8 +33856,8 @@
    ],
    "published_at": "2026-12-16T22:38:58.237115+01:00",
    "time": {
-    "ru": "1 день назад",
-    "uk": "1 день тому"
+    "ru": "2 дня назад",
+    "uk": "2 дні тому"
    },
    "date": {
     "ru": "16 декабря 2026, 22:38",
@@ -33952,7 +34143,7 @@
      ]
     }
    },
-   "rank": 41.834,
+   "rank": 41.65,
    "thread": {
     "slug": "chekhiia-i-tsel-nato-po-raskhodam-na-oboronu",
     "title": {
@@ -34006,8 +34197,8 @@
    ],
    "published_at": "2026-12-16T22:38:58.237115+01:00",
    "time": {
-    "ru": "1 день назад",
-    "uk": "1 день тому"
+    "ru": "2 дня назад",
+    "uk": "2 дні тому"
    },
    "date": {
     "ru": "16 декабря 2026, 22:38",
@@ -34250,7 +34441,7 @@
      ]
     }
    },
-   "rank": 33.397,
+   "rank": 33.25,
    "image_url": "https://img.24n.cz/p/2026/10/v-zabrzhege-muzhchina-ugrozhal-sotrudnitse-urad-prace-topori-c873dd1cd5a1811a.webp",
    "image_w": 1200,
    "image_h": 798
@@ -34267,8 +34458,8 @@
    ],
    "published_at": "2026-12-16T22:38:58.237115+01:00",
    "time": {
-    "ru": "1 день назад",
-    "uk": "1 день тому"
+    "ru": "2 дня назад",
+    "uk": "2 дні тому"
    },
    "date": {
     "ru": "16 декабря 2026, 22:38",
@@ -34496,7 +34687,7 @@
      ]
     }
    },
-   "rank": 19.335,
+   "rank": 19.25,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskie-lvitsy-proigrali-miunsteru-1-3-v-1-8-kubka-vyzova-a50fd08dc595116a.webp",
    "image_w": 1366,
    "image_h": 768
@@ -41669,7 +41860,7 @@
      ]
     }
    },
-   "rank": 48.048,
+   "rank": 47.794,
    "image_url": "https://img.24n.cz/p/2026/12/szpi-nashla-poddelnyi-med-v-action-i-dzhem-s-sorbitom-v-norm-003878760db6ecd3.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/szpi-nashla-poddelnyi-med-v-action-i-dzhem-s-sorbitom-v-norm-23d4397f7b487ae5.webp",
@@ -44037,7 +44228,7 @@
      ]
     }
    },
-   "rank": 83.727,
+   "rank": 83.277,
    "story": [
     {
      "slug": "miniust-chekhii-uprostit-vzyskanie-ushcherba-s-sudei-i-prokurorov",
@@ -64613,8 +64804,8 @@
    ],
    "published_at": "2026-12-14T22:46:22.356430+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "14 декабря 2026, 22:46",
@@ -64939,8 +65130,8 @@
    ],
    "published_at": "2026-12-14T22:46:22.356430+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "14 декабря 2026, 22:46",
@@ -65086,8 +65277,8 @@
    ],
    "published_at": "2026-12-14T22:46:22.356430+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "14 декабря 2026, 22:46",
@@ -85882,209 +86073,6 @@
    "image_url": "https://img.24n.cz/p/2026/12/andrei-babish-vkliuchit-ministra-selskogo-khoziaistva-v-sove-f8697d9a8037b038.webp",
    "image_w": 620,
    "image_h": 349
-  },
-  {
-   "id": "n10335",
-   "ai_assisted": true,
-   "slug": "premer-andrei-babish-poobeshchal-ne-zakryvat-roddoma-v-chekhii",
-   "source": "novinky.cz",
-   "original_url": "https://www.novinky.cz/clanek/domaci-zadne-porodnice-rusit-nebudeme-rekl-babis-40613577",
-   "top": false,
-   "tags": [
-    "zakon",
-    "cesko"
-   ],
-   "published_at": "2026-12-13T12:28:26.501347+01:00",
-   "time": {
-    "ru": "5 дней назад",
-    "uk": "5 днів тому"
-   },
-   "date": {
-    "ru": "13 декабря 2026, 12:28",
-    "uk": "13 грудня 2026, 12:28"
-   },
-   "ru": {
-    "title": "Премьер Андрей Бабиш пообещал не закрывать роддома в Чехии",
-    "lede": "Премьер-министр Чехии пообещал сохранить все родильные дома в стране и раскритиковал ведомство за попытки решать такие вопросы без согласования с регионами.",
-    "meta_description": "Закрытие роддомов в Чехии не состоится. Премьер-министр раскритиковал планы министерства здравоохранения и пообещал отстоять родильные отделения.",
-    "paras": [
-     "<p>Вопрос про возможное <b>закрытие роддомов в Чехия</b> вызвал резкую критику со стороны руководства страны. Премьер-министр Андрей Бабиш записал видеообращение, в котором заявил, что правительство не допустит ликвидации родильных отделений, и назвал действия министерства здравоохранения недостаточно продуманными.</p>",
-     "<p>Поводом для дискуссии стали заявления министра здравоохранения Адама Войтеха, который сообщил о предстоящих переменах. По его словам, в течение трех или пяти лет структуру родильных домов придется пересмотреть из-за падения рождаемости. Статистика показывает, что за четыре года количество новорожденных в стране снизилось на 31 процент.</p>",
-     "<h3>Планы министерства и реакция регионов</h3>",
-     "<p>Как сообщил гейтман Йигоческого края Мартин Куба, профильное ведомство представило региональным властям проект экспертного моделирования, который предусматривал закрытие 27 родильных отделений из 83 существующих. Сокращения должны были затронуть все регионы, кроме Праги.</p>",
-     "<p>Однако премьер-министр подчеркнул, что региональные власти вкладывали средства в развитие этих больниц, поэтому принимать подобные решения кулуарно нельзя. В качестве примера он привел Хеб, где на местную больницу и роддом выделяются средства на фоне прихода новых инвесторов.</p>",
-     "<blockquote><p>«Никакие роддома мы закрывать не будем. Нужно понимать, что у гетманов есть роддома, что они туда инвестировали. Я понимаю, что здесь есть забота министерства здравоохранения о безопасности мамочек и, конечно же, малышей, и что эксперты говорят, что если там нет 600 родов, то это плохо. Но нужно дискутировать с этими гетманами, мы не можем делать это из кабинета»</p></blockquote>",
-     "<p>Так прокомментировал ситуацию глава правительства Андрей Бабиш. Он добавил, что понимает стремление экспертов заботиться о безопасности рожениц и младенцев, но настаивает на предварительном обсуждении всех шагов с главами краев.</p>",
-     "<h3>Мнения экспертов и статистика</h3>",
-     "<p>Со своей стороны, министр здравоохранения Адама Войтеха пояснил, что регионы никто не ставил перед свершившимся фактом, а представленные цифры стали лишь основой для профессиональной дискуссии. Глава ведомства также отметил, что окончательное решение о работе отделений принимают медицинские страховые компании при заключении договоров.</p>",
-     "<p>Директор Института медицинской информации и статистики Ладислав Душек привел свежие данные о рождаемости. В прошлом году в стране приняли 75 400 родов. Сейчас ожидают около 73 тысяч.</p>",
-     "<blockquote><p>«Рожают женщины, которые находятся в группе более высокого риска того, что роды не будут протекать без осложнений»</p></blockquote>",
-     "<p>Специалисты фиксируют рост числа пациенток с повышенной вероятностью осложнений. Об этом заявил Ладислав Душек.</p>",
-     "<p>Дополнительную нагрузку создают внутренние стандарты профильных сообществ. Чешское гинекологическое и акушерское общество рекомендует сохранять отделения там, где проходит не менее 600 родов в год. В прошлом году критерий не выполнили 35 из 84 родильных домов страны. В 11 учреждениях приняли менее 400 родов, а два из них уже закрылись.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Будут ли закрывать роддомы в Чехии?",
-      "a": "Премьер-министр Андрей Бабиш заявил, что никакие роддомы закрываться не будут, пока этот вопрос не обсудят с гейтманами."
-     },
-     {
-      "q": "Почему министерство здравоохранения предложило сократить количество роддомов?",
-      "a": "Минздрав указывает на падение рождаемости: за четыре года количество родов уменьшилось на 31 процент, а также ссылается на требования к безопасности и качеству ухода."
-     },
-     {
-      "q": "Сколько роддомов планировалось закрыть по данным регионов?",
-      "a": "По заявлению гейтмана Южночешского края Мартина Кубы, обсуждался план отмены 27 из 83 родильных домов."
-     }
-    ],
-    "impact": "Решение властей означает, что действующие родильные дома в регионах Чехии продолжат работу и не будут закрыты в ближайшее время, несмотря на падение рождаемости.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Премьер-министр Андрей Бабиш пообещал не допустить ликвидации родильных отделений в Чехии.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Проект экспертного моделирования предусматривал закрытие 27 родильных отделений из 83 существующих во всех регионах, кроме Праги.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "За последние четыре года количество новорожденных в стране снизилось на 31 процент.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Чешское гинекологическое и акушерское общество рекомендует сохранять отделения там, где проходит не менее 600 родов в год.",
-       "target": {
-        "block": 13,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [
-      {
-       "term": "Адама Войтеха",
-       "definition": "Адам Войтех — чешский политик и юрист, бывший министр здравоохранения.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "Мартин Куба",
-       "definition": "Чешский политик, врач и предприниматель, гейтман Южночешского края.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      }
-     ],
-     "checklist": null,
-     "body_sha256": "29d56ca5ebf9e0e9fe6fc2d97fa7e470cbcc8c679bc122aa658ad91d916ba0f1"
-    }
-   },
-   "uk": {
-    "title": "Прем'єр Андрей Бабіш пообіцяв не закривати пологові будинки в Чехії",
-    "lede": "Прем'єр-міністр Чехії пообіцяв зберегти всі пологові будинки в країні та розкритикував відомство за спроби вирішувати такі питання без погодження з регіонами.",
-    "meta_description": "Закриття пологових будинків у Чехії не відбудеться. Прем'єр-міністр розкритикував плани міністерства охорони здоров'я та пообіцяв відстояти пологові…",
-    "paras": [
-     "<p>Питання про можливе <b>закриття пологових будинків у Чехії</b> викликало різку критику з боку керівництва країни. Прем'єр-міністр Андрей Бабіш записав відеозвернення, в якому заявив, що уряд не допустить ліквідації пологових відділень, і назвав дії міністерства охорони здоров'я недостатньо продуманими.</p>",
-     "<p>Приводом для дискусії стали заяви міністра охорони здоров'я Адама Войтеха, який повідомив про майбутні зміни. За його словами, протягом трьох або п'яти років структуру пологових будинків доведеться переглянути через падіння народжуваності. Статистика показує, що за чотири роки кількість новонароджених у країні знизилася на 31 відсоток.</p>",
-     "<h3>Плани міністерства та реакція регіонів</h3>",
-     "<p>Як повідомив гетьман Південночеського краю Мартін Куба, профільне відомство представило регіональній владі проєкт експертного моделювання, який передбачав закриття 27 пологових відділень із 83 наявних. Скорочення мали торкнутися всіх регіонів, крім Праги.</p>",
-     "<p>Однак прем'єр-міністр наголосив, що регіональна влада вкладала кошти в розвиток цих лікарень, тому ухвалювати подібні рішення кулуарно не можна. Як приклад він навів Хеб, де на місцеву лікарню та пологовий будинок виділяються кошти на тлі приходу нових інвесторів.</p>",
-     "<blockquote><p>«Ніякі пологові будинки ми закривати не будемо. Потрібно розуміти, що у гетьманів є пологові будинки, що вони туди інвестували. Я розумію, що тут є турбота міністерства охорони здоров'я про безпеку матусь і, звісно ж, малюків, і що експерти кажуть, що якщо там немає 600 пологів, то це погано. Але потрібно дискутувати з цими гетьманами, ми не можемо робити це з кабінету»</p></blockquote>",
-     "<p>Так прокоментував ситуацію глава уряду Андрей Бабіш. Він додав, що розуміє прагнення експертів піклуватися про безпеку породіль та немовлят, але наполягає на попередньому обговоренні всіх кроків із главами країв.</p>",
-     "<h3>Думки експертів і статистика</h3>",
-     "<p>Зі свого боку, міністр охорони здоров'я Адам Войтех пояснив, що регіони ніхто не ставив перед доконаним фактом, а представлені цифри стали лише основою для професійної дискусії. Глава відомства також зазначив, що остаточне рішення щодо роботи відділень ухвалюють медичні страхові компанії під час укладання договорів.</p>",
-     "<p>Директор Інституту медичної інформації та статистики Ладіслав Душек навів свіжі дані про народжуваність. Минулого року в країні прийняли 75 400 пологів. Зараз очікують близько 73 тисяч.</p>",
-     "<blockquote><p>«Народжують жінки, які перебувають у групі вищого ризику того, що пологи не протікатимуть без ускладнень»</p></blockquote>",
-     "<p>Спеціалісти фіксують зростання кількості пацієнток із підвищеною вірогідністю ускладнень. Про це заявив Ладіслав Душек.</p>",
-     "<p>Додаткове навантаження створюють внутрішні стандарти профільних товариств. Чеське гінекологічне та акушерське товариство рекомендує зберігати відділення там, де проходить щонайменше 600 пологів на рік. Минулого року критерій не виконали 35 із 84 пологових будинків країни. У 11 установах прийняли менше 400 пологів, а два з них уже закрилися.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Чи закриватимуть пологові будинки в Чехії?",
-      "a": "Прем'єр-міністр Андрей Бабіш заявив, що ніякі пологові будинки закриватися не будуть, поки це питання не обговорять із гетьманами."
-     },
-     {
-      "q": "Чому міністерство охорони здоров'я запропонувало скоротити кількість пологових будинків?",
-      "a": "МОЗ вказує на падіння народжуваності: за чотири роки кількість пологів зменшилася на 31 відсоток, а також посилається на вимоги до безпеки та якості догляду."
-     },
-     {
-      "q": "Скільки пологових будинків планувалося закрити за даними регіонів?",
-      "a": "За заявою гетьмана Південночеського краю Мартіна Куби, обговорювався план скасування 27 із 83 пологових будинків."
-     }
-    ],
-    "impact": "Прем'єр-міністр заблокував плани міністерства охорони здоров'я щодо ліквідації частини пологових будинків, наголосивши на необхідності діалогу з регіонами.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Прем'єр-міністр Андрей Бабіш заявив, що уряд не допустить ліквідації пологових відділень у Чехії.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "За заявою міністра охорони здоров'я Адама Войтеха, структуру пологових будинків доведеться переглянути протягом трьох або п'яти років через падіння народжуваності.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Проєкт експертного моделювання передбачав закриття 27 пологових відділень із 83 наявних, причому скорочення мали торкнутися всіх регіонів, крім Праги.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Минулого року критерій Чеського гінекологічного та акушерського товариства щодо мінімум 600 пологів на рік не виконали 35 із 84 пологових будинків країни.",
-       "target": {
-        "block": 13,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [],
-     "checklist": null,
-     "body_sha256": "27d98e959d68c74a66bb317026eafad0bf663546a26c0769b9221f58a6129fcf"
-    }
-   },
-   "rank": 49.0,
-   "sources": [
-    {
-     "domain": "ceskenoviny.cz",
-     "official": false,
-     "url": "https://www.ceskenoviny.cz/zpravy/porodnice-podle-babise-nelze-rusit-od-stolu-bez-debaty-s-hejtmany/2914885",
-     "title": "Porodnice podle Babiše nelze rušit od stolu bez debaty s hejtmany | ČeskéNoviny.cz"
-    },
-    {
-     "domain": "seznamzpravy.cz",
-     "official": false,
-     "url": "https://seznamzpravy.cz/clanek/domaci-politika-zadne-porodnice-rusit-nebudeme-nelze-to-delat-od-stolu-prohlasil-babis-322804",
-     "title": "Žádné porodnice rušit nebudeme, nelze to dělat od stolu, prohlásil Babiš - Seznam Zprávy"
-    },
-    {
-     "domain": "zpravy.aktualne.cz",
-     "official": false,
-     "url": "https://zpravy.aktualne.cz/domaci/zadne-porodnice-rusit-nebudeme-slibuje-babis-postup-ministerstva-kritizuje/r~aaa29fd88452992ab2636bb5b1837baa/?lp=1",
-     "title": "„Žádné porodnice rušit nebudeme,“ slibuje Babiš. Postup ministerstva kritizuje"
-    }
-   ],
-   "show_sources": true,
-   "corroboration": 3
   }
  ],
  "stories": [
