@@ -1,8 +1,354 @@
 {
- "updated_at": "2026-12-18T10:00:41+00:00",
+ "updated_at": "2026-12-18T10:26:36+00:00",
  "count": 300,
  "generated_by": "autopost",
  "articles": [
+  {
+   "id": "n10608",
+   "ai_assisted": true,
+   "slug": "adventni-etnofest-proidet-na-karlovo-namesti-18-i-19-dekabria",
+   "source": "prazskypatriot.cz",
+   "original_url": "https://www.prazskypatriot.cz/adventni-etnofest-se-bude-konat-u-novomestske-radnice/",
+   "top": false,
+   "tags": [
+    "praha",
+    "dosug"
+   ],
+   "published_at": "2026-12-18T11:26:35.219383+01:00",
+   "time": {
+    "ru": "только что",
+    "uk": "щойно"
+   },
+   "date": {
+    "ru": "18 декабря 2026, 11:26",
+    "uk": "18 грудня 2026, 11:26"
+   },
+   "ru": {
+    "title": "Adventní EtnoFest пройдёт на Карлово намести 18 и 19 декабря",
+    "lede": "В пятницу и субботу, 18 и 19 декабря, у фонтана святого Иосифа на Карловой площади пройдёт Adventní EtnoFest. Гостей ждут концерты латиноамериканской, мексиканской и еврейско-балканской музыки, чайная церемония и этнические сувениры. Вход свободный, программа работает с 10:00 до 19:00.",
+    "meta_description": "18 и 19 декабря у Ново-Местской ратуши в Праге пройдёт Adventní EtnoFest с концертами, чайной церемонией и продажей этнических сувениров. Вход бесплатный, с 10:00 до 19:00.",
+    "paras": [
+     "<p>Adventní EtnoFest состоится в пятницу 18 и субботу 19 декабря с 10:00 до 19:00 на Карлово намести у фонтана святого Йосефа возле Novoměstská radnice. Фестиваль организует Sabor Latino Praha под эгидой Праги 2.</p>",
+     "<p>На сцене выступят латиноамериканская Kapela Encuentro, мексиканский mariachi и еврейско-балканско-интернациональная группа Ganifim. Цыганский ансамбль Raňori покажет танцы, а Taichi Praha - китайское боевое искусство тайцзи. Лектор китайского языка и чайный мастер Ди Теа Хер проведёт чайную церемонию с длинноносым чайником.</p>",
+     "<p>На ярмарке можно купить необычные подарки: тёплые свитера из натуральных материалов, шарфы из альпаки, традиционные пончо, ювелирные изделия ручной работы, этнические амулеты и мексиканские разноцветные фигурки алебрихе разных форм и размеров. Из еды предложат деликатесы из Монголии, Вьетнама, Индии, Турции, Боливии, Чехии и других стран.</p>",
+     "<p>Те, кто захочет на время забыть о глинтвейне, смогут попробовать восточный масала-чай или ароматный горячий шоколад из боливийских какао-бобов, а потом прогуляться по празднично освещённой Карловой площади.</p>",
+     "<p>Кроме того, в воскресенье в голешовицком кинотеатре Био Око пройдёт Kino Brasil: три показа бразильских фильмов, включая анимационный для детей и взрослых, документальный фильм и повторный показ вступительного фильма.</p>",
+     "<p>Международный фестиваль авторского комикса, иллюстрации и sel-publishing FRAME отметит десятилетие 28 и 29 ноября в пражском театре Divadlo X10. В этом году в центре внимания творчество женщин-авторов комиксов и иллюстраций. А с 26 ноября по 2 декабря в кинотеатре Луцерне проходит XIV фестиваль современного итальянского кино: десять фильмов 2026 года, отобранных совместно с художественным руководителем Охемом.</p>",
+     "<p>Также стартовал фестиваль любительских театров, который делает упор на встречи, обмен опытом и радость от театрального искусства.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Когда и где пройдёт Adventní EtnoFest?",
+      "a": "18 и 19 декабря 2026 года с 10:00 до 19:00 на Карловой площади у фонтана святого Иосифа возле Ново-Местской ратуши в Праге."
+     },
+     {
+      "q": "Сколько стоит вход?",
+      "a": "Вход бесплатный."
+     },
+     {
+      "q": "Что можно будет попробовать на фестивале?",
+      "a": "Блюда из Монголии, Вьетнама, Индии, Турции, Боливии и Чехии, а также боливийский горячий шоколад и восточный масала-чай."
+     }
+    ],
+    "impact": "Для жителей Праги 2 и гостей столицы это бесплатная возможность провести вечер в пятницу или субботу 18-19 декабря на Карловой площади: послушать этническую музыку, попробовать блюда разных стран и купить необычные подарки. Вход свободный, время работы с 10:00 до 19:00.",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Adventní EtnoFest пройдёт 18 и 19 декабря с 10:00 до 19:00 на Карлово намести у фонтана святого Йосефа.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "На сцене выступят латиноамериканская, мексиканская и еврейско-балканская группы, а также пройдут танцы, тайцзи и чайная церемония.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "На ярмарке продают свитера, шарфы из альпаки, пончо, ювелирные изделия, амулеты и фигурки алебрихе.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Вместо глинтвейна можно попробовать масала-чай или горячий шоколад из боливийских какао-бобов.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [
+      {
+       "term": "алебрихе",
+       "definition": "Мексиканские разноцветные фигурки разных форм и размеров, которые продают на ярмарке.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      },
+      {
+       "term": "sel-publishing",
+       "definition": "Одно из направлений фестиваля FRAME наряду с авторским комиксом и иллюстрацией.",
+       "target": {
+        "block": 6,
+        "paragraph": 1
+       }
+      },
+      {
+       "term": "Sabor Latino Praha",
+       "definition": "Организатор фестиваля латиноамериканской культуры и гастрономии Sabor Latino в Праге, который проводится ежегодно в центре города.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "term": "Novoměstská radnice",
+       "definition": "Новоместская ратуша — одна из важнейших готических построек Нового Места пражского, находится на углу Водичковой улицы и северного фасада Карловой площади в Праге 2.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "term": "Divadlo X10",
+       "definition": "Пражский театр современного сценического и живого искусства, расположенный в подвале бывшего Дома художественной промышленности.",
+       "target": {
+        "block": 6,
+        "paragraph": 1
+       }
+      }
+     ],
+     "checklist": {
+      "title": "Что учесть на фестивале",
+      "items": [
+       {
+        "text": "Приходите 18 или 19 декабря с 10:00 до 19:00 на Карлово намести к фонтану святого Йосефа.",
+        "target": {
+         "block": 1,
+         "paragraph": 1
+        }
+       },
+       {
+        "text": "Посмотрите выступления Kapela Encuentro, mariachi, Ganifim, танцы Raňori и тайцзи Taichi Praha.",
+        "target": {
+         "block": 2,
+         "paragraph": 1
+        }
+       },
+       {
+        "text": "Не пропустите чайную церемонию с длинноносым чайником.",
+        "target": {
+         "block": 2,
+         "paragraph": 1
+        }
+       },
+       {
+        "text": "Присмотрите подарки на ярмарке: свитера, шарфы из альпаки, пончо, ювелирные изделия, амулеты и алебрихе.",
+        "target": {
+         "block": 3,
+         "paragraph": 1
+        }
+       },
+       {
+        "text": "Попробуйте масала-чай или горячий шоколад из боливийских какао-бобов.",
+        "target": {
+         "block": 4,
+         "paragraph": 1
+        }
+       }
+      ]
+     },
+     "body_sha256": "bc773ab35619138bd26cbd2ada8d4dcc98a6439858244edb8124882b9fcccf3f"
+    },
+    "context": {
+     "v": 1,
+     "before": "",
+     "assessment": "",
+     "refs": [],
+     "links": [
+      {
+       "slug": "mestnye-brendy-vypustili-originalnye-podarki-k-prazdnikam",
+       "title": "Местные бренды выпустили оригинальные подарки к праздникам",
+       "desc": "Подборка рождественских подарков от чешских брендов: технологии, одежда, парфюмерия и декор с уникальными историями от местных производителей.",
+       "date": "5 декабря 2026, 02:08",
+       "img": "",
+       "block": 2,
+       "phrase": "необычные подарки"
+      }
+     ],
+     "also": [
+      {
+       "slug": "praga-10-otmetit-martinskie-prazdniki-14-noiabria",
+       "title": "Прага 10 отметит Мартинские праздники 14 ноября",
+       "desc": "Святой Мартин на Чешском намести в Праге 10: 14 ноября с 14:00 до 20:00 молодое вино, гусиные паштеты, цимбальная музыка и мастер-классы для детей.",
+       "date": "26 ноября 2026, 01:15",
+       "img": "https://img.24n.cz/p/2026/11/praga-10-otmetit-den-sviatogo-martina-vinom-i-folkom-d26afbe7ff4e1f2a.webp"
+      },
+      {
+       "slug": "festival-filmasia-pokazhet-v-prage-16-aziatskikh-filmov",
+       "title": "Фестиваль Filmasia покажет в Праге 16 азиатских фильмов",
+       "desc": "22-й фестиваль азиатского кино Filmasia пройдёт в Праге с 3 по 13 декабря 2026 года. В программе 16 фильмов и ретроспектива Вонга Кар-Вая.",
+       "date": "26 ноября 2026, 17:27",
+       "img": "https://img.24n.cz/p/2026/11/festival-filmasia-pokazhet-v-prage-16-aziatskikh-filmov-dfdde8e2e7fb5b5d.webp"
+      }
+     ]
+    }
+   },
+   "uk": {
+    "title": "Adventní EtnoFest пройде на Карловій площі 18 і 19 грудня",
+    "lede": "У п'ятницю та суботу, 18 і 19 грудня, біля фонтану святого Йосифа на Карловій площі відбудеться Adventní EtnoFest. Гостей чекають концерти латиноамериканської, мексиканської та єврейсько-балканської музики, чайна церемонія та етнічні сувеніри. Вхід вільний, програма працює з 10:00 до 19:00.",
+    "meta_description": "18 і 19 грудня біля Новомєстської ратуші в Празі пройде Adventní EtnoFest з концертами, чайною церемонією та продажем етнічних сувенірів. Вхід безкоштовний, з 10:00 до 19:00.",
+    "paras": [
+     "<p>Adventní EtnoFest відбудеться у п'ятницю 18 і суботу 19 грудня з 10:00 до 19:00 на Карловій площі біля фонтану святого Йосифа поблизу Novoměstská radnice. Фестиваль організовує Sabor Latino Praha під егідою Праги 2.</p>",
+     "<p>На сцені виступлять латиноамериканська Kapela Encuentro, мексиканський mariachi та єврейсько-балкансько-інтернаціональна група Ganifim. Циганський ансамбль Raňori покаже танці, а Taichi Praha - китайське бойове мистецтво тайцзі. Лекторка китайської мови та чайна майстриня Ді Теа Хер проведе чайну церемонію з довгоносим чайником.</p>",
+     "<p>На ярмарку можна купити незвичайні подарунки: теплі светри з натуральних матеріалів, шарфи з альпаки, традиційні пончо, ювелірні вироби ручної роботи, етнічні амулети та мексиканські різнобарвні фігурки алебріхе різних форм і розмірів. З їжі запропонують делікатеси з Монголії, В'єтнаму, Індії, Туреччини, Болівії, Чехії та інших країн.</p>",
+     "<p>Ті, хто захоче на якийсь час забути про глінтвейн, зможуть скуштувати східний масала-чай або ароматний гарячий шоколад з болівійських какао-бобів, а потім прогулятися святково освітленою Карловою площею.</p>",
+     "<p>Крім того, у неділю в голєшовицькому кінотеатрі Біо Око пройде Kino Brasil: три покази бразильських фільмів, включно з анімаційним для дітей і дорослих, документальним фільмом та повторним показом вступного фільму.</p>",
+     "<p>Міжнародний фестиваль авторського коміксу, ілюстрації та sel-publishing FRAME відзначить десятиліття 28 і 29 листопада в празькому театрі Divadlo X10. Цього року в центрі уваги творчість жінок-авторок коміксів та ілюстрацій. А з 26 листопада по 2 грудня в кінотеатрі Луцерна проходить XIV фестиваль сучасного італійського кіно: десять фільмів 2026 року, відібраних спільно з художнім керівником Охемом.</p>",
+     "<p>Також стартував фестиваль аматорських театрів, який робить наголос на зустрічах, обміні досвідом і радості від театрального мистецтва.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Коли і де пройде Adventní EtnoFest?",
+      "a": "18 і 19 грудня 2026 року з 10:00 до 19:00 на Карловій площі біля фонтану святого Йосифа поблизу Новомєстської ратуші в Празі."
+     },
+     {
+      "q": "Скільки коштує вхід?",
+      "a": "Вхід безкоштовний."
+     },
+     {
+      "q": "Що можна буде скуштувати на фестивалі?",
+      "a": "Страви з Монголії, В'єтнаму, Індії, Туреччини, Болівії та Чехії, а також болівійський гарячий шоколад і східний масала-чай."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Adventní EtnoFest відбудеться 18 і 19 грудня з 10:00 до 19:00 на Карлово намести біля фонтана святого Йосефа.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "На сцені виступлять латиноамериканська, мексиканська та єврейсько-балканська групи, а також пройдуть танці, тайцзі та чайна церемонія.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "На ярмарку продають светри, шарфи з альпаки, пончо, ювелірні вироби, амулети та фігурки алебрихе.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Замість глінтвейну можна спробувати масала-чай або гарячий шоколад із болівійських какао-бобів.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [
+      {
+       "term": "sel-publishing",
+       "definition": "Один із напрямів фестивалю FRAME поряд з авторським коміксом та ілюстрацією.",
+       "target": {
+        "block": 6,
+        "paragraph": 1
+       }
+      }
+     ],
+     "checklist": {
+      "title": "Що врахувати на фестивалі",
+      "items": [
+       {
+        "text": "Приходьте 18 або 19 грудня з 10:00 до 19:00 на Карлово намести до фонтана святого Йосефа.",
+        "target": {
+         "block": 1,
+         "paragraph": 1
+        }
+       },
+       {
+        "text": "Подивіться виступи Kapela Encuentro, mariachi, Ganifim, танці Raňori та тайцзі Taichi Praha.",
+        "target": {
+         "block": 2,
+         "paragraph": 1
+        }
+       },
+       {
+        "text": "Не пропустіть чайну церемонію з довгоносим чайником.",
+        "target": {
+         "block": 2,
+         "paragraph": 1
+        }
+       },
+       {
+        "text": "Придивіться до подарунків на ярмарку: светри, шарфи з альпаки, пончо, ювелірні вироби, амулети та алебрихе.",
+        "target": {
+         "block": 3,
+         "paragraph": 1
+        }
+       },
+       {
+        "text": "Спробуйте масала-чай або гарячий шоколад із болівійських какао-бобів.",
+        "target": {
+         "block": 4,
+         "paragraph": 1
+        }
+       }
+      ]
+     },
+     "body_sha256": "79b9704688fe66b250f7a25459191befb08add0455239bf1a55cd58b63c1280c"
+    },
+    "context": {
+     "v": 1,
+     "before": "",
+     "assessment": "",
+     "refs": [],
+     "links": [
+      {
+       "slug": "mestnye-brendy-vypustili-originalnye-podarki-k-prazdnikam",
+       "title": "Місцеві бренди випустили оригінальні подарунки до свят",
+       "desc": "Добірка різдвяних подарунків від чеських брендів: технології, одяг, парфумерія та декор з унікальними історіями від місцевих виробників.",
+       "date": "5 грудня 2026, 02:08",
+       "img": "",
+       "block": 2,
+       "phrase": "незвичайні подарунки"
+      }
+     ],
+     "also": [
+      {
+       "slug": "praga-10-otmetit-martinskie-prazdniki-14-noiabria",
+       "title": "Прага 10 відзначить Мартинські свята 14 листопада",
+       "desc": "Святий Мартин на Чеській площі в Празі 10: 14 листопада з 14:00 до 20:00 молоде вино, гусячі паштети, цимбальна музика та майстер-класи для дітей.",
+       "date": "26 листопада 2026, 01:15",
+       "img": "https://img.24n.cz/p/2026/11/praga-10-otmetit-den-sviatogo-martina-vinom-i-folkom-d26afbe7ff4e1f2a.webp"
+      },
+      {
+       "slug": "festival-filmasia-pokazhet-v-prage-16-aziatskikh-filmov",
+       "title": "Фестиваль Filmasia покаже у Празі 16 азійських фільмів",
+       "desc": "22-й фестиваль азійського кіно Filmasia пройде у Празі з 3 по 13 грудня 2026 року. У програмі 16 фільмів і ретроспектива Вонга Кара Вая.",
+       "date": "26 листопада 2026, 17:27",
+       "img": "https://img.24n.cz/p/2026/11/festival-filmasia-pokazhet-v-prage-16-aziatskikh-filmov-dfdde8e2e7fb5b5d.webp"
+      }
+     ]
+    }
+   },
+   "rank": 75.0
+  },
   {
    "id": "n10607",
    "ai_assisted": true,
@@ -15,8 +361,8 @@
    ],
    "published_at": "2026-12-18T11:00:41.582308+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "25 минут назад",
+    "uk": "25 хвилин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 11:00",
@@ -104,8 +450,8 @@
    ],
    "published_at": "2026-12-18T10:19:57.178603+01:00",
    "time": {
-    "ru": "40 минут назад",
-    "uk": "40 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "18 декабря 2026, 10:19",
@@ -371,8 +717,8 @@
    ],
    "published_at": "2026-12-18T10:19:57.178603+01:00",
    "time": {
-    "ru": "40 минут назад",
-    "uk": "40 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "18 декабря 2026, 10:19",
@@ -1545,8 +1891,8 @@
    ],
    "published_at": "2026-12-18T09:14:57.698824+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "18 декабря 2026, 09:14",
@@ -2941,7 +3287,7 @@
      ]
     }
    },
-   "rank": 89.449,
+   "rank": 88.888,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -3222,8 +3568,8 @@
    ],
    "published_at": "2026-12-18T06:02:38.004091+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 06:02",
@@ -3468,7 +3814,7 @@
      ]
     }
    },
-   "rank": 89.385,
+   "rank": 88.811,
    "thread": {
     "slug": "rozhdestvenskie-skazki-na-cheshskom-televidenii",
     "title": {
@@ -3768,7 +4114,7 @@
      ]
     }
    },
-   "rank": 107.998,
+   "rank": 107.299,
    "sources": [
     {
      "domain": "collector.com.tr",
@@ -4073,7 +4419,7 @@
      ]
     }
    },
-   "rank": 86.784,
+   "rank": 86.222,
    "image_url": "https://img.24n.cz/p/2026/12/piataia-chast-samozaniatykh-v-chekhii-rabotaet-menshe-radi-p-5abce4f6bde6ffd2.webp",
    "image_w": 1200,
    "image_h": 660
@@ -4285,7 +4631,7 @@
      ]
     }
    },
-   "rank": 100.283,
+   "rank": 99.635,
    "story": [
     {
      "slug": "lvi-pragi-vyshli-v-polufinal-kubka-posle-pobedy-nad-liberetsem",
@@ -4548,7 +4894,7 @@
      ]
     }
    },
-   "rank": 94.912,
+   "rank": 94.288,
    "sources": [
     {
      "domain": "denikzruc.cz",
@@ -4976,7 +5322,7 @@
      ]
     }
    },
-   "rank": 85.42
+   "rank": 84.859
   },
   {
    "id": "n10592",
@@ -5193,7 +5539,7 @@
      "body_sha256": "1eb7593758e87a0e5144bc055e70335959921c348367086dd1176dfdce5b7f19"
     }
    },
-   "rank": 75.302,
+   "rank": 74.803,
    "image_url": "https://img.24n.cz/p/2026/12/natsionalnyi-park-podyii-ustanovit-lovushki-na-enotov-polosk-64b2c2222c579a33.webp",
    "image_w": 984,
    "image_h": 553
@@ -5211,8 +5557,8 @@
    ],
    "published_at": "2026-12-18T03:23:56.530126+01:00",
    "time": {
-    "ru": "7 часов назад",
-    "uk": "7 годин тому"
+    "ru": "8 часов назад",
+    "uk": "8 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 03:23",
@@ -5466,7 +5812,7 @@
      ]
     }
    },
-   "rank": 101.738,
+   "rank": 101.058,
    "sources": [
     {
      "domain": "livesport.cz",
@@ -5660,7 +6006,7 @@
      "body_sha256": "09f264eba490466027ab3bb323a3b9413aa51124f2dcbf67a737dac3a3dda962"
     }
    },
-   "rank": 60.148
+   "rank": 59.743
   },
   {
    "id": "n10589",
@@ -5887,7 +6233,7 @@
      "also": []
     }
    },
-   "rank": 87.909,
+   "rank": 87.316,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -5927,8 +6273,8 @@
    ],
    "published_at": "2026-12-18T02:17:47.857381+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 02:17",
@@ -6378,7 +6724,7 @@
      ]
     }
    },
-   "rank": 82.571,
+   "rank": 82.009,
    "thread": {
     "slug": "novyi-shtamm-koronavirusa-pj-2-1-v-chekhii",
     "title": {
@@ -6426,8 +6772,8 @@
    ],
    "published_at": "2026-12-18T01:13:05.742176+01:00",
    "time": {
-    "ru": "9 часов назад",
-    "uk": "9 годин тому"
+    "ru": "10 часов назад",
+    "uk": "10 годин тому"
    },
    "date": {
     "ru": "18 декабря 2026, 01:13",
@@ -6655,7 +7001,7 @@
      "also": []
     }
    },
-   "rank": 102.814,
+   "rank": 102.103,
    "story": [
     {
      "slug": "iablonets-sygral-vnichiu-1-1-s-rigoi-v-lige-konferentsii",
@@ -6837,7 +7183,7 @@
      "body_sha256": "d0cf745e6117978edb0777c5d373e644d906cd851c26626e0c9b0f04232747a7"
     }
    },
-   "rank": 82.284,
+   "rank": 81.711,
    "sources": [
     {
      "domain": "prahalove.cz",
@@ -6881,8 +7227,8 @@
    ],
    "published_at": "2026-12-17T23:08:27.588795+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 23:08",
@@ -7057,7 +7403,7 @@
      "body_sha256": "2a436a2c38f5706292484ea944e826cf6ace109a6c25b806ae241e375cae7c69"
     }
    },
-   "rank": 67.134,
+   "rank": 66.654,
    "sources": [
     {
      "domain": "newsare.net",
@@ -7416,7 +7762,7 @@
      ]
     }
    },
-   "rank": 105.282,
+   "rank": 104.521,
    "thread": {
     "slug": "spornye-zakonoproekty-v-polzu-babisha",
     "title": {
@@ -7803,7 +8149,7 @@
      ]
     }
    },
-   "rank": 89.757,
+   "rank": 89.102,
    "thread": {
     "slug": "chekhiia-i-tsel-nato-po-raskhodam-na-oboronu",
     "title": {
@@ -8236,7 +8582,7 @@
      ]
     }
    },
-   "rank": 82.199,
+   "rank": 81.594,
    "thread": {
     "slug": "money-maker-2026-i-investitsii-v-anthropic",
     "title": {
@@ -8622,7 +8968,7 @@
      ]
     }
    },
-   "rank": 108.469,
+   "rank": 107.671,
    "thread": {
     "slug": "delo-o-podzhoge-zavoda-lpp-holding",
     "title": {
@@ -8711,8 +9057,8 @@
    ],
    "published_at": "2026-12-17T21:00:42.919738+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 21:00",
@@ -8754,7 +9100,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 70.654
+   "rank": 70.13
   },
   {
    "id": "n10579",
@@ -8891,7 +9237,7 @@
      "body_sha256": "191780155e2afdc563b069e04914b869d34fe3997a83f57d7cb7d0cb0296b8ec"
     }
    },
-   "rank": 88.199,
+   "rank": 87.545,
    "sources": [
     {
      "domain": "e15.cz",
@@ -9217,7 +9563,7 @@
      ]
     }
    },
-   "rank": 91.559,
+   "rank": 90.88,
    "thread": {
     "slug": "kritika-ministra-oborony-zuny",
     "title": {
@@ -9592,7 +9938,7 @@
      ]
     }
    },
-   "rank": 75.6,
+   "rank": 75.038,
    "story": [
     {
      "slug": "pravitelstvo-chekhii-utverdit-reformu-finansirovaniia-shkolnykh-assist",
@@ -9874,7 +10220,7 @@
      ]
     }
    },
-   "rank": 102.987,
+   "rank": 102.207,
    "story": [
     {
      "slug": "v-pravitelstve-chekhii-izmenenii-poka-ne-planiruiut",
@@ -9927,8 +10273,8 @@
    ],
    "published_at": "2026-12-17T19:16:52.990815+01:00",
    "time": {
-    "ru": "15 часов назад",
-    "uk": "15 годин тому"
+    "ru": "16 часов назад",
+    "uk": "16 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 19:16",
@@ -10087,7 +10433,7 @@
      "body_sha256": "29e8964c87105acc7064486f62ad65d97209019d25f5a25812b06e78afc3e7b5"
     }
    },
-   "rank": 79.164,
+   "rank": 78.559,
    "sources": [
     {
      "domain": "denik.cz",
@@ -10374,7 +10720,7 @@
      ]
     }
    },
-   "rank": 71.937,
+   "rank": 71.382,
    "sources": [
     {
      "domain": "metro.cz",
@@ -10452,7 +10798,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 66.061,
+   "rank": 65.55,
    "forecast": true
   },
   {
@@ -10468,8 +10814,8 @@
    ],
    "published_at": "2026-12-17T18:14:15.698780+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 18:14",
@@ -10594,7 +10940,7 @@
      ]
     }
    },
-   "rank": 44.057,
+   "rank": 43.714,
    "image_url": "https://img.24n.cz/p/2026/12/miasozavod-v-modletitsakh-gotovit-vinnuiu-kolbasu-po-retsept-c6c25181b02fbedc.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -10929,7 +11275,7 @@
      ]
     }
    },
-   "rank": 101.304,
+   "rank": 101.002,
    "thread": {
     "slug": "klempirzh-uvolniaet-rukovoditelei-uchrezhdenii-kultury",
     "title": {
@@ -11279,7 +11625,7 @@
      ]
     }
    },
-   "rank": 61.118,
+   "rank": 60.638,
    "thread": {
     "slug": "vybor-novogo-glavy-natsionalnoi-galerei-pragi",
     "title": {
@@ -11344,8 +11690,8 @@
    ],
    "published_at": "2026-12-17T17:10:57.244442+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 17:10",
@@ -11601,7 +11947,7 @@
      ]
     }
    },
-   "rank": 106.083,
+   "rank": 105.242,
    "sources": [
     {
      "domain": "ctk.cz",
@@ -11641,8 +11987,8 @@
    ],
    "published_at": "2026-12-17T16:08:28.030623+01:00",
    "time": {
-    "ru": "18 часов назад",
-    "uk": "18 годин тому"
+    "ru": "19 часов назад",
+    "uk": "19 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 16:08",
@@ -11791,7 +12137,7 @@
      "body_sha256": "81e48d95a96180bb218208808caec1f61f2f5b90c18327863e79eae74a369fb6"
     }
    },
-   "rank": 99.428,
+   "rank": 98.624,
    "sources": [
     {
      "domain": "m.echo24.cz",
@@ -11821,8 +12167,8 @@
    ],
    "published_at": "2026-12-17T16:08:28.030623+01:00",
    "time": {
-    "ru": "18 часов назад",
-    "uk": "18 годин тому"
+    "ru": "19 часов назад",
+    "uk": "19 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 16:08",
@@ -11985,7 +12331,7 @@
      "body_sha256": "0582dccf737083f3768c65b5dbc34cd3b702bccdc5ced50e07ad876c7ff4d18f"
     }
    },
-   "rank": 57.807,
+   "rank": 57.339,
    "image_url": "https://img.24n.cz/p/2026/12/ods-top-09-i-stan-sozdaiut-koalitsiiu-v-prage-9-4b7c07019b4d215d.webp",
    "image_w": 750,
    "image_h": 300
@@ -12003,8 +12349,8 @@
    ],
    "published_at": "2026-12-17T16:08:28.030623+01:00",
    "time": {
-    "ru": "18 часов назад",
-    "uk": "18 годин тому"
+    "ru": "19 часов назад",
+    "uk": "19 годин тому"
    },
    "date": {
     "ru": "17 декабря 2026, 16:08",
@@ -12227,7 +12573,7 @@
      ]
     }
    },
-   "rank": 99.428,
+   "rank": 98.624,
    "sources": [
     {
      "domain": "zpravy.aktualne.cz",
@@ -12509,7 +12855,7 @@
      ]
     }
    },
-   "rank": 79.988
+   "rank": 79.333
   },
   {
    "id": "n10564",
@@ -12745,7 +13091,7 @@
      ]
     }
    },
-   "rank": 49.516,
+   "rank": 49.111,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskaia-shliapnitsa-shkorpilova-stala-tretei-v-konkurse-p-801d973b657e6207.webp",
    "image_w": 1366,
    "image_h": 768
@@ -12991,7 +13337,7 @@
      ]
     }
    },
-   "rank": 63.746,
+   "rank": 63.216,
    "image_url": "https://img.24n.cz/p/2026/12/chekh-iansa-zanial-16-e-mesto-na-chempionate-mira-po-warhamm-fcb048d6bfde6538.webp",
    "video": {
     "kind": "iframe",
@@ -13014,8 +13360,8 @@
    ],
    "published_at": "2026-12-17T14:02:29.985376+01:00",
    "time": {
-    "ru": "20 часов назад",
-    "uk": "20 годин тому"
+    "ru": "21 час назад",
+    "uk": "21 годину тому"
    },
    "date": {
     "ru": "17 декабря 2026, 14:02",
@@ -13221,7 +13567,7 @@
      ]
     }
    },
-   "rank": 70.341
+   "rank": 69.749
   },
   {
    "id": "n10561",
@@ -13425,7 +13771,7 @@
      "also": []
     }
    },
-   "rank": 73.274,
+   "rank": 72.651,
    "image_url": "https://img.24n.cz/p/2026/12/kazhdyi-sedmoi-deviatiklassnik-v-chekhii-uzhe-imel-seks-565eecaf9279dd5a.webp",
    "image_w": 630,
    "image_h": 350
@@ -13738,7 +14084,7 @@
      ]
     }
    },
-   "rank": 81.15,
+   "rank": 80.451,
    "thread": {
     "slug": "ogranicheniia-na-alkogol-i-zapret-kratoma",
     "title": {
@@ -14110,7 +14456,7 @@
      ]
     }
    },
-   "rank": 54.341
+   "rank": 53.874
   },
   {
    "id": "n10558",
@@ -14125,8 +14471,8 @@
    ],
    "published_at": "2026-12-17T12:25:19.294722+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "17 декабря 2026, 12:25",
@@ -14358,7 +14704,7 @@
      ]
     }
    },
-   "rank": 75.289,
+   "rank": 74.634,
    "sources": [
     {
      "domain": "magazin.aktualne.cz",
@@ -14423,8 +14769,8 @@
    ],
    "published_at": "2026-12-17T12:25:19.294722+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "17 декабря 2026, 12:25",
@@ -14629,7 +14975,7 @@
      ]
     }
    },
-   "rank": 73.138,
+   "rank": 72.502,
    "sources": [
     {
      "domain": "wn24.cz",
@@ -14653,8 +14999,8 @@
    ],
    "published_at": "2026-12-17T12:01:26.676543+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "17 декабря 2026, 12:01",
@@ -14728,7 +15074,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 62.594
+   "rank": 62.045
   },
   {
    "id": "n10555",
@@ -14897,7 +15243,7 @@
      "body_sha256": "854a307c4990c2bda5f94dabf42556b637416e1ec6ffa42e28395e17485a1cc7"
     }
    },
-   "rank": 74.44,
+   "rank": 73.785,
    "image_url": "https://img.24n.cz/p/2026/12/nutritsiolog-iakeshova-rasskazala-kak-pitatsia-v-nochnuiu-sm-764508a4a1c8f1c7.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/nutritsiolog-iakeshova-rasskazala-kak-pitatsia-v-nochnuiu-sm-c2ec627c5e7a55f9.webp"
@@ -15253,7 +15599,7 @@
      ]
     }
    },
-   "rank": 79.403,
+   "rank": 78.704,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -15348,8 +15694,8 @@
    ],
    "published_at": "2026-12-17T11:23:22.027047+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "17 декабря 2026, 11:23",
@@ -15603,7 +15949,7 @@
      ]
     }
    },
-   "rank": 52.659,
+   "rank": 52.192,
    "image_url": "https://img.24n.cz/p/2026/12/digital-broadcasting-narastit-antenny-na-prazhskoi-city-towe-56dd2c3d1fdaf704.webp",
    "image_w": 670,
    "image_h": 377
@@ -15622,8 +15968,8 @@
    ],
    "published_at": "2026-12-17T11:23:22.027047+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "17 декабря 2026, 11:23",
@@ -16013,7 +16359,7 @@
      ]
     }
    },
-   "rank": 70.212,
+   "rank": 69.589,
    "thread": {
     "slug": "izmeneniia-v-sisteme-posobii-po-bezrabotitse-v-chekhii",
     "title": {
@@ -16099,8 +16445,8 @@
    ],
    "published_at": "2026-12-17T11:23:22.027047+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "17 декабря 2026, 11:23",
@@ -16453,7 +16799,7 @@
      ]
     }
    },
-   "rank": 59.681,
+   "rank": 59.151,
    "thread": {
     "slug": "novye-raspisaniia-i-izmeneniia-na-zheleznoi-doroge",
     "title": {
@@ -16557,8 +16903,8 @@
    ],
    "published_at": "2026-12-17T11:23:22.027047+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "17 декабря 2026, 11:23",
@@ -16724,7 +17070,7 @@
      "body_sha256": "8397227f525f049ea4431acc367b99c9f4f7e0941ab851ad7e43304c15570ed6"
     }
    },
-   "rank": 59.681,
+   "rank": 59.151,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-zaderzhala-muzhchinu-porezavshego-nozhom-dvukh-dru-00c4b312c575bb13.webp",
    "image_w": 1200,
    "image_h": 798
@@ -16743,8 +17089,8 @@
    ],
    "published_at": "2026-12-17T11:23:22.027047+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "17 декабря 2026, 11:23",
@@ -16942,7 +17288,7 @@
      ]
     }
    },
-   "rank": 71.617,
+   "rank": 70.981,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -17211,7 +17557,7 @@
      ]
     }
    },
-   "rank": 81.069,
+   "rank": 80.327,
    "thread": {
     "slug": "novye-raspisaniia-i-izmeneniia-na-zheleznoi-doroge",
     "title": {
@@ -17487,7 +17833,7 @@
      "body_sha256": "b6ed5b53e57471db9586fc124eac0300fa1334a3edda8eecc51ee2abb1d9c136"
     }
    },
-   "rank": 71.531,
+   "rank": 70.877,
    "image_url": "https://img.24n.cz/p/2026/12/sud-v-esenike-perekvalifitsiroval-delo-na-pokushenie-na-ubii-94130af47feb3aa6.webp",
    "image_w": 1200,
    "image_h": 675
@@ -17875,7 +18221,7 @@
      ]
     }
    },
-   "rank": 77.663,
+   "rank": 76.952,
    "story": [
     {
      "slug": "28-oktiabria-2026-kakie-magaziny-v-chekhii-budut-zakryty-na-gosudarstv",
@@ -18145,7 +18491,7 @@
      ]
     }
    },
-   "rank": 76.3,
+   "rank": 75.602,
    "sources": [
     {
      "domain": "praha.eu",
@@ -18366,7 +18712,7 @@
      ]
     }
    },
-   "rank": 52.664,
+   "rank": 52.165,
    "image_url": "https://img.24n.cz/p/2026/12/bolee-60-tysiach-detei-v-chekhii-stolknulis-s-zhilishchnoi-n-9f7a93805b527779.webp",
    "image_w": 620,
    "image_h": 349
@@ -18668,7 +19014,7 @@
      ]
     }
    },
-   "rank": 69.121
+   "rank": 68.466
   },
   {
    "id": "n10542",
@@ -19074,7 +19420,7 @@
      ]
     }
    },
-   "rank": 87.867,
+   "rank": 87.025,
    "thread": {
     "slug": "rost-stan-v-oprosakh-kantar",
     "title": {
@@ -19447,7 +19793,7 @@
      ]
     }
    },
-   "rank": 57.86,
+   "rank": 57.299,
    "image_url": "https://img.24n.cz/p/2026/12/arkhitektor-ianout-pokazhet-v-knige-luchshie-proekty-i-liapy-f8f8f5458d32289d.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -19666,7 +20012,7 @@
      ]
     }
    },
-   "rank": 34.962,
+   "rank": 34.619,
    "image_url": "https://img.24n.cz/p/2026/12/zhurnal-the-hollywood-reporter-raskritikoval-avengers-doomsd-7465ddce11ac4ba4.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/zhurnal-the-hollywood-reporter-raskritikoval-avengers-doomsd-57800d4ee2751e1b.webp",
@@ -19958,7 +20304,7 @@
      ]
     }
    },
-   "rank": 57.211,
+   "rank": 56.649,
    "story": [
     {
      "slug": "chekh-rene-bystron-prodal-ai-startap-deltagen-v-ssha-za-100-mln-kron",
@@ -20228,7 +20574,7 @@
      "body_sha256": "4335067ea7311b77fcbc94580bfec81efcdfd6b9abcac377ba7ab9039d76acef"
     }
    },
-   "rank": 46.526,
+   "rank": 46.059,
    "image_url": "https://img.24n.cz/p/2026/12/sovetnik-babisha-po-romam-zakhvatil-zaborom-zemliu-pardubits-5fa850d740c818c1.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/sovetnik-babisha-po-romam-zakhvatil-zaborom-zemliu-pardubits-adf234aba0e0653f.webp"
@@ -20572,7 +20918,7 @@
      ]
     }
    },
-   "rank": 67.618,
+   "rank": 66.938,
    "sources": [
     {
      "domain": "fakturaonline.cz",
@@ -20812,7 +21158,7 @@
      ]
     }
    },
-   "rank": 55.164,
+   "rank": 54.603,
    "story": [
     {
      "slug": "nku-v-ikem-nashli-narusheniia-na-sotni-millionov-kron-pri-zakupkakh",
@@ -21119,7 +21465,7 @@
      ]
     }
    },
-   "rank": 67.423,
+   "rank": 66.737,
    "image_url": "https://img.24n.cz/p/2026/12/semia-adama-vychity-trebuet-ot-bolnitsy-v-pardubitse-49-8-ml-556d66f18304c8c1.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/semia-adama-vychity-trebuet-ot-bolnitsy-v-pardubitse-49-8-ml-fabcfdb272c4620d.webp"
@@ -21360,7 +21706,7 @@
      ]
     }
    },
-   "rank": 51.404,
+   "rank": 50.874,
    "image_url": "https://img.24n.cz/p/2026/12/v-bratislave-postroiat-207-metrovyi-neboskreb-one-eurovea-6f500080f874ac9f.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -21644,7 +21990,7 @@
      ]
     }
    },
-   "rank": 54.428,
+   "rank": 53.867,
    "image_url": "https://img.24n.cz/p/2026/12/cheshskie-semi-potratiat-na-rozhdestvenskoe-pechene-1157-kro-7dfeef08f9e8191a.webp",
    "image_w": 1366,
    "image_h": 768
@@ -21886,7 +22232,7 @@
      ]
     }
    },
-   "rank": 54.503,
+   "rank": 53.911,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -22199,7 +22545,7 @@
      ]
     }
    },
-   "rank": 68.846,
+   "rank": 68.098,
    "sources": [
     {
      "domain": "ct24.ceskatelevize.cz",
@@ -22530,7 +22876,7 @@
      ]
     }
    },
-   "rank": 53.683,
+   "rank": 53.09,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -22742,7 +23088,7 @@
      "body_sha256": "5babfc682fd941b1bf46d8f3fed1b855133fd503257a0c93856c0aa624c0f88f"
     }
    },
-   "rank": 67.245,
+   "rank": 66.502,
    "sources": [
     {
      "domain": "mf.gov.cz",
@@ -23090,7 +23436,7 @@
      ]
     }
    },
-   "rank": 64.068,
+   "rank": 63.351,
    "thread": {
     "slug": "kontserty-pamiati-zuzany-navarovoi",
     "title": {
@@ -23414,7 +23760,7 @@
      ]
     }
    },
-   "rank": 72.425,
+   "rank": 71.615,
    "story": [
     {
      "slug": "glava-etsb-christine-lagardeova-mozhet-pokinut-post-v-noiabre",
@@ -23730,7 +24076,7 @@
      ]
     }
    },
-   "rank": 65.915,
+   "rank": 65.167,
    "thread": {
     "slug": "izmeneniia-pensionnykh-pravil-v-chekhii",
     "title": {
@@ -24083,7 +24429,7 @@
      ]
     }
    },
-   "rank": 30.211
+   "rank": 29.868
   },
   {
    "id": "n10524",
@@ -24457,7 +24803,7 @@
      ]
     }
    },
-   "rank": 64.267,
+   "rank": 63.537,
    "thread": {
     "slug": "stavki-cheshskogo-natsionalnogo-banka",
     "title": {
@@ -24910,7 +25256,7 @@
      ]
     }
    },
-   "rank": 46.043,
+   "rank": 45.513,
    "video": {
     "kind": "iframe",
     "url": "https://www.youtube-nocookie.com/embed/_0D5lXDjNpw"
@@ -25275,7 +25621,7 @@
      ]
     }
    },
-   "rank": 46.043,
+   "rank": 45.513,
    "story": [
     {
      "slug": "novyi-investitsionnyi-fond-pomozhet-chekham-podgotovitsia-k-starosti",
@@ -25498,7 +25844,7 @@
      "body_sha256": "5e0bfd82bd0fe92751bcc7c112fbb5cb8948bb44ddd726b5c7c599361f3ef8d5"
     }
    },
-   "rank": 48.751,
+   "rank": 48.19,
    "image_url": "https://img.24n.cz/p/2026/12/entuziast-zamenil-proshivku-telstra-5g-modem-2-na-openwrt-25-60d86f5776c9471e.webp",
    "image_w": 670,
    "image_h": 377
@@ -25713,7 +26059,7 @@
      ]
     }
    },
-   "rank": 52.033,
+   "rank": 51.416,
    "story": [
     {
      "slug": "cheshskaia-politsiia-smozhet-zakryvat-magaziny-iz-za-opasnykh-tovarov",
@@ -26046,7 +26392,7 @@
      ]
     }
    },
-   "rank": 61.654,
+   "rank": 60.912,
    "thread": {
     "slug": "chekhiia-i-tsel-nato-po-raskhodam-na-oboronu",
     "title": {
@@ -26344,7 +26690,7 @@
      ]
     }
    },
-   "rank": 49.22,
+   "rank": 48.627,
    "image_url": "https://img.24n.cz/p/2026/10/v-zabrzhege-muzhchina-ugrozhal-sotrudnitse-urad-prace-topori-c873dd1cd5a1811a.webp",
    "image_w": 1200,
    "image_h": 798
@@ -26590,7 +26936,7 @@
      ]
     }
    },
-   "rank": 28.496,
+   "rank": 28.153,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskie-lvitsy-proigrali-miunsteru-1-3-v-1-8-kubka-vyzova-a50fd08dc595116a.webp",
    "image_w": 1366,
    "image_h": 768
@@ -26936,7 +27282,7 @@
      ]
     }
    },
-   "rank": 54.769,
+   "rank": 54.089,
    "sources": [
     {
      "domain": "breclavsky.denik.cz",
@@ -27184,7 +27530,7 @@
      ]
     }
    },
-   "rank": 54.769,
+   "rank": 54.089,
    "sources": [
     {
      "domain": "kladensky.denik.cz",
@@ -27420,7 +27766,7 @@
      ]
     }
    },
-   "rank": 49.076,
+   "rank": 48.459,
    "story": [
     {
      "slug": "cheshskie-voennye-poproshchalis-s-legendarnym-l-39c-albatros-samolet-u",
@@ -27550,7 +27896,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 41.536
+   "rank": 41.012
   },
   {
    "id": "n10512",
@@ -27740,7 +28086,7 @@
      ]
     }
    },
-   "rank": 53.71,
+   "rank": 53.024,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -28181,7 +28527,7 @@
      ]
     }
    },
-   "rank": 62.987,
+   "rank": 62.183,
    "thread": {
     "slug": "spory-o-naloge-na-neftepererabotku-v-chekhii",
     "title": {
@@ -28528,7 +28874,7 @@
      ]
     }
    },
-   "rank": 53.222,
+   "rank": 52.542,
    "story": [
     {
      "slug": "zdenek-grzhib-sokhranil-post-v-dpp-i-vyzval-spory-o-sovmeshchenii-dolz",
@@ -28980,7 +29326,7 @@
      ]
     }
    },
-   "rank": 56.092,
+   "rank": 55.363,
    "thread": {
     "slug": "izmeneniia-pensionnykh-pravil-v-chekhii",
     "title": {
@@ -29238,7 +29584,7 @@
      "body_sha256": "0ec5315e7066f26fcd2576d119195a9ac120ba78a2cc7b2ad45bace11746938c"
     }
    },
-   "rank": 50.643,
+   "rank": 49.963,
    "sources": [
     {
      "domain": "archiv.hn.cz",
@@ -29316,7 +29662,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 37.627,
+   "rank": 37.115,
    "forecast": true
   },
   {
@@ -29540,7 +29886,7 @@
      ]
     }
    },
-   "rank": 57.098,
+   "rank": 56.319,
    "sources": [
     {
      "domain": "cd.cz",
@@ -29812,7 +30158,7 @@
      ]
     }
    },
-   "rank": 54.961,
+   "rank": 54.2,
    "thread": {
     "slug": "besplatnyi-veloprokat-dlia-litacka",
     "title": {
@@ -30071,7 +30417,7 @@
      ]
     }
    },
-   "rank": 48.655,
+   "rank": 47.956,
    "sources": [
     {
      "domain": "pvk.cz",
@@ -30427,7 +30773,7 @@
      ]
     }
    },
-   "rank": 42.138,
+   "rank": 41.533,
    "sources": [
     {
      "domain": "chip.cz",
@@ -30834,7 +31180,7 @@
      ]
     }
    },
-   "rank": 27.228,
+   "rank": 26.823,
    "thread": {
     "slug": "zabastovka-sotrudnikov-ct-i-cro",
     "title": {
@@ -31236,7 +31582,7 @@
      ]
     }
    },
-   "rank": 41.89,
+   "rank": 41.266,
    "image_url": "https://img.24n.cz/p/2026/12/na-chertevke-21-dekabria-pokazhut-bibleiskii-spektakl-s-lodo-c71532e2db504a5e.webp",
    "image_w": 750,
    "image_h": 300
@@ -31513,7 +31859,7 @@
      ]
     }
    },
-   "rank": 45.244,
+   "rank": 44.558,
    "sources": [
     {
      "domain": "szpi.gov.cz",
@@ -31780,7 +32126,7 @@
      ]
     }
    },
-   "rank": 32.499,
+   "rank": 31.988,
    "sources": [
     {
      "domain": "spotrebitelov.cz",
@@ -32018,7 +32364,7 @@
      ]
     }
    },
-   "rank": 34.481,
+   "rank": 33.938,
    "sources": [
     {
      "domain": "hottub.news",
@@ -32253,7 +32599,7 @@
      "body_sha256": "2ce6a043bebdd07a3d90ee6e3e2ad9af4906063ec26c1602060772a1599fc0ca"
     }
    },
-   "rank": 44.389,
+   "rank": 43.691,
    "sources": [
     {
      "domain": "www2.mediaguru.cz",
@@ -32440,7 +32786,7 @@
      ]
     }
    },
-   "rank": 36.137,
+   "rank": 35.545,
    "image_url": "https://img.24n.cz/p/2026/12/praga-s-1-ianvaria-razreshit-studentam-podtverzhdat-lgotu-on-59b4c53f261ef1f1.webp",
    "images": [
     "https://www.nasepraha.cz/wp-content/uploads/2026/12/Studenti-u-tramvaje-22-v-Praze-820x590.jpg"
@@ -32700,7 +33046,7 @@
      "also": []
     }
    },
-   "rank": 47.549,
+   "rank": 46.77,
    "story": [
     {
      "slug": "sud-v-prage-vynes-prigovor-za-napadenie-na-bezdomnogo-iz-sotssetei",
@@ -32931,7 +33277,7 @@
      "body_sha256": "295a2f4be91e96d4b241b2264e6178d43ebb00ae263dd7b9ceb8a0ec3366329c"
     }
    },
-   "rank": 45.647,
+   "rank": 44.899,
    "image_url": "https://img.24n.cz/p/2026/12/sud-chekhii-priznal-arendu-bessrochnoi-iz-za-korotkikh-dogov-06c57fdee5ced220.webp",
    "image_w": 1200,
    "image_h": 674
@@ -33128,7 +33474,7 @@
      "body_sha256": "953a19425917adb868be32a4cac062a6334a5c197515fbe8287b3d7d076316e6"
     }
    },
-   "rank": 23.292,
+   "rank": 22.902,
    "image_url": "https://img.24n.cz/p/2026/10/cesky-mejdan-2025-o2-arena-predlozhit-tri-zhivykh-kontserta-512a4984304fda79.webp",
    "image_w": 630,
    "image_h": 354
@@ -33461,7 +33807,7 @@
      ]
     }
    },
-   "rank": 42.555,
+   "rank": 41.825,
    "thread": {
     "slug": "rost-tsen-na-gaz-v-evrope",
     "title": {
@@ -33775,7 +34121,7 @@
      ]
     }
    },
-   "rank": 53.429,
+   "rank": 53.227,
    "image_url": "https://img.24n.cz/p/2026/12/szpi-nashla-poddelnyi-med-v-action-i-dzhem-s-sorbitom-v-norm-003878760db6ecd3.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/szpi-nashla-poddelnyi-med-v-action-i-dzhem-s-sorbitom-v-norm-23d4397f7b487ae5.webp",
@@ -34006,7 +34352,7 @@
      "body_sha256": "b77405f1e2051a0ff577e48d1643de689c59090061bab42dded3e7abc86c145d"
     }
    },
-   "rank": 36.422,
+   "rank": 35.786,
    "sources": [
     {
      "domain": "prazskypatriot.cz",
@@ -34279,7 +34625,7 @@
      ]
     }
    },
-   "rank": 35.708,
+   "rank": 35.084,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -36143,7 +36489,7 @@
      ]
     }
    },
-   "rank": 93.259,
+   "rank": 92.902,
    "story": [
     {
      "slug": "miniust-chekhii-uprostit-vzyskanie-ushcherba-s-sudei-i-prokurorov",
@@ -42381,7 +42727,7 @@
      ]
     }
    },
-   "rank": 48.137,
+   "rank": 47.93,
    "sources": [
     {
      "domain": "zastarouprahu.cz",
@@ -43369,7 +43715,7 @@
      ]
     }
    },
-   "rank": 65.053
+   "rank": 64.765
   },
   {
    "id": "n10455",
@@ -48670,7 +49016,7 @@
      ]
     }
    },
-   "rank": 55.171,
+   "rank": 54.912,
    "thread": {
     "slug": "reforma-stroitelnogo-zakona-v-chekhii",
     "title": {
@@ -49903,8 +50249,8 @@
    ],
    "published_at": "2026-12-15T11:01:07.858758+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "15 декабря 2026, 11:01",
@@ -81954,161 +82300,6 @@
    "image_url": "https://img.24n.cz/p/2026/12/trassu-i-35-otkryli-posle-dtp-u-studenoi-louchki-e105b21a8e16e46e.webp",
    "image_w": 1173,
    "image_h": 660
-  },
-  {
-   "id": "n10303",
-   "ai_assisted": true,
-   "slug": "raiony-pragi-naznachili-dekabrskie-zasedaniia-sovetov-i-biudzhety",
-   "source": "prazskypatriot.cz",
-   "original_url": "https://www.prazskypatriot.cz/zastupitelstvo-mc-praha-10-zasedne-v-prosinci/",
-   "top": false,
-   "tags": [
-    "praha"
-   ],
-   "published_at": "2026-12-12T15:30:26.718933+01:00",
-   "time": {
-    "ru": "5 дней назад",
-    "uk": "5 днів тому"
-   },
-   "date": {
-    "ru": "12 декабря 2026, 15:30",
-    "uk": "12 грудня 2026, 15:30"
-   },
-   "ru": {
-    "title": "Районы Праги назначили декабрьские заседания советов и бюджеты",
-    "lede": "В декабре в нескольких районах чешской столицы проходят заседания местных советов, где депутаты обсуждают важные вопросы развития города.",
-    "meta_description": "Расписание декабрьских заседаний районных советов в Праге. Узнайте, когда пройдут встречи депутатов в Праге 5, 9, 10 и 18.",
-    "paras": [
-     "<p>Декабрь загрузил работой местное самоуправление в чешской столице. Несколько районов назначили встречи депутатов на середину и вторую половину месяца.</p>",
-     "<h3>Расписание заседаний в районах Праги</h3>",
-     "<p>В понедельник 14 декабря в районной администрации на улице Бехиньски в районе Летнянами прошло заседание совета Праги 18, которое созвал староста Зденек Кучера от движения ANO. На следующий день, 15 декабря, состоялась встреча депутатов Праги 9 в новом здании районной администрации на улице Соколовска. Это заседание назначил староста Томаш Портлик, представляющий партию ODS.</p>",
-     "<p>В среду 16 декабря состоялось третье заседание совета Праги 10 в текущем избирательном периоде. Встреча проходила в здании администрации на улице Виноградска. Обсуждение вопросов началось в зале на шестом этаже, а вопросы от местных жителей депутаты принимали во второй половине дня.</p>",
-     "<p>Второе заседание совета Праги 5 назначено на вторник 22 декабря. Встреча пройдет в здании администрации на улице Штефаникова, а трансляция будет доступна в интернете на видеоканале районной администрации.</p>",
-     "<h3>Финансовые планы и дотации</h3>",
-     "<p>Помимо работы советов, власти районов занимаются бюджетом и поддержкой проектов на следующий год. Район Праги 4 уже утвердил новые программы финансовой поддержки на 2027 год, на которые выделено 31,45 миллиона крон. Эта сумма превышает показатели прошлых периодов.</p>",
-     "<p>Прием заявок начнется в январе. Весной депутаты примут окончательное решение по деньгам.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Когда проходит заседание совета в Праге 10?",
-      "a": "Встреча депутатов состоялась в среду 16 декабря в здании районной администрации на улице Виноградска."
-     },
-     {
-      "q": "Где пройдет заседание совета в Праге 5?",
-      "a": "Встреча состоится во вторник 22 декабря в зале заседаний на улице Штефаникова."
-     }
-    ],
-    "impact": "Жители Праги могут лично посетить заседания районных советов или наблюдать за их ходом через интернет, а также задать вопросы депутатам во время отведенных часов для обращений граждан.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "14 декабря прошло заседание совета Праги 18, которое созвал староста Зденек Кучера.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Совет Праги 10 провел свое третье заседание 16 декабря в здании администрации на улице Виноградска.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Второе заседание совета Праги 5 назначено на 22 декабря с трансляцией на видеоканале администрации.",
-       "target": {
-        "block": 5,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Район Праги 4 выделил 31,45 миллиона крон на программы финансовой поддержки на 2027 год.",
-       "target": {
-        "block": 7,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [
-      {
-       "term": "Томаш Портлик",
-       "definition": "Староста Праги 9 и представитель партии ODS.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      }
-     ],
-     "checklist": null,
-     "body_sha256": "c8fe1ba68e992ef8cb22b8d6be330252bee108e321ab63d8295a048bd8b69bda"
-    }
-   },
-   "uk": {
-    "title": "Райони Праги призначили грудневі засідання рад і бюджети",
-    "lede": "У грудні в кількох районах чеської столиці проходять засідання місцевих рад, де депутати обговорюють важливі питання розвитку міста.",
-    "meta_description": "Розклад грудневих засідань районних рад у Празі. Дізнайтеся, коли пройдуть зустрічі депутатів у Празі 5, 9, 10 та 18.",
-    "paras": [
-     "<p>Грудень загрузив роботою місцеве самоврядування в чеській столиці. Кілька районів призначили зустрічі депутатів на середину та другу половину місяця.</p>",
-     "<h3>Розклад засідань у районах Праги</h3>",
-     "<p>У понеділок 14 грудня в районній адміністрації на вулиці Бехиньскі в районі Летняни відбулося засідання ради Праги 18, яке скликав староста Зденек Кучера від руху ANO. Наступного дня, 15 грудня, відбулася зустріч депутатів Праги 9 у новому будинку районної адміністрації на вулиці Соколовска. Це засідання призначив староста Томаш Портлік, що представляє партію ODS.</p>",
-     "<p>У середу 16 грудня відбулося третє засідання ради Праги 10 у поточному виборчому періоді. Зустріч проходила в будівлі адміністрації на вулиці Виноградска. Обговорення питань розпочалося в залі на шостому поверсі, а питання від місцевих жителів депутати приймали у другій половині дня.</p>",
-     "<p>Друге засідання ради Праги 5 призначено на вівторок 22 грудня. Зустріч відбудеться в будівлі адміністрації на вулиці Штефаникова, а трансляція буде доступна в інтернеті на відеоканалі районної адміністрації.</p>",
-     "<h3>Фінансові плани та дотації</h3>",
-     "<p>Окрім роботи рад, влади районів займаються бюджетом і підтримкою проектів на наступний рік. Район Праги 4 вже затвердив нові програми фінансової підтримки на 2027 рік, на які виділено 31,45 мільйона крон. Ця сума перевищує показники минулих періодів.</p>",
-     "<p>Прийом заявок розпочнеться в січні. Весною депутати приймуть остаточне рішення щодо грошей.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Коли проходить засідання ради в Празі 10?",
-      "a": "Зустріч депутатів відбулася в середу 16 грудня в будівлі районної адміністрації на вулиці Виноградска."
-     },
-     {
-      "q": "Де пройде засідання ради в Празі 5?",
-      "a": "Зустріч відбудеться у вівторок 22 грудня в залі засідань на вулиці Штефаникова."
-     }
-    ],
-    "impact": "Жители Праги могут лично посетить заседания районных советов или наблюдать за их ходом через интернет, а также задать вопросы депутатам во время отведенных часов для обращений граждан.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Район Праги 4 затвердив нові програми фінансової підтримки на 2027 рік із виділенням 31,45 мільйона крон.",
-       "target": {
-        "block": 7,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [],
-     "checklist": null,
-     "body_sha256": "546cb4b4f09e3da8821b10418b53a6a1c54c7f23d53bd2a4aa575a7b7d815b9c"
-    }
-   },
-   "rank": 39.2,
-   "sources": [
-    {
-     "domain": "praha5.cz",
-     "official": false,
-     "url": "https://praha5.cz/pozvanka-na-jednani-zastupitelstva",
-     "title": "Pozvánka na jednání zastupitelstva - MČ Praha 5"
-    },
-    {
-     "domain": "ceskenoviny.cz",
-     "official": false,
-     "url": "https://ceskenoviny.cz/zpravy/prazsti-zastupitele-projednaji-rozpocet-mesta-na-pristi-rok/2913375",
-     "title": "Pražští zastupitelé projednají rozpočet města na příští rok | ČeskéNoviny.cz"
-    },
-    {
-     "domain": "irozhlas.cz",
-     "official": false,
-     "url": "https://irozhlas.cz/zpravy-domov/pristi-rok-planuje-praha-utratit-pres-142-miliard-cast-penez-pujde-i-na-pripravu_2612110513_jos",
-     "title": "Příští rok plánuje Praha utratit přes 142 miliard. Část peněz půjde i na přípravu městského okruhu | iROZHLAS - spolehlivé zprávy"
-    }
-   ],
-   "show_sources": true,
-   "corroboration": 1
   }
  ],
  "stories": [
