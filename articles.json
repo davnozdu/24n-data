@@ -1,23 +1,187 @@
 {
- "updated_at": "2026-12-22T18:13:14+00:00",
+ "updated_at": "2026-12-22T18:45:25+00:00",
  "count": 300,
  "generated_by": "autopost",
  "articles": [
+  {
+   "id": "n10828",
+   "ai_assisted": true,
+   "slug": "zamok-sovinets-zakryli-iz-za-obrusheniia-krepostnoi-steny",
+   "source": "novinky.cz",
+   "original_url": "https://www.novinky.cz/clanek/domaci-zpravy-moravskoslezsky-kraj-na-hrade-sovinci-se-zritila-zed-pamatku-uzavreli-40615218",
+   "top": true,
+   "tags": [
+    "cesko",
+    "dosug"
+   ],
+   "published_at": "2026-12-22T19:45:24.209392+01:00",
+   "time": {
+    "ru": "только что",
+    "uk": "щойно"
+   },
+   "date": {
+    "ru": "22 декабря 2026, 19:45",
+    "uk": "22 грудня 2026, 19:45"
+   },
+   "ru": {
+    "title": "Замок Совинец закрыли из-за обрушения крепостной стены",
+    "lede": "Смотритель замка Михал Коутны сообщил, что из-за обрушения части крепостной стены у входа замок закрыт до особого распоряжения, а рождественские мероприятия отменены.",
+    "meta_description": "На замке Совинец в Чехии обрушилась часть крепостной стены. Замок закрыт до особого распоряжения, отменены «Рождество на Совинце» и новогодняя прогулка. Ожидается заключение эксперта.",
+    "paras": [
+     "<p>На замке Совинеце в Чехии обрушилась часть крепостной стены, и памятник закрыли для посетителей. Смотритель замка Михал Коутный написал об этом на странице в Facebook: ради безопасности вход на территорию закрыт до особого распоряжения, а все запланированные мероприятия отменены.</p>",
+     "<p>Стена рухнула у самого входа в замок, рядом с местом, где обычно фотографируются туристы. К счастью, инцидент произошел в воскресенье утром, вне туристического сезона, поэтому никто не пострадал. Как рассказал кастелян, он обнаружил обрушенную стену в воскресенье утром.</p>",
+     "<p>«Очень жаль, что именно в предрождественское время мы должны сообщить эту неприятную новость. Из-за обрушения части крепостной стены мы вынуждены закрыть замок Совинец до особого распоряжения и отменить запланированные акции», написал Михал Коутный.</p>",
+     "<blockquote>«Нам жаль, что во время рождественских праздников мы не встретимся с вами на Совинеце, но мы верим, что вы поймёте эту чрезвычайную ситуацию. О дальнейшем развитии будем информировать», добавил он.</blockquote>",
+     "<p>Кастелян также призвал посетителей не заходить на территорию перед Совинецем на время закрытия.</p>",
+     "<p>Срок закрытия пока неизвестен. Сначала нужно обеспечить безопасность вокруг обрушенной стены и договориться о её ремонте. Как сообщила пресс-секретарь Музея в Брунтале Павлина Конечна, под управлением которого находится замок Совинец, сейчас ожидается заключение эксперта-строителя.</p>",
+     "<p>Из-за этой аварии отменили «Рождество на Совинеце», которое должно было пройти с 26 по 30 декабря, а также «Новогоднюю прогулку» 2 января.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Почему закрыли замок Совинец?",
+      "a": "Из-за обрушения части крепостной стены у входа в памятник."
+     },
+     {
+      "q": "Когда замок снова откроют?",
+      "a": "Пока неизвестно. Сначала нужно дождаться заключения эксперта-строителя, обеспечить безопасность и договориться о ремонте."
+     },
+     {
+      "q": "Какие мероприятия отменили?",
+      "a": "«Рождество на Совинце» с 26 по 30 декабря и «Новогоднюю прогулку» 2 января."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Из-за обрушения части крепостной стены замок Совинец закрыт для посетителей до особого распоряжения, а запланированные мероприятия отменены.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Стена рухнула у входа в замок в воскресенье утром, вне туристического сезона, поэтому никто не пострадал.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Срок закрытия неизвестен: сначала нужно обеспечить безопасность и договориться о ремонте, сейчас ожидается заключение эксперта-строителя.",
+       "target": {
+        "block": 6,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Отменены «Рождество на Совинеце» 26–30 декабря и «Новогодняя прогулка» 2 января.",
+       "target": {
+        "block": 7,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [
+      {
+       "term": "кастелян",
+       "definition": "Смотритель замка, который обнаружил обрушенную стену и призвал посетителей не заходить на территорию.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      }
+     ],
+     "checklist": null,
+     "body_sha256": "b6f99b7d5b6d2473c1dfda1986cb450ee80c239444d56b836357b5153aafdc6e"
+    }
+   },
+   "uk": {
+    "title": "Замок Совинець закрили через обвал фортечної стіни",
+    "lede": "Доглядач замку Міхал Коутни повідомив, що через обвал частини фортечної стіни біля входу замок закрито до окремого розпорядження, а різдвяні заходи скасовано.",
+    "meta_description": "На замку Совинець у Чехії обвалилася частина фортечної стіни. Замок закрито до окремого розпорядження, скасовано «Різдво на Совинці» та новорічну прогулянку. Очікується висновок експерта.",
+    "paras": [
+     "<p>На замку Совинець у Чехії обвалилася частина фортечної стіни, і пам'ятку закрили для відвідувачів. Доглядач замку Міхал Коутни написав про це на сторінці у Facebook: заради безпеки вхід на територію закрито до окремого розпорядження, а всі заплановані заходи скасовано.</p>",
+     "<p>Стіна завалилася біля самого входу до замку, поруч із місцем, де зазвичай фотографуються туристи. На щастя, інцидент стався в неділю вранці, поза туристичним сезоном, тому ніхто не постраждав. Як розповів каштелян, він виявив обвалену стіну в неділю вранці.</p>",
+     "<p>«Дуже шкода, що саме в передріздвяний час ми мусимо повідомити цю неприємну новину. Через обвал частини фортечної стіни ми змушені закрити замок Совинець до окремого розпорядження і скасувати заплановані акції», написав Міхал Коутни.</p>",
+     "<blockquote>«Нам шкода, що під час різдвяних свят ми не зустрінемося з вами на Совинці, але ми віримо, що ви зрозумієте цю надзвичайну ситуацію. Про подальший розвиток будемо інформувати», додав він.</blockquote>",
+     "<p>Каштелян також закликав відвідувачів не заходити на територію перед Совинцем на час закриття.</p>",
+     "<p>Термін закриття поки невідомий. Спершу потрібно забезпечити безпеку навколо обваленої стіни й домовитися про її ремонт. Як повідомила речниця Музею в Брунталі Павліна Конечна, під управлінням якого перебуває замок Совинець, зараз очікується висновок експерта-будівельника.</p>",
+     "<p>Через цю аварію скасували «Різдво на Совинці», яке мало відбутися з 26 по 30 грудня, а також «Новорічну прогулянку» 2 січня.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Чому закрили замок Совинець?",
+      "a": "Через обвал частини фортечної стіни біля входу до пам'ятки."
+     },
+     {
+      "q": "Коли замок знову відкриють?",
+      "a": "Поки невідомо. Спершу потрібно дочекатися висновку експерта-будівельника, забезпечити безпеку й домовитися про ремонт."
+     },
+     {
+      "q": "Які заходи скасували?",
+      "a": "«Різдво на Совинці» з 26 по 30 грудня та «Новорічну прогулянку» 2 січня."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Через обвал частини фортечної стіни замок Совинець закрито для відвідувачів до особливого розпорядження, а заплановані заходи скасовано.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Стіна обвалилася біля входу до замку в неділю вранці, поза туристичним сезоном, тому ніхто не постраждав.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Термін закриття невідомий: спочатку потрібно забезпечити безпеку й домовитися про ремонт, зараз очікується висновок експерта-будівельника.",
+       "target": {
+        "block": 6,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Скасовано «Різдво на Совинці» 26–30 грудня та «Новорічну прогулянку» 2 січня.",
+       "target": {
+        "block": 7,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [],
+     "checklist": null,
+     "body_sha256": "587c3faec602c9cb81fbef503c342d129a4c7b135155e9ba0af8159aeb1c4eb0"
+    }
+   },
+   "rank": 115.0,
+   "image_url": "https://img.24n.cz/p/2026/12/zamok-sovinets-zakryli-iz-za-obrusheniia-krepostnoi-steny-2e5d4c608e4312d5.webp",
+   "image_w": 1200,
+   "image_h": 674
+  },
   {
    "id": "n10827",
    "ai_assisted": true,
    "slug": "promet-tools-obvinila-strnada-v-popytke-zakhvatit-tatra-trucks",
    "source": "novinky.cz",
    "original_url": "https://www.novinky.cz/clanek/ekonomika-spor-o-tatru-roste-zastavila-zbrojari-strnadovi-majetek-40615217",
-   "top": true,
+   "top": false,
    "tags": [
     "cesko",
     "ekonomika"
    ],
    "published_at": "2026-12-22T19:13:14.022194+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "32 минуты назад",
+    "uk": "32 хвилини тому"
    },
    "date": {
     "ru": "22 декабря 2026, 19:13",
@@ -183,8 +347,8 @@
    ],
    "published_at": "2026-12-22T19:13:14.022194+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "32 минуты назад",
+    "uk": "32 хвилини тому"
    },
    "date": {
     "ru": "22 декабря 2026, 19:13",
@@ -441,8 +605,8 @@
    ],
    "published_at": "2026-12-22T19:13:14.022194+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "32 минуты назад",
+    "uk": "32 хвилини тому"
    },
    "date": {
     "ru": "22 декабря 2026, 19:13",
@@ -664,8 +828,8 @@
    ],
    "published_at": "2026-12-22T18:37:35.262340+01:00",
    "time": {
-    "ru": "35 минут назад",
-    "uk": "35 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "22 декабря 2026, 18:37",
@@ -835,8 +999,8 @@
    ],
    "published_at": "2026-12-22T18:37:35.262340+01:00",
    "time": {
-    "ru": "35 минут назад",
-    "uk": "35 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "22 декабря 2026, 18:37",
@@ -1047,8 +1211,8 @@
    ],
    "published_at": "2026-12-22T18:32:17.517169+01:00",
    "time": {
-    "ru": "40 минут назад",
-    "uk": "40 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "22 декабря 2026, 18:32",
@@ -1108,8 +1272,8 @@
    ],
    "published_at": "2026-12-22T17:32:39.543041+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "22 декабря 2026, 17:32",
@@ -1870,7 +2034,7 @@
      ]
     }
    },
-   "rank": 84.687,
+   "rank": 84.029,
    "story": [
     {
      "slug": "s-2027-goda-deklaratsiiu-budut-podavat-pri-dokhode-ot-100-tysiach-kron",
@@ -2056,7 +2220,7 @@
      "also": []
     }
    },
-   "rank": 79.706,
+   "rank": 79.086,
    "story": [
     {
      "slug": "sud-v-brno-ostavil-iirzhikovskogo-pod-strazhei-on-vpervye-zagovoril-o",
@@ -2087,8 +2251,8 @@
    ],
    "published_at": "2026-12-22T15:27:22.025213+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "22 декабря 2026, 15:27",
@@ -2414,7 +2578,7 @@
      ]
     }
    },
-   "rank": 79.116,
+   "rank": 78.497,
    "thread": {
     "slug": "spor-o-biudzhete-es-na-2028-2034-gody",
     "title": {
@@ -2671,7 +2835,7 @@
      ]
     }
    },
-   "rank": 73.546,
+   "rank": 72.965,
    "image_url": "https://img.24n.cz/p/2026/12/brno-postroit-zhile-dlia-molodezhi-i-detsad-na-ulitse-skorzh-65b0b837e6cb51fd.webp",
    "image_w": 1200,
    "image_h": 675
@@ -2870,7 +3034,7 @@
      "body_sha256": "e4515650b5b678a57c5f2b2750bb5c706abe7a3ae7b2fb532291f2f5ddfd6f99"
     }
    },
-   "rank": 93.158
+   "rank": 92.423
   },
   {
    "id": "n10814",
@@ -2885,8 +3049,8 @@
    ],
    "published_at": "2026-12-22T14:19:41.510696+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 14:19",
@@ -3236,7 +3400,7 @@
      ]
     }
    },
-   "rank": 102.13,
+   "rank": 101.316,
    "thread": {
     "slug": "regulirovanie-tsen-na-toplivo-v-chekhii",
     "title": {
@@ -3544,7 +3708,7 @@
      ]
     }
    },
-   "rank": 86.883,
+   "rank": 86.186,
    "story": [
     {
      "slug": "deputat-turek-izvinilsia-pered-seznam-cz-za-lozhnye-obvineniia-v-shpio",
@@ -3786,7 +3950,7 @@
      ]
     }
    },
-   "rank": 91.71,
+   "rank": 90.974,
    "story": [
     {
      "slug": "oppozitsiia-obsudit-tender-na-7000-kompiuterov-v-krae",
@@ -3815,8 +3979,8 @@
    ],
    "published_at": "2026-12-22T13:21:37.468854+01:00",
    "time": {
-    "ru": "5 часов назад",
-    "uk": "5 годин тому"
+    "ru": "6 часов назад",
+    "uk": "6 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 13:21",
@@ -3978,7 +4142,7 @@
      "body_sha256": "8ecfa96e077eebdeca6093dfddd1ce0a535b7a7e4d2d3ad9facf700aaa3487bf"
     }
    },
-   "rank": 81.488
+   "rank": 80.83
   },
   {
    "id": "n10810",
@@ -3993,8 +4157,8 @@
    ],
    "published_at": "2026-12-22T13:21:37.468854+01:00",
    "time": {
-    "ru": "5 часов назад",
-    "uk": "5 годин тому"
+    "ru": "6 часов назад",
+    "uk": "6 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 13:21",
@@ -4200,7 +4364,7 @@
      ]
     }
    },
-   "rank": 62.314,
+   "rank": 61.811,
    "image_url": "https://img.24n.cz/p/2026/12/eva-farna-vozglavila-chart-klipov-ocku-za-2026-god-4a948f5f5e43d414.webp",
    "image_w": 630,
    "image_h": 350
@@ -4217,8 +4381,8 @@
    ],
    "published_at": "2026-12-22T13:21:37.468854+01:00",
    "time": {
-    "ru": "5 часов назад",
-    "uk": "5 годин тому"
+    "ru": "6 часов назад",
+    "uk": "6 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 13:21",
@@ -4439,7 +4603,7 @@
      ]
     }
    },
-   "rank": 86.282,
+   "rank": 85.585,
    "image_url": "https://img.24n.cz/p/2026/12/na-lyse-gore-sneg-rastaial-s-67-do-11-santimetrov-e4d0974279278e38.webp",
    "image_w": 1200,
    "image_h": 675
@@ -4458,8 +4622,8 @@
    ],
    "published_at": "2026-12-22T12:44:43.855604+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 12:44",
@@ -4750,7 +4914,7 @@
      ]
     }
    },
-   "rank": 94.98,
+   "rank": 94.206,
    "thread": {
     "slug": "krizis-vokrug-novykh-blokov-aes-dukovany",
     "title": {
@@ -4818,8 +4982,8 @@
    ],
    "published_at": "2026-12-22T12:13:35.999814+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 12:13",
@@ -5109,7 +5273,7 @@
      ]
     }
    },
-   "rank": 103.654,
+   "rank": 102.802,
    "thread": {
     "slug": "delo-o-podzhoge-zavoda-lpp-holding",
     "title": {
@@ -5173,8 +5337,8 @@
    ],
    "published_at": "2026-12-22T12:13:35.999814+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 12:13",
@@ -5312,7 +5476,7 @@
      "body_sha256": "fb386d0e437593312ba879cc916d5d665d644e7f125ccbcb300bbfd3e57b60f6"
     }
    },
-   "rank": 84.808,
+   "rank": 84.111,
    "image_url": "https://img.24n.cz/p/2026/12/stolichnye-dvorniki-vyidut-na-ulitsy-pragi-v-3-chasa-nochi-fe08bfdba33fcc11.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/stolichnye-dvorniki-vyidut-na-ulitsy-pragi-v-3-chasa-nochi-e3e332c5ae2b67b2.webp"
@@ -5346,8 +5510,8 @@
    ],
    "published_at": "2026-12-22T11:39:41.923934+01:00",
    "time": {
-    "ru": "7 часов назад",
-    "uk": "7 годин тому"
+    "ru": "8 часов назад",
+    "uk": "8 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 11:39",
@@ -5603,7 +5767,7 @@
      ]
     }
    },
-   "rank": 88.744,
+   "rank": 88.008,
    "image_url": "https://img.24n.cz/p/2026/12/praga-v-18-i-raz-otkryvaet-besplatnyi-sport-na-desiatkakh-pl-ea38a7fed28aa0eb.webp",
    "image_w": 750,
    "image_h": 300
@@ -5836,7 +6000,7 @@
      "also": []
     }
    },
-   "rank": 60.239,
+   "rank": 59.735,
    "story": [
     {
      "slug": "vladimir-javorsky-album-bocemuni-novyi-disk-i-tur",
@@ -5909,7 +6073,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 78.616
+   "rank": 77.957
   },
   {
    "id": "n10802",
@@ -5924,8 +6088,8 @@
    ],
    "published_at": "2026-12-22T10:36:58.737763+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 10:36",
@@ -6059,7 +6223,7 @@
      "body_sha256": "e809f15e32c18a0fabb02743e9083d1d2bed123049da00904b37f7b380e4c4da"
     }
    },
-   "rank": 59.738
+   "rank": 59.235
   },
   {
    "id": "n10801",
@@ -6074,8 +6238,8 @@
    ],
    "published_at": "2026-12-22T10:36:58.737763+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 10:36",
@@ -6305,7 +6469,7 @@
      ]
     }
    },
-   "rank": 68.929,
+   "rank": 68.348,
    "story": [
     {
      "slug": "praga-10-s-29-noiabria-sobiraet-korm-i-odeiala-dlia-priiutov",
@@ -6351,8 +6515,8 @@
    ],
    "published_at": "2026-12-22T10:36:58.737763+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 10:36",
@@ -6690,7 +6854,7 @@
      ]
     }
    },
-   "rank": 105.69,
+   "rank": 104.8,
    "thread": {
     "slug": "edinoe-sotsialnoe-posobie-v-chekhii",
     "title": {
@@ -7026,7 +7190,7 @@
      "body_sha256": "a0d8cddd9b5d04240032c65b895c2e6a33e0d56d3f0ff597cc8d6e9d6ffc4e1e"
     }
    },
-   "rank": 72.906,
+   "rank": 72.286,
    "image_url": "https://img.24n.cz/p/2026/12/20-sotrudnikov-rouvy-vyshli-na-start-ironman-70-3-v-shveitsa-8049a4b8fcbd5b35.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -7044,8 +7208,8 @@
    ],
    "published_at": "2026-12-22T09:29:39.389587+01:00",
    "time": {
-    "ru": "9 часов назад",
-    "uk": "9 годин тому"
+    "ru": "10 часов назад",
+    "uk": "10 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 09:29",
@@ -7243,7 +7407,7 @@
      ]
     }
    },
-   "rank": 85.77,
+   "rank": 85.034,
    "image_url": "https://img.24n.cz/p/2026/12/zavod-zdas-pogasil-dolg-pered-1400-rabochimi-pri-vzyskanii-3-4a45939795aa44ae.webp",
    "image_w": 1600,
    "image_h": 1067
@@ -7492,7 +7656,7 @@
      "also": []
     }
    },
-   "rank": 80.524,
+   "rank": 79.827,
    "image_url": "https://img.24n.cz/p/2026/12/pochti-chetvert-cheshskikh-kompanii-reshili-uvelichit-invest-4f4b546028a517a2.webp",
    "image_w": 1366,
    "image_h": 768
@@ -7729,7 +7893,7 @@
      ]
     }
    },
-   "rank": 80.524,
+   "rank": 79.827,
    "image_url": "https://img.24n.cz/p/2026/12/dzurilla-otverg-predlozhenie-babisha-i-vozglavil-ofis-asseco-ba8853254ceff5f5.webp",
    "image_w": 670,
    "image_h": 377
@@ -7747,8 +7911,8 @@
    ],
    "published_at": "2026-12-22T08:24:30.751855+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 08:24",
@@ -7996,7 +8160,7 @@
      ]
     }
    },
-   "rank": 66.537,
+   "rank": 65.956,
    "thread": {
     "slug": "rozhdestvenskie-elki-i-zhivye-karpy-v-chekhii",
     "title": {
@@ -8065,8 +8229,8 @@
    ],
    "published_at": "2026-12-22T07:24:09.695908+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 07:24",
@@ -8394,7 +8558,7 @@
      ]
     }
    },
-   "rank": 78.537,
+   "rank": 77.84,
    "thread": {
     "slug": "izmeneniia-pensionnykh-pravil-v-chekhii",
     "title": {
@@ -8479,8 +8643,8 @@
    ],
    "published_at": "2026-12-22T07:24:09.695908+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 07:24",
@@ -8708,7 +8872,7 @@
      ]
     }
    },
-   "rank": 78.537
+   "rank": 77.84
   },
   {
    "id": "n10792",
@@ -8722,8 +8886,8 @@
    ],
    "published_at": "2026-12-22T07:24:09.695908+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 07:24",
@@ -9033,7 +9197,7 @@
      ]
     }
    },
-   "rank": 100.352,
+   "rank": 99.462,
    "story": [
     {
      "slug": "prava-na-15-let-i-razgon-kemperov-do-100-km-ch-novye-pravila",
@@ -9284,7 +9448,7 @@
      ]
     }
    },
-   "rank": 82.182,
+   "rank": 81.447,
    "image_url": "https://img.24n.cz/p/2026/12/advokat-iakub-koudelka-zapustit-oplatu-bez-kart-v-magazinakh-b4ceae6d6cc23f9c.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -9532,7 +9696,7 @@
      ]
     }
    },
-   "rank": 77.857,
+   "rank": 77.16,
    "thread": {
     "slug": "intsidenty-s-avtonomnymi-agentami-openai",
     "title": {
@@ -9886,7 +10050,7 @@
      ]
     }
    },
-   "rank": 64.881
+   "rank": 64.3
   },
   {
    "id": "n10788",
@@ -9900,8 +10064,8 @@
    ],
    "published_at": "2026-12-22T06:17:49.603454+01:00",
    "time": {
-    "ru": "12 часов назад",
-    "uk": "12 годин тому"
+    "ru": "13 часов назад",
+    "uk": "13 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 06:17",
@@ -10228,7 +10392,7 @@
      ]
     }
    },
-   "rank": 72.816,
+   "rank": 72.158,
    "image_url": "https://img.24n.cz/p/2026/12/babish-otmenil-indeksatsiiu-dorozhnykh-sborov-na-2027-god-689893123debc0d0.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/babish-otmenil-indeksatsiiu-dorozhnykh-sborov-na-2027-god-fb03fb0c6ad8e452.webp",
@@ -10282,8 +10446,8 @@
    ],
    "published_at": "2026-12-22T06:17:49.603454+01:00",
    "time": {
-    "ru": "12 часов назад",
-    "uk": "12 годин тому"
+    "ru": "13 часов назад",
+    "uk": "13 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 06:17",
@@ -10601,7 +10765,7 @@
      ]
     }
    },
-   "rank": 98.516,
+   "rank": 97.625,
    "thread": {
     "slug": "gripp-v-chekhii-i-prazdnichnye-infarkty",
     "title": {
@@ -10646,8 +10810,8 @@
    ],
    "published_at": "2026-12-22T05:45:05.188635+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 05:45",
@@ -10819,7 +10983,7 @@
      ]
     }
    },
-   "rank": 38.195,
+   "rank": 37.846,
    "image_url": "https://img.24n.cz/p/2026/12/milliarder-tykach-nazval-glupostiu-ozhidanie-pribyli-ot-futb-987e9f577ef58a80.webp",
    "image_w": 1366,
    "image_h": 768
@@ -10837,8 +11001,8 @@
    ],
    "published_at": "2026-12-22T05:45:05.188635+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 05:45",
@@ -11006,7 +11170,7 @@
      ]
     }
    },
-   "rank": 67.902,
+   "rank": 67.283,
    "thread": {
     "slug": "spor-vokrug-terrikona-hermanice",
     "title": {
@@ -11069,8 +11233,8 @@
    ],
    "published_at": "2026-12-22T05:45:05.188635+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 05:45",
@@ -11204,7 +11368,7 @@
      "body_sha256": "6e79a419a8997946742c123fd84fc97ee509597e26fc7ec66d4c179257ed1d3d"
     }
    },
-   "rank": 72.146,
+   "rank": 71.488,
    "image_url": "https://img.24n.cz/p/2026/12/liniiu-iz-plzeni-na-iug-chekhii-sproektiruiut-metroprojekt-i-296ebc650e51e82a.webp",
    "image_w": 620,
    "image_h": 349
@@ -11222,8 +11386,8 @@
    ],
    "published_at": "2026-12-22T05:13:19.744028+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 05:13",
@@ -11435,7 +11599,7 @@
      ]
     }
    },
-   "rank": 67.291
+   "rank": 66.671
   },
   {
    "id": "n10782",
@@ -11765,7 +11929,7 @@
      ]
     }
    },
-   "rank": 82.624,
+   "rank": 81.85,
    "image_url": "https://img.24n.cz/p/2026/12/strakhovki-chekhii-s-ianvaria-platiat-za-belye-plomby-spros-4ecdce80e6c24d0c.webp",
    "image_w": 1366,
    "image_h": 768
@@ -11783,8 +11947,8 @@
    ],
    "published_at": "2026-12-22T03:39:19.098909+01:00",
    "time": {
-    "ru": "15 часов назад",
-    "uk": "15 годин тому"
+    "ru": "16 часов назад",
+    "uk": "16 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 03:39",
@@ -12098,7 +12262,7 @@
      ]
     }
    },
-   "rank": 73.665,
+   "rank": 72.968,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -12183,8 +12347,8 @@
    ],
    "published_at": "2026-12-22T02:35:35.180912+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 02:35",
@@ -12480,7 +12644,7 @@
      ]
     }
    },
-   "rank": 60.237
+   "rank": 59.656
   },
   {
    "id": "n10779",
@@ -12808,7 +12972,7 @@
      ]
     }
    },
-   "rank": 71.558,
+   "rank": 70.861,
    "image_url": "https://img.24n.cz/p/2026/12/puls-s-umnykh-chasov-stal-ulikoi-v-sude-nad-ubiitsami-kutsii-71c08d0d4a752669.webp",
    "image_w": 620,
    "image_h": 349
@@ -12826,8 +12990,8 @@
    ],
    "published_at": "2026-12-22T01:31:32.938305+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 01:31",
@@ -13013,7 +13177,7 @@
      ]
     }
    },
-   "rank": 43.326,
+   "rank": 42.9,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskaia-slaviia-proigrala-gavirzhovu-so-schetom-5-6-264bcf3f9f8174db.webp",
    "image_w": 1366,
    "image_h": 768
@@ -13031,8 +13195,8 @@
    ],
    "published_at": "2026-12-22T01:31:32.938305+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 01:31",
@@ -13224,7 +13388,7 @@
      ]
     }
    },
-   "rank": 59.08,
+   "rank": 58.5,
    "story": [
     {
      "slug": "kholding-eph-daniela-krshetinskogo-otsenili-v-561-mlrd-kron",
@@ -13413,7 +13577,7 @@
      ]
     }
    },
-   "rank": 42.874,
+   "rank": 42.448,
    "image_url": "https://img.24n.cz/p/2026/12/marilyn-manson-vystupit-na-mustang-arene-v-ostrave-10-iiunia-77b20fe8098b46b4.webp",
    "image_w": 1600,
    "image_h": 902
@@ -13626,7 +13790,7 @@
      ]
     }
    },
-   "rank": 56.515,
+   "rank": 55.954,
    "image_url": "https://img.24n.cz/p/2026/12/chekhiia-sygraet-s-tailandom-v-kubke-billi-dzhin-king-9-apre-9ae101853f64addf.webp",
    "image_w": 620,
    "image_h": 349
@@ -13913,7 +14077,7 @@
      ]
     }
    },
-   "rank": 50.669,
+   "rank": 50.165,
    "video": {
     "kind": "iframe",
     "url": "https://www.youtube-nocookie.com/embed/n-xX5zbjYvc"
@@ -14122,7 +14286,7 @@
      "body_sha256": "c29b583ab7edd8df9866dc0903f811f8be3853a8e6a16c5442b684ee33cb267a"
     }
    },
-   "rank": 58.464,
+   "rank": 57.883,
    "video": {
     "kind": "iframe",
     "url": "https://www.youtube-nocookie.com/embed/LnzuMJLZRdU"
@@ -14142,8 +14306,8 @@
    ],
    "published_at": "2026-12-22T00:23:12.925239+01:00",
    "time": {
-    "ru": "18 часов назад",
-    "uk": "18 годин тому"
+    "ru": "19 часов назад",
+    "uk": "19 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 00:23",
@@ -14369,7 +14533,7 @@
      ]
     }
    },
-   "rank": 69.416,
+   "rank": 68.719,
    "story": [
     {
      "slug": "bukhgalteriia-stala-it-professiei-kompanii-ishchut-razrabotchikov-i-an",
@@ -14586,7 +14750,7 @@
      ]
     }
    },
-   "rank": 70.259,
+   "rank": 69.524,
    "thread": {
     "slug": "prazhskii-aeroport-bez-direktora-i-rekord-passazhirov",
     "title": {
@@ -14806,7 +14970,7 @@
      ]
     }
    },
-   "rank": 66.561,
+   "rank": 65.864,
    "image_url": "https://img.24n.cz/p/2026/12/bolnitsa-homolka-otkryla-novuiu-kukhniu-za-170-millionov-kro-b35fb43f0aefd866.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/bolnitsa-homolka-otkryla-novuiu-kukhniu-za-170-millionov-kro-b431d4ab7290cb5c.webp"
@@ -14840,8 +15004,8 @@
    ],
    "published_at": "2026-12-21T21:40:00.631749+01:00",
    "time": {
-    "ru": "21 час назад",
-    "uk": "21 годину тому"
+    "ru": "22 часа назад",
+    "uk": "22 години тому"
    },
    "date": {
     "ru": "21 декабря 2026, 21:40",
@@ -15034,7 +15198,7 @@
      ]
     }
    },
-   "rank": 65.88,
+   "rank": 65.183,
    "image_url": "https://img.24n.cz/p/2026/12/petr-matsinka-predlozhil-sdelat-zaprosy-v-gosorgany-platnymi-d39a0c4895fb3355.webp",
    "image_w": 1200,
    "image_h": 674
@@ -15052,8 +15216,8 @@
    ],
    "published_at": "2026-12-21T21:40:00.631749+01:00",
    "time": {
-    "ru": "21 час назад",
-    "uk": "21 годину тому"
+    "ru": "22 часа назад",
+    "uk": "22 години тому"
    },
    "date": {
     "ru": "21 декабря 2026, 21:40",
@@ -15205,7 +15369,7 @@
      ]
     }
    },
-   "rank": 73.2,
+   "rank": 72.425,
    "image_url": "https://img.24n.cz/p/2026/12/uchastok-ratushi-pragi-10-prodali-za-milliard-i-obiavili-kon-2de7fb0474840ad3.webp",
    "images": [
     "https://www.nasepraha.cz/wp-content/uploads/2026/12/vlasta-820x590.jpg"
@@ -15483,7 +15647,7 @@
      ]
     }
    },
-   "rank": 79.645,
+   "rank": 78.793,
    "thread": {
     "slug": "alza-vozobnovila-vydachu-retsepturnykh-lekarstv",
     "title": {
@@ -15561,8 +15725,8 @@
    ],
    "published_at": "2026-12-21T20:33:08.793831+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "21 декабря 2026, 20:33",
@@ -15774,7 +15938,7 @@
      ]
     }
    },
-   "rank": 71.59,
+   "rank": 70.816,
    "image_url": "https://img.24n.cz/p/2026/12/lipavskii-vstupit-v-ods-i-uidet-iz-politiki-v-2027-godu-c9ff4c295464dc73.webp",
    "image_w": 630,
    "image_h": 350
@@ -16038,7 +16202,7 @@
      ]
     }
    },
-   "rank": 49.563,
+   "rank": 49.021,
    "story": [
     {
      "slug": "politsiia-zaderzhala-chetyrekh-chelovek-v-khode-reida-v-khomutovske-by",
@@ -16068,8 +16232,8 @@
    ],
    "published_at": "2026-12-21T19:28:56.359784+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "21 декабря 2026, 19:28",
@@ -16295,7 +16459,7 @@
      ]
     }
    },
-   "rank": 56.036,
+   "rank": 55.416,
    "image_url": "https://img.24n.cz/p/2026/12/sotni-zhelaiushchikh-zapisalis-na-platnye-onkoosmotry-v-brno-cca42726466cdb5a.webp",
    "image_w": 620,
    "image_h": 349
@@ -16313,8 +16477,8 @@
    ],
    "published_at": "2026-12-21T19:28:56.359784+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "21 декабря 2026, 19:28",
@@ -16699,7 +16863,7 @@
      ]
     }
    },
-   "rank": 84.053,
+   "rank": 83.124,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -17013,7 +17177,7 @@
      ]
     }
    },
-   "rank": 51.965
+   "rank": 51.385
   },
   {
    "id": "n10760",
@@ -17202,7 +17366,7 @@
      ]
     }
    },
-   "rank": 65.823,
+   "rank": 65.087,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskie-veterinary-oshtrafovali-prodavtsov-karpov-na-33-ty-0588fe023ff136e2.webp",
    "image_w": 1366,
    "image_h": 768
@@ -17264,7 +17428,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 56.316,
+   "rank": 55.681,
    "forecast": true
   },
   {
@@ -17483,7 +17647,7 @@
      ]
     }
    },
-   "rank": 58.255,
+   "rank": 57.597,
    "image_url": "https://img.24n.cz/p/2026/12/pozhar-v-pardubitse-unichtozhil-piat-gruzovikov-na-100-milli-c5777438c2ed513b.webp",
    "image_w": 1280,
    "image_h": 720
@@ -17838,7 +18002,7 @@
      ]
     }
    },
-   "rank": 54.239
+   "rank": 53.619
   },
   {
    "id": "n10756",
@@ -17984,7 +18148,7 @@
      "body_sha256": "5ec4fc2fec45ad68018c77ea0444ca5ace6459adc2920eb5c34179ef2b97b747"
     }
    },
-   "rank": 67.008
+   "rank": 66.233
   },
   {
    "id": "n10755",
@@ -18189,7 +18353,7 @@
      "also": []
     }
    },
-   "rank": 76.173,
+   "rank": 75.282,
    "story": [
     {
      "slug": "polomka-pravitelstvennogo-airbus-sorvala-delovuiu-poezdku-cheshskoi-de",
@@ -18338,7 +18502,7 @@
      "body_sha256": "61c32ee571f9d72355d6ef574ed8aaca1af598c9e69c04616bd195b6862c2a01"
     }
    },
-   "rank": 58.264
+   "rank": 57.567
   },
   {
    "id": "n10753",
@@ -18569,7 +18733,7 @@
      ]
     }
    },
-   "rank": 61.501,
+   "rank": 60.765,
    "image_url": "https://img.24n.cz/p/2026/12/sozdatel-beat-saber-ilavskii-sobral-igru-za-dva-dnia-s-pomos-1299794f8ad43c4b.webp",
    "video": {
     "kind": "iframe",
@@ -18732,7 +18896,7 @@
      ]
     }
    },
-   "rank": 63.981
+   "rank": 63.206
   },
   {
    "id": "n10751",
@@ -19099,7 +19263,7 @@
      ]
     }
    },
-   "rank": 67.18,
+   "rank": 66.366,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -19419,7 +19583,7 @@
      ]
     }
    },
-   "rank": 75.944,
+   "rank": 75.015,
    "image_url": "https://img.24n.cz/p/2026/12/mintrud-chekhii-otchitalsia-o-vyplate-vsekh-rozhdestvenskikh-f547dd380e653f38.webp",
    "image_w": 1200,
    "image_h": 675
@@ -19717,7 +19881,7 @@
      ]
     }
    },
-   "rank": 53.794,
+   "rank": 53.136,
    "image_url": "https://img.24n.cz/p/2026/12/praga-s-23-po-31-dekabria-budet-chashche-vyvozit-razdelnyi-m-793066c032631139.webp",
    "image_w": 1366,
    "image_h": 768
@@ -20124,7 +20288,7 @@
      ]
     }
    },
-   "rank": 56.958,
+   "rank": 56.261,
    "thread": {
     "slug": "money-maker-2026-i-investitsii-v-anthropic",
     "title": {
@@ -20591,7 +20755,7 @@
      ]
     }
    },
-   "rank": 65.615,
+   "rank": 64.801,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -20992,7 +21156,7 @@
      ]
     }
    },
-   "rank": 67.825,
+   "rank": 66.974,
    "thread": {
     "slug": "otvetstvennost-sudei-i-prokurorov",
     "title": {
@@ -21195,7 +21359,7 @@
      "body_sha256": "6342456677c97d54d66320fc52f2d706edb65f0fc8ecff4eb6c6336e31ce8561"
     }
    },
-   "rank": 27.375,
+   "rank": 27.026,
    "image_url": "https://img.24n.cz/p/2026/12/pisatel-arnosht-lustig-otrazil-v-knigakh-uzhasy-kontslagerei-f2f52e82a688c9f0.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/pisatel-arnosht-lustig-otrazil-v-knigakh-uzhasy-kontslagerei-eb981f4859c9a5e6.webp",
@@ -21444,7 +21608,7 @@
      ]
     }
    },
-   "rank": 63.874,
+   "rank": 63.061,
    "image_url": "https://img.24n.cz/p/2026/12/ustetskii-krai-sozdast-zapas-diztopliva-na-tri-dnia-blekauta-99f989c6456f1868.webp",
    "image_w": 1200,
    "image_h": 675
@@ -21772,7 +21936,7 @@
      "also": []
     }
    },
-   "rank": 51.104,
+   "rank": 50.445,
    "story": [
     {
      "slug": "tsena-zolota-v-sentiabre-2026-pochemu-metall-rezko-podeshevel",
@@ -22007,7 +22171,7 @@
      ]
     }
    },
-   "rank": 59.272
+   "rank": 58.497
   },
   {
    "id": "n10741",
@@ -22308,7 +22472,7 @@
      ]
     }
    },
-   "rank": 55.612,
+   "rank": 54.876,
    "image_url": "https://img.24n.cz/p/2026/12/dzhek-dorsi-perestroil-block-pod-ii-posle-uvolneniia-40-shta-f190707dd3dc54a7.webp",
    "video": {
     "kind": "iframe",
@@ -22527,7 +22691,7 @@
      "body_sha256": "cba1587fadea6a4f0378d5dae46f31d7ee1af31c136a7d2ac72bac7936e54274"
     }
    },
-   "rank": 54.875,
+   "rank": 54.139,
    "image_url": "https://img.24n.cz/p/2026/12/v-chekhii-zapretili-feierverki-blizhe-250-metrov-ot-bolnits-9506147717509baa.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/v-chekhii-zapretili-feierverki-blizhe-250-metrov-ot-bolnits-2e17d2c4c459d7ee.webp"
@@ -22743,7 +22907,7 @@
      "also": []
     }
    },
-   "rank": 60.651,
+   "rank": 59.838,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-chekhii-obvinila-piaterykh-v-torgovle-liudmi-i-tru-2c8cd1d4983dead8.webp",
    "video": {
     "kind": "iframe",
@@ -23073,7 +23237,7 @@
      ]
     }
    },
-   "rank": 59.796,
+   "rank": 58.983,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -23331,7 +23495,7 @@
      ]
     }
    },
-   "rank": 46.983,
+   "rank": 46.344,
    "image_url": "https://img.24n.cz/p/2026/11/pozhar-unichtozhil-kiosk-na-iarmarke-v-brno-ogon-zadel-sosed-a5bace3f02b654ae.webp",
    "image_w": 630,
    "image_h": 350
@@ -23508,7 +23672,7 @@
      ]
     }
    },
-   "rank": 28.104,
+   "rank": 27.717,
    "image_url": "https://img.24n.cz/p/2026/12/v-gradetse-kralove-postavili-steinbeka-v-stile-vesterna-4680c7a0f1a177b5.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/v-gradetse-kralove-postavili-steinbeka-v-stile-vesterna-f4e1c5402d8d9929.webp",
@@ -23758,7 +23922,7 @@
      ]
     }
    },
-   "rank": 28.104,
+   "rank": 27.717,
    "image_url": "https://img.24n.cz/p/2026/12/v-mysliborzhitsi-otkryli-dom-sviatoi-anezhki-dlia-nuzhdaiush-026d550d9485af48.webp",
    "image_w": 620,
    "image_h": 349
@@ -24079,7 +24243,7 @@
      ]
     }
    },
-   "rank": 61.83,
+   "rank": 60.978,
    "thread": {
     "slug": "rasshirenie-zapreta-na-pirotekhniku-v-prage",
     "title": {
@@ -24294,7 +24458,7 @@
      "also": []
     }
    },
-   "rank": 53.398
+   "rank": 52.663
   },
   {
    "id": "n10732",
@@ -24539,7 +24703,7 @@
      ]
     }
    },
-   "rank": 55.357
+   "rank": 54.582
   },
   {
    "id": "n10731",
@@ -24786,7 +24950,7 @@
      ]
     }
    },
-   "rank": 40.906,
+   "rank": 40.325,
    "thread": {
     "slug": "biudzhetnyi-krizis-goroda-ash",
     "title": {
@@ -25001,7 +25165,7 @@
      "body_sha256": "cb72412ca670315214711886ebf3238b98eddc2f1ccec9a2f03862912791b5e0"
     }
    },
-   "rank": 43.633
+   "rank": 43.014
   },
   {
    "id": "n10729",
@@ -25252,7 +25416,7 @@
      ]
     }
    },
-   "rank": 51.036,
+   "rank": 50.301,
    "thread": {
     "slug": "vozvrat-eet-i-zapusk-eet-2-0",
     "title": {
@@ -25574,7 +25738,7 @@
      ]
     }
    },
-   "rank": 45.664,
+   "rank": 45.006,
    "image_url": "https://img.24n.cz/p/2026/12/gosudarstvo-sozdalo-40-mest-dlia-invalidov-za-desiat-let-fd8a702842d175e2.webp",
    "image_w": 1200,
    "image_h": 675
@@ -25775,7 +25939,7 @@
      ]
     }
    },
-   "rank": 58.248
+   "rank": 57.396
   },
   {
    "id": "n10726",
@@ -25998,7 +26162,7 @@
      ]
     }
    },
-   "rank": 49.583,
+   "rank": 48.847,
    "image_url": "https://img.24n.cz/p/2026/12/wienerberger-rasshirit-park-robotov-wltr-do-36-mashin-96467be76c7eb9ed.webp",
    "video": {
     "kind": "iframe",
@@ -26293,7 +26457,7 @@
      "body_sha256": "29a8925a652a01d378a218dacba21ab025cc1513ffe396695c9d5411746792e3"
     }
    },
-   "rank": 31.315,
+   "rank": 30.851,
    "image_url": "https://img.24n.cz/p/2026/12/kompaniia-micro-predstavila-mini-suv-microverdi-deshevle-370-948485d8cae9f148.webp",
    "video": {
     "kind": "iframe",
@@ -26563,7 +26727,7 @@
      ]
     }
    },
-   "rank": 38.05,
+   "rank": 37.469,
    "image_url": "https://img.24n.cz/p/2026/12/v-rozhnove-pod-radgoshtem-nachali-vozvodit-kulturnyi-tsentr-7a52bf834e64d60d.webp",
    "image_w": 620,
    "image_h": 349
@@ -26969,7 +27133,7 @@
      ]
     }
    },
-   "rank": 45.659,
+   "rank": 44.962,
    "thread": {
     "slug": "gololeditsa-i-ledianoi-dozhd-v-chekhii",
     "title": {
@@ -27323,7 +27487,7 @@
      ]
     }
    },
-   "rank": 49.995,
+   "rank": 49.22,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -27589,7 +27753,7 @@
      ]
     }
    },
-   "rank": 47.495
+   "rank": 46.759
   },
   {
    "id": "n10720",
@@ -27886,7 +28050,7 @@
      ]
     }
    },
-   "rank": 39.35,
+   "rank": 38.73,
    "image_url": "https://img.24n.cz/p/2026/12/ornitologi-nazvali-glavnye-oshibki-pri-zimnei-podkormke-ptit-a2c55ca120c6a9eb.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/ornitologi-nazvali-glavnye-oshibki-pri-zimnei-podkormke-ptit-5b7165cb009d83d8.webp"
@@ -28278,7 +28442,7 @@
      ]
     }
    },
-   "rank": 46.728,
+   "rank": 45.992,
    "thread": {
     "slug": "gololeditsa-i-ledianoi-dozhd-v-chekhii",
     "title": {
@@ -28596,7 +28760,7 @@
      ]
     }
    },
-   "rank": 45.96,
+   "rank": 45.224,
    "story": [
     {
      "slug": "praga-8-razdast-rybii-sup-18-21-i-22-dekabria",
@@ -28825,7 +28989,7 @@
      ]
     }
    },
-   "rank": 39.754
+   "rank": 39.096
   },
   {
    "id": "n10716",
@@ -29051,7 +29215,7 @@
      ]
     }
    },
-   "rank": 29.876,
+   "rank": 29.372,
    "thread": {
     "slug": "premery-kino-do-kontsa-2026",
     "title": {
@@ -29403,7 +29567,7 @@
      ]
     }
    },
-   "rank": 37.097
+   "rank": 36.439
   },
   {
    "id": "n10714",
@@ -29523,7 +29687,7 @@
      ]
     }
    },
-   "rank": 39.28,
+   "rank": 38.583,
    "image_url": "https://img.24n.cz/p/2026/12/martina-nacheradska-nazvala-pravila-zashchity-pitomtsev-ot-s-6fea5edfba5d43f3.webp",
    "image_w": 600,
    "image_h": 315
@@ -29800,7 +29964,7 @@
      ]
     }
    },
-   "rank": 35.995
+   "rank": 35.834
   },
   {
    "id": "n10712",
@@ -30022,7 +30186,7 @@
      ]
     }
    },
-   "rank": 40.438
+   "rank": 39.663
   },
   {
    "id": "n10711",
@@ -30197,7 +30361,7 @@
      "also": []
     }
    },
-   "rank": 29.142,
+   "rank": 28.561,
    "story": [
     {
      "slug": "prezident-chekhii-petr-pavel-kritikuet-pravitelstvo-babisha",
@@ -30440,7 +30604,7 @@
      ]
     }
    },
-   "rank": 36.913,
+   "rank": 36.177,
    "image_url": "https://img.24n.cz/p/2026/12/na-vtorom-dvore-prazhskogo-grada-otkrylas-besplatnaia-vystav-59211df6638cb9e5.webp",
    "image_w": 1366,
    "image_h": 768
@@ -30679,7 +30843,7 @@
      ]
     }
    },
-   "rank": 33.027,
+   "rank": 32.369,
    "image_url": "https://img.24n.cz/p/2026/12/sparta-obygrala-kladno-v-bullitakh-blagodaria-golu-mareka-da-c85e25c751e3aecc.webp",
    "image_w": 1366,
    "image_h": 768
@@ -30739,7 +30903,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 31.574
+   "rank": 30.924
   },
   {
    "id": "n10707",
@@ -30957,7 +31121,7 @@
      "also": []
     }
    },
-   "rank": 28.017
+   "rank": 27.436
   },
   {
    "id": "n10706",
@@ -31297,7 +31461,7 @@
      ]
     }
    },
-   "rank": 33.621
+   "rank": 32.924
   },
   {
    "id": "n10705",
@@ -31520,7 +31684,7 @@
      "also": []
     }
    },
-   "rank": 35.488,
+   "rank": 34.753,
    "thread": {
     "slug": "gpt-6-astra-i-budushchee-ii-agentov",
     "title": {
@@ -31575,8 +31739,8 @@
    ],
    "published_at": "2026-12-20T19:43:46.607684+01:00",
    "time": {
-    "ru": "1 день назад",
-    "uk": "1 день тому"
+    "ru": "2 дня назад",
+    "uk": "2 дні тому"
    },
    "date": {
     "ru": "20 декабря 2026, 19:43",
@@ -31776,7 +31940,7 @@
      ]
     }
    },
-   "rank": 33.948,
+   "rank": 33.25,
    "image_url": "https://img.24n.cz/p/2026/12/vladelets-sparty-daniel-krzhetinskii-izvinilsia-za-proval-os-ac08a223ad0e1185.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -31795,8 +31959,8 @@
    ],
    "published_at": "2026-12-20T19:43:46.607684+01:00",
    "time": {
-    "ru": "1 день назад",
-    "uk": "1 день тому"
+    "ru": "2 дня назад",
+    "uk": "2 дні тому"
    },
    "date": {
     "ru": "20 декабря 2026, 19:43",
@@ -32094,7 +32258,7 @@
      ]
     }
    },
-   "rank": 41.095,
+   "rank": 40.25,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -32832,7 +32996,7 @@
      ]
     }
    },
-   "rank": 33.43,
+   "rank": 33.269,
    "image_url": "https://img.24n.cz/p/2026/12/oppozitsiia-v-chekhii-ne-mozhet-obedinitsia-protiv-babisha-1b9afd93d079952c.webp",
    "image_w": 620,
    "image_h": 349
@@ -49948,8 +50112,8 @@
    ],
    "published_at": "2026-12-18T19:37:26.808736+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "18 декабря 2026, 19:37",
@@ -65564,8 +65728,8 @@
    ],
    "published_at": "2026-12-17T19:16:52.990815+01:00",
    "time": {
-    "ru": "4 дня назад",
-    "uk": "4 дні тому"
+    "ru": "5 дней назад",
+    "uk": "5 днів тому"
    },
    "date": {
     "ru": "17 декабря 2026, 19:16",
@@ -79460,267 +79624,6 @@
    ],
    "show_sources": true,
    "corroboration": 3
-  },
-  {
-   "id": "n10525",
-   "ai_assisted": true,
-   "slug": "solidcraft-upravliaet-3d-modeliami-cherez-ai-assistenty",
-   "source": "root.cz",
-   "original_url": "https://www.root.cz/clanky/softwarova-sklizen-16-12-2026-parametricky-3d-cad-pro-strojirenstvi-a-konstrukci/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-   "top": false,
-   "tags": [
-    "it",
-    "cesko"
-   ],
-   "published_at": "2026-12-17T00:48:30.994689+01:00",
-   "time": {
-    "ru": "5 дней назад",
-    "uk": "5 днів тому"
-   },
-   "date": {
-    "ru": "17 декабря 2026, 00:48",
-    "uk": "17 грудня 2026, 00:48"
-   },
-   "ru": {
-    "title": "SolidCraft управляет 3D-моделями через AI-ассистенты",
-    "lede": "Свежий выпуск регулярного обзора программного обеспечения принёс подборку интересных новинок и обновлений для Linux, Windows и macOS.",
-    "meta_description": "Обзор свежего программного обеспечения: параметрическая 3D-сапр с поддержкой AI, менеджер задач GTasks, почтовый клиент TideMail и утилита для игровых мышей OpenMouse.",
-    "paras": [
-     "<p>Выпуск программного обзора открывает система <b>SolidCraft</b>. Это параметрический 3D CAD инструмент, созданный для машиностроительного проектирования и конструирования механических деталей. Он позволяет создавать двухмерные эскизы с геометрическими связями и размерами, а также выполнять моделирование через выдавливание, вращение, протяжку, скругление или создание резьбы и отверстий. Кроме того, система поддерживает сборки с заданием связей между компонентами, симуляцию движения, проверку на столкновения и расчет массы.</p>",
-     "<p>В приложении есть модуль для работы с листовым металлом с развертками, создание чертежей с размерами и экспорт в PDF или DXF. Поддерживаются форматы STEP, IGES, STL, 3MF и OBJ, а также подготовка моделей к 3D-печати. Особенностью программы стал интегрированный MCP сервер, который позволяет управлять CAD через AI ассистенты для создания конструктивных элементов или измерения геометрии. Программа доступна для Linux, Windows и macOS, а также запускается прямо в браузере.</p>",
-     "<p>Для управления задачами предназначен простой менеджер <b>GTasks</b>, созданный с использованием GTK4 и Libadwaita для работы с Google Tasks в среде GNOME. Синхронизация выполняется через официальный API, а учетные записи подключаются через GNOME Online Accounts. Приложение работает и автономно без учетной записи Google благодаря поддержке локальных списков. Здесь можно делить задачи на списки, создавать подзадачи, указывать сроки и заметки, однако повторяющиеся задачи, вложения и звездочки не поддерживаются.</p>",
-     "<p>Почтовый клиент для командной строки <b>TideMail</b> предлагает текстовый интерфейс, напоминающий классические почтовые приложения. Написанный на языке Go, он позволяет управлять несколькими учетными записями вроде Gmail, Yahoo, iCloud, Outlook и любыми IMAP-серверами. Пользователям доступны единая папка входящих, метки, поиск, отсрочка сообщений, черновики, вложения и отложенная отправка писем.</p>",
-     "<p>В терминале программа поддерживает уведомления, управление мышью и показ картинок, если это позволяет эмулятор. Также предусмотрены проверка правописания, темы оформления и опциональные функции искусственного интеллекта для суммирования писем, сортировки почты и проверки грамматики.</p>",
-     "<p>Инструмент <b>OpenMouse</b> для настройки игровых мышей получил нативную поддержку Linux как альтернатива проприетарному софту производителей. Утилита работает с 276 моделями мышей от 43 брендов, включая Logitech, Razer, Corsair, SteelSeries, Keychron и Glorious. Она позволяет настраивать чувствительность DPI, частоту опроса, высоту отрыва сенсора, кнопки, макросы, профили и RGB-подсветку.</p>",
-     "<p>Написанное на Rust приложение также умеет следить за зарядом батареи, автоматически переключать игровые профили и содержит собственный редактор тем Theme Studio. Постепенно проект расширяется также на настройку игровых клавиатур.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Какие операционные системы поддерживает SolidCraft?",
-      "a": "Программа доступна для Linux, Windows и macOS, а также может запускаться в веб-браузере."
-     },
-     {
-      "q": "Сколько моделей мышей поддерживает OpenMouse?",
-      "a": "Утилита поддерживает 276 моделей мышей от 43 различных брендов."
-     }
-    ],
-    "impact": "Обзор полезного софта познакомит пользователей с актуальными версиями инструментов для проектирования, работы с почтой, задачами и периферией.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Система SolidCraft поддерживает сборки с заданием связей между компонентами, симуляцию движения, проверку на столкновения и расчет массы.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Особенностью SolidCraft стал интегрированный MCP сервер для управления CAD через AI ассистенты.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Менеджер задач GTasks поддерживает работу в автономном режиме без учетной записи Google благодаря локальным спискам.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Утилита OpenMouse работает с 276 моделями мышей от 43 брендов и постепенно расширяется на настройку игровых клавиатур.",
-       "target": {
-        "block": 6,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [],
-     "checklist": {
-      "title": "Что умеют новые программы из обзора",
-      "items": [
-       {
-        "text": "Создавайте двухмерные эскизы, детали и сборки в параметрическом CAD инструменте SolidCraft.",
-        "target": {
-         "block": 1,
-         "paragraph": 1
-        }
-       },
-       {
-        "text": "Управляйте задачами Google Tasks или локальными списками через простой менеджер GTasks.",
-        "target": {
-         "block": 3,
-         "paragraph": 1
-        }
-       },
-       {
-        "text": "Работайте с почтой через командную строку с помощью почтового клиента TideMail.",
-        "target": {
-         "block": 4,
-         "paragraph": 1
-        }
-       },
-       {
-        "text": "Настраивайте чувствительность DPI, макросы и подсветку игровых мышей с помощью OpenMouse.",
-        "target": {
-         "block": 6,
-         "paragraph": 1
-        }
-       }
-      ]
-     },
-     "body_sha256": "e852772eceb103d965fa612c002af73d8960970f246a618e2cce7074c98a5d4a"
-    },
-    "context": {
-     "v": 1,
-     "before": "",
-     "assessment": "",
-     "refs": [],
-     "links": [],
-     "also": [
-      {
-       "slug": "meta-zapustila-v-chekhii-ii-agenta-muse-dlia-fonovykh-zadach",
-       "title": "Meta запустила в Чехии ИИ-агента Muse для фоновых задач",
-       "desc": "Meta запустила в Чехии и ЕС ИИ-агента Muse. Базовая версия бесплатна, платные тарифы от 411 крон. Узнайте, что умеет агент и какие функции остались в США.",
-       "date": "8 декабря 2026, 13:22",
-       "img": ""
-      },
-      {
-       "slug": "v-chekhii-vyshli-chetyre-instrumenta-dlia-linux-pod-litsenziei-mit",
-       "title": "В Чехии вышли четыре инструмента для Linux под лицензией MIT",
-       "desc": "25 ноября представили Crow, Narayanastra, mib и Poptato: управление Linux-серверами по SSH, поиск руткитов, редактор заметок до 1 MiB и запуск приложений…",
-       "date": "25 ноября 2026, 06:23",
-       "img": ""
-      }
-     ]
-    }
-   },
-   "uk": {
-    "title": "SolidCraft керує 3D-моделями через AI-асистенти",
-    "lede": "Свіжий випуск регулярного огляду програмного забезпечення приніс добірку цікавих новинок і оновлень для Linux, Windows і macOS.",
-    "meta_description": "Огляд свіжого програмного забезпечення: параметрична 3D-САПР з підтримкою AI, менеджер завдань GTasks, поштовий клієнт TideMail і утиліта для ігрових мишей OpenMouse.",
-    "paras": [
-     "<p>Випуск програмного огляду відкриває система <b>SolidCraft</b>. Це параметричний інструмент 3D CAD, створений для машинобудівного проєктування та конструювання механічних деталей. Він дозволяє створювати двовимірні ескізи з геометричними зв'язками й розмірами, а також виконувати моделювання через видавлювання, обертання, протягування, скруглення чи створення різьби та отворів. Крім того, система підтримує складання із заданням зв'язків між компонентами, симуляцію руху, перевірку на зіткнення та розрахунок маси.</p>",
-     "<p>У застосунку є модуль для роботи з листовим металом із розгортками, створення креслень із розмірами та експорт у PDF або DXF. Підтримуються формати STEP, IGES, STL, 3MF і OBJ, а також підготовка моделей до 3D-друку. Особливістю програми став інтегрований MCP-сервер, який дозволяє керувати CAD через AI-асистенти для створення конструктивних елементів або вимірювання геометрії. Програма доступна для Linux, Windows і macOS, а також запускається прямо в браузері.</p>",
-     "<p>Для керування завданнями призначений простий менеджер <b>GTasks</b>, створений із використанням GTK4 і Libadwaita для роботи з Google Tasks у середовищі GNOME. Синхронізація виконується через офіційний API, а облікові записи підключаються через GNOME Online Accounts. Застосунок працює й автономно без облікового запису Google завдяки підтримці локальних списків. Тут можна ділити завдання на списки, створювати підзавдання, вказувати терміни й нотатки, однак повторювані завдання, вкладення та зірочки не підтримуються.</p>",
-     "<p>Поштовий клієнт для командного рядка <b>TideMail</b> пропонує текстовий інтерфейс, що нагадує класичні поштові застосунки. Написаний мовою Go, він дозволяє керувати кількома обліковими записами на кшталт Gmail, Yahoo, iCloud, Outlook і будь-якими IMAP-серверами. Користувачам доступні єдина папка вхідних, мітки, пошук, відтермінування повідомлень, чернетки, вкладення й відкладене надсилання листів.</p>",
-     "<p>У терміналі програма підтримує сповіщення, керування мишею та показ зображень, якщо це дозволяє емулятор. Також передбачені перевірка правопису, теми оформлення й опційні функції штучного інтелекту для підсумовування листів, сортування пошти та перевірки граматики.</p>",
-     "<p>Інструмент <b>OpenMouse</b> для налаштування ігрових мишей отримав нативну підтримку Linux як альтернатива пропрієтарному софту виробників. Утиліта працює з 276 моделями мишей від 43 брендів, зокрема Logitech, Razer, Corsair, SteelSeries, Keychron і Glorious. Вона дозволяє налаштовувати чутливість DPI, частоту опитування, висоту відриву сенсора, кнопки, макроси, профілі та RGB-підсвічування.</p>",
-     "<p>Написаний на Rust застосунок також уміє стежити за зарядом батареї, автоматично перемикати ігрові профілі та містить власний редактор тем Theme Studio. Поступово проєкт розширюється також на налаштування ігрових клавіатур.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Які операційні системи підтримує SolidCraft?",
-      "a": "Програма доступна для Linux, Windows і macOS, а також може запускатися у веббраузері."
-     },
-     {
-      "q": "Скільки моделей мишей підтримує OpenMouse?",
-      "a": "Утиліта підтримує 276 моделей мишей від 43 різних брендів."
-     }
-    ],
-    "impact": "",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Система SolidCraft дозволяє створювати двовимірні ескізи, виконувати моделювання, симуляцію руху та перевірку на зіткнення.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Програма SolidCraft має інтегрований MCP-сервер для керування CAD через AI-асистенти.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Менеджер GTasks підтримує локальні списки для автономної роботи без облікового запису Google, проте не підтримує повторювані завдання, вкладення та зірочки.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Утиліта OpenMouse працює з 276 моделями мишей від 43 брендів як альтернатива пропрієтарному софту.",
-       "target": {
-        "block": 6,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [],
-     "checklist": {
-      "title": "Можливості нового програмного забезпечення",
-      "items": [
-       {
-        "text": "Створюйте двовимірні ескізи з геометричними зв'язками та виконуйте моделювання деталей у SolidCraft.",
-        "target": {
-         "block": 1,
-         "paragraph": 1
-        }
-       },
-       {
-        "text": "Керуйте CAD за допомогою AI-асистентів через інтегрований MCP-сервер у програмі SolidCraft.",
-        "target": {
-         "block": 2,
-         "paragraph": 1
-        }
-       },
-       {
-        "text": "Діліть завдання на списки, створюйте підзавдання та вказуйте терміни у менеджері GTasks.",
-        "target": {
-         "block": 3,
-         "paragraph": 1
-        }
-       },
-       {
-        "text": "Керуйте кількома поштовими обліковими записами через текстовий інтерфейс поштового клієнта TideMail.",
-        "target": {
-         "block": 4,
-         "paragraph": 1
-        }
-       },
-       {
-        "text": "Налаштовуйте чутливість DPI, макроси та RGB-підсвічування ігрових мишей за допомогою утиліти OpenMouse.",
-        "target": {
-         "block": 6,
-         "paragraph": 1
-        }
-       }
-      ]
-     },
-     "body_sha256": "8da38070c33d7eb341623556ee708107e709a037200607b638c66dff9eb25e2c"
-    },
-    "context": {
-     "v": 1,
-     "before": "",
-     "assessment": "",
-     "refs": [],
-     "links": [],
-     "also": [
-      {
-       "slug": "meta-zapustila-v-chekhii-ii-agenta-muse-dlia-fonovykh-zadach",
-       "title": "Meta запустила в Чехії ІІ-агента Muse для фонових завдань",
-       "desc": "Meta запустила в Чехії та ЄС ІІ-агента Muse. Базова версія безкоштовна, платні тарифи від 411 крон. Дізнайтеся, що вміє агент і які функції залишилися в…",
-       "date": "8 грудня 2026, 13:22",
-       "img": ""
-      },
-      {
-       "slug": "v-chekhii-vyshli-chetyre-instrumenta-dlia-linux-pod-litsenziei-mit",
-       "title": "У Чехії випустили чотири інструменти для Linux під ліцензією MIT",
-       "desc": "25 листопада представили Crow, Narayanastra, mib і Poptato: управління Linux-серверами по SSH, пошук руткітів, редактор нотаток до 1 MiB і запуск…",
-       "date": "25 листопада 2026, 06:23",
-       "img": ""
-      }
-     ]
-    }
-   },
-   "rank": 19.25
   }
  ],
  "stories": [
