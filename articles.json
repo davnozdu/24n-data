@@ -1,8 +1,225 @@
 {
- "updated_at": "2026-12-22T07:55:55+00:00",
+ "updated_at": "2026-12-22T08:29:40+00:00",
  "count": 300,
  "generated_by": "autopost",
  "articles": [
+  {
+   "id": "n10798",
+   "ai_assisted": true,
+   "slug": "zavod-zdas-pogasil-dolg-pered-1400-rabochimi-pri-vzyskanii-342-mln-kro",
+   "source": "nasregion.cz",
+   "original_url": "https://nasregion.cz/zdas-chce-pokracovat-ve-vyrobe-i-pres-exekuci-mzdy-zamestnancum-vyplatil-479028/",
+   "top": false,
+   "tags": [
+    "cesko",
+    "ekonomika"
+   ],
+   "published_at": "2026-12-22T09:29:39.389587+01:00",
+   "time": {
+    "ru": "только что",
+    "uk": "щойно"
+   },
+   "date": {
+    "ru": "22 декабря 2026, 09:29",
+    "uk": "22 грудня 2026, 09:29"
+   },
+   "ru": {
+    "title": "Завод Žďas погасил долг перед 1400 рабочими при взыскании 342 млн крон",
+    "lede": "Крупный работодатель края Высочины, машиностроительная компания Žďas, оказался под исполнительным производством на сумму свыше 342 миллионов крон. Несмотря на это, руководство и владелец заявляют о намерении сохранить завод, а зарплаты примерно 1400 сотрудникам уже выплачены.",
+    "meta_description": "Завод Žďas в крае Высочина выплатил зарплаты 1400 сотрудникам, несмотря на исполнительное производство на 342 млн крон. Владелец CITIC финансирует работу из собственных средств до заключения соглашения.",
+    "paras": [
+     "<p>По информации краевого управления, зарплаты примерно 1400 работникам были выплачены. Сам машиностроительный и металлургический завод Žďas - один из ключевых работодателей края Высочина - столкнулся с исполнительным производством на сумму более 342 миллионов крон.</p>",
+     "<p>Глава края Высочины Мартин Кукла (ANO) лично встретился с новым генеральным директором Žďas и представителем владельца, инвестиционной группы CITIC Europe Holdings. «Žďas имеет фундаментальное значение для экономики нашего региона и занятости в Ждярско. Я интересовался прежде всего уверенностью в рабочих местах и дальнейшими перспективами предприятия», заявил глава края. Он отметил, что оценил прямой диалог с руководством, которое представило конкретные шаги по стабилизации.</p>",
+     "<p>Краевое управление подтвердило, что владелец финансировал продолжение работы завода из собственных средств. Одновременно идут переговоры об урегулировании коммерческого спора, результатом которых должно стать прекращение исполнительного производства. Владелец ожидает заключения соглашения в ближайшие дни.</p>",
+     "<p>Кредитором в исполнительном производстве выступает компания Resalta Czech Republic. Кроме того, Žďas заложила банку Raiffeisenbank земельные участки и здания на территории завода - это обеспечение кредита на сумму до 286 миллионов крон.</p>",
+     "<p>В этом году Žďas отмечает 75 лет с начала производства: работа завода началась в 1951 году. Компания специализируется на формовочных машинах, гидравлических прессах, оборудовании для свободной ковки и переработки металлолома, правильных и контрольных линиях, а также на производстве отливок, поковок и слитков. Согласно прошлогоднему годовому отчёту, компания показала прибыль 101 миллион крон, а в 2024 году результат после налогообложения составил 42,9 миллиона крон. Владелец Žďas, CITIC Europe Holdings, входит в китайскую государственную группу CITIC Group Corporation.</p>"
+    ],
+    "faq": [
+     {
+      "q": "На какую сумму наложено исполнительное производство на Žďas?",
+      "a": "Свыше 342 миллионов крон."
+     },
+     {
+      "q": "Кто является кредитором в исполнительном производстве?",
+      "a": "Компания Resalta Czech Republic."
+     },
+     {
+      "q": "Сколько сотрудников работает на заводе Žďas?",
+      "a": "Примерно 1400 человек."
+     },
+     {
+      "q": "Когда начал работу завод Žďas?",
+      "a": "В 1951 году, в этом году он отмечает 75-летие."
+     }
+    ],
+    "impact": "Жителям края Высочины и особенно Žďárska это даёт уверенность в сохранении рабочих мест на одном из крупнейших предприятий региона: зарплаты 1400 сотрудникам выплачены, а владелец финансирует работу завода из собственных средств до заключения соглашения с кредитором.",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Зарплаты примерно 1400 работникам Žďas уже выплачены.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Завод столкнулся с исполнительным производством на сумму более 342 миллионов крон.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Владелец финансировал продолжение работы завода из собственных средств и ожидает соглашения о прекращении исполнительного производства в ближайшие дни.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Кредитором в исполнительном производстве выступает компания Resalta Czech Republic.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [
+      {
+       "term": "исполнительным производством",
+       "definition": "Принудительное взыскание долга, в рамках которого завод оказался под производством на сумму более 342 миллионов крон.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "term": "заложила",
+       "definition": "Передала банку земельные участки и здания на территории завода в качестве обеспечения кредита на сумму до 286 миллионов крон.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      }
+     ],
+     "checklist": null,
+     "body_sha256": "b70f804adfed1d317cad0ec2399089bff05d895a02cf0f1b05720b674551bc18"
+    },
+    "context": {
+     "v": 1,
+     "before": "",
+     "assessment": "",
+     "refs": [],
+     "links": [],
+     "also": [
+      {
+       "slug": "tomash-rashka-nazval-dolg-plokhim-gospodinom-dlia-biznesa",
+       "title": "Томаш Рашка назвал долг плохим господином для бизнеса",
+       "desc": "Владелец инвестиционной группы Натланд Томаш Рашка выступил на конференции Монеы Макер в Праге и рассказал о роли кредитов в бизнесе.",
+       "date": "30 ноября 2026, 16:28",
+       "img": "https://img.24n.cz/p/2026/11/tomash-rashka-nazval-dolg-plokhim-gospodinom-dlia-biznesa-5b4282969b682845.webp"
+      }
+     ]
+    }
+   },
+   "uk": {
+    "title": "Завод Žďas погасив борг перед 1400 робітниками попри стягнення 342 млн крон",
+    "lede": "Великий роботодавець краю Височина, машинобудівна компанія Žďas, опинилася під виконавчим провадженням на суму понад 342 мільйони крон. Попри це, керівництво та власник заявляють про намір зберегти завод, а зарплати приблизно 1400 співробітникам уже виплачені.",
+    "meta_description": "Завод Žďas у краї Височина виплатив зарплати 1400 співробітникам попри виконавче провадження на 342 млн крон. Власник CITIC фінансує роботу з власних коштів до укладення угоди.",
+    "paras": [
+     "<p>За інформацією крайового управління, зарплати приблизно 1400 працівникам були виплачені. Сам машинобудівний і металургійний завод Žďas - один із ключових роботодавців краю Височина - зіткнувся з виконавчим провадженням на суму понад 342 мільйони крон.</p>",
+     "<p>Глава краю Височина Мартін Кукла (ANO) особисто зустрівся з новим генеральним директором Žďas і представником власника, інвестиційної групи CITIC Europe Holdings. «Žďas має фундаментальне значення для економіки нашого регіону та зайнятості в Ждярсько. Я цікавився насамперед упевненістю в робочих місцях і подальшими перспективами підприємства», заявив глава краю. Він зазначив, що оцінив прямий діалог із керівництвом, яке представило конкретні кроки зі стабілізації.</p>",
+     "<p>Крайове управління підтвердило, що власник фінансував продовження роботи заводу з власних коштів. Водночас тривають переговори про врегулювання комерційного спору, результатом яких має стати припинення виконавчого провадження. Власник очікує укладення угоди найближчими днями.</p>",
+     "<p>Кредитором у виконавчому провадженні виступає компанія Resalta Czech Republic. Крім того, Žďas заставила банку Raiffeisenbank земельні ділянки та будівлі на території заводу - це забезпечення кредиту на суму до 286 мільйонів крон.</p>",
+     "<p>Цього року Žďas відзначає 75 років від початку виробництва: робота заводу почалася 1951 року. Компанія спеціалізується на формувальних машинах, гідравлічних пресах, обладнанні для вільного кування та переробки металобрухту, правильних і контрольних лініях, а також на виробництві виливків, поковок і зливків. Згідно з торішнім річним звітом, компанія показала прибуток 101 мільйон крон, а 2024 року результат після оподаткування становив 42,9 мільйона крон. Власник Žďas, CITIC Europe Holdings, входить до китайської державної групи CITIC Group Corporation.</p>"
+    ],
+    "faq": [
+     {
+      "q": "На яку суму накладено виконавче провадження на Žďas?",
+      "a": "Понад 342 мільйони крон."
+     },
+     {
+      "q": "Хто є кредитором у виконавчому провадженні?",
+      "a": "Компанія Resalta Czech Republic."
+     },
+     {
+      "q": "Скільки співробітників працює на заводі Žďas?",
+      "a": "Приблизно 1400 осіб."
+     },
+     {
+      "q": "Коли почав роботу завод Žďas?",
+      "a": "1951 року, цього року він відзначає 75-річчя."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Зарплати приблизно 1400 працівникам Žďas уже виплачені.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Завод зіткнувся з виконавчим провадженням на суму понад 342 мільйони крон.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Власник фінансував продовження роботи заводу з власних коштів і очікує угоди про припинення виконавчого провадження найближчими днями.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Кредитором у виконавчому провадженні виступає компанія Resalta Czech Republic.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [
+      {
+       "term": "виконавчим провадженням",
+       "definition": "Примусове стягнення боргу, у рамках якого завод опинився під провадженням на суму понад 342 мільйони крон.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      }
+     ],
+     "checklist": null,
+     "body_sha256": "b453b8c870edfca99ae2d3ed35b1238edfa82f94335f63bcc78d42442f293625"
+    },
+    "context": {
+     "v": 1,
+     "before": "",
+     "assessment": "",
+     "refs": [],
+     "links": [],
+     "also": [
+      {
+       "slug": "tomash-rashka-nazval-dolg-plokhim-gospodinom-dlia-biznesa",
+       "title": "Томаш Рашка назвав борг поганим господарем для бізнесу",
+       "desc": "Власник інвестиційної групи Natland Томаш Рашка виступив на конференції Money Maker у Празі та розповів про роль кредитів у бізнесі.",
+       "date": "30 листопада 2026, 16:28",
+       "img": "https://img.24n.cz/p/2026/11/tomash-rashka-nazval-dolg-plokhim-gospodinom-dlia-biznesa-5b4282969b682845.webp"
+      }
+     ]
+    }
+   },
+   "rank": 95.0,
+   "image_url": "https://img.24n.cz/p/2026/12/zavod-zdas-pogasil-dolg-pered-1400-rabochimi-pri-vzyskanii-3-4a45939795aa44ae.webp",
+   "image_w": 1600,
+   "image_h": 1067
+  },
   {
    "id": "n10797",
    "ai_assisted": true,
@@ -16,8 +233,8 @@
    ],
    "published_at": "2026-12-22T08:55:54.182741+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "33 минуты назад",
+    "uk": "33 хвилини тому"
    },
    "date": {
     "ru": "22 декабря 2026, 08:55",
@@ -265,8 +482,8 @@
    ],
    "published_at": "2026-12-22T08:55:54.182741+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "33 минуты назад",
+    "uk": "33 хвилини тому"
    },
    "date": {
     "ru": "22 декабря 2026, 08:55",
@@ -502,8 +719,8 @@
    ],
    "published_at": "2026-12-22T08:24:30.751855+01:00",
    "time": {
-    "ru": "31 минуту назад",
-    "uk": "31 хвилину тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "22 декабря 2026, 08:24",
@@ -820,8 +1037,8 @@
    ],
    "published_at": "2026-12-22T07:24:09.695908+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "22 декабря 2026, 07:24",
@@ -1234,8 +1451,8 @@
    ],
    "published_at": "2026-12-22T07:24:09.695908+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "22 декабря 2026, 07:24",
@@ -1477,8 +1694,8 @@
    ],
    "published_at": "2026-12-22T07:24:09.695908+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "22 декабря 2026, 07:24",
@@ -2655,8 +2872,8 @@
    ],
    "published_at": "2026-12-22T06:17:49.603454+01:00",
    "time": {
-    "ru": "2 часа назад",
-    "uk": "2 години тому"
+    "ru": "3 часа назад",
+    "uk": "3 години тому"
    },
    "date": {
     "ru": "22 декабря 2026, 06:17",
@@ -2983,7 +3200,7 @@
      ]
     }
    },
-   "rank": 85.0,
+   "rank": 84.758,
    "image_url": "https://img.24n.cz/p/2026/12/babish-otmenil-indeksatsiiu-dorozhnykh-sborov-na-2027-god-689893123debc0d0.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/babish-otmenil-indeksatsiiu-dorozhnykh-sborov-na-2027-god-fb03fb0c6ad8e452.webp",
@@ -3037,8 +3254,8 @@
    ],
    "published_at": "2026-12-22T06:17:49.603454+01:00",
    "time": {
-    "ru": "2 часа назад",
-    "uk": "2 години тому"
+    "ru": "3 часа назад",
+    "uk": "3 години тому"
    },
    "date": {
     "ru": "22 декабря 2026, 06:17",
@@ -3356,7 +3573,7 @@
      ]
     }
    },
-   "rank": 115.0,
+   "rank": 114.672,
    "thread": {
     "slug": "gripp-v-chekhii-i-prazdnichnye-infarkty",
     "title": {
@@ -3574,7 +3791,7 @@
      ]
     }
    },
-   "rank": 44.883,
+   "rank": 44.517,
    "image_url": "https://img.24n.cz/p/2026/12/milliarder-tykach-nazval-glupostiu-ozhidanie-pribyli-ot-futb-987e9f577ef58a80.webp",
    "image_w": 1366,
    "image_h": 768
@@ -3761,7 +3978,7 @@
      ]
     }
    },
-   "rank": 79.791,
+   "rank": 79.141,
    "thread": {
     "slug": "spor-vokrug-terrikona-hermanice",
     "title": {
@@ -3959,7 +4176,7 @@
      "body_sha256": "6e79a419a8997946742c123fd84fc97ee509597e26fc7ec66d4c179257ed1d3d"
     }
    },
-   "rank": 84.778,
+   "rank": 84.088,
    "image_url": "https://img.24n.cz/p/2026/12/liniiu-iz-plzeni-na-iug-chekhii-sproektiruiut-metroprojekt-i-296ebc650e51e82a.webp",
    "image_w": 620,
    "image_h": 349
@@ -3977,8 +4194,8 @@
    ],
    "published_at": "2026-12-22T05:13:19.744028+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "22 декабря 2026, 05:13",
@@ -4190,7 +4407,7 @@
      ]
     }
    },
-   "rank": 79.18
+   "rank": 78.53
   },
   {
    "id": "n10782",
@@ -4205,8 +4422,8 @@
    ],
    "published_at": "2026-12-22T04:11:29.474946+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 04:11",
@@ -4520,7 +4737,7 @@
      ]
     }
    },
-   "rank": 97.486,
+   "rank": 96.674,
    "image_url": "https://img.24n.cz/p/2026/12/strakhovki-chekhii-s-ianvaria-platiat-za-belye-plomby-spros-4ecdce80e6c24d0c.webp",
    "image_w": 1366,
    "image_h": 768
@@ -4853,7 +5070,7 @@
      ]
     }
    },
-   "rank": 87.04,
+   "rank": 86.309,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -5235,7 +5452,7 @@
      ]
     }
    },
-   "rank": 71.383
+   "rank": 70.774
   },
   {
    "id": "n10779",
@@ -5250,8 +5467,8 @@
    ],
    "published_at": "2026-12-22T02:02:04.045973+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 02:02",
@@ -5563,7 +5780,7 @@
      ]
     }
    },
-   "rank": 84.933,
+   "rank": 84.202,
    "image_url": "https://img.24n.cz/p/2026/12/puls-s-umnykh-chasov-stal-ulikoi-v-sude-nad-ubiitsami-kutsii-71c08d0d4a752669.webp",
    "image_w": 620,
    "image_h": 349
@@ -5768,7 +5985,7 @@
      ]
     }
    },
-   "rank": 51.5,
+   "rank": 51.053,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskaia-slaviia-proigrala-gavirzhovu-so-schetom-5-6-264bcf3f9f8174db.webp",
    "image_w": 1366,
    "image_h": 768
@@ -5979,7 +6196,7 @@
      ]
     }
    },
-   "rank": 70.227,
+   "rank": 69.617,
    "story": [
     {
      "slug": "kholding-eph-daniela-krshetinskogo-otsenili-v-561-mlrd-kron",
@@ -6009,8 +6226,8 @@
    ],
    "published_at": "2026-12-22T00:57:24.526305+01:00",
    "time": {
-    "ru": "7 часов назад",
-    "uk": "7 годин тому"
+    "ru": "8 часов назад",
+    "uk": "8 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 00:57",
@@ -6168,7 +6385,7 @@
      ]
     }
    },
-   "rank": 51.048,
+   "rank": 50.601,
    "image_url": "https://img.24n.cz/p/2026/12/marilyn-manson-vystupit-na-mustang-arene-v-ostrave-10-iiunia-77b20fe8098b46b4.webp",
    "image_w": 1600,
    "image_h": 902
@@ -6186,8 +6403,8 @@
    ],
    "published_at": "2026-12-22T00:57:24.526305+01:00",
    "time": {
-    "ru": "7 часов назад",
-    "uk": "7 годин тому"
+    "ru": "8 часов назад",
+    "uk": "8 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 00:57",
@@ -6381,7 +6598,7 @@
      ]
     }
    },
-   "rank": 67.29,
+   "rank": 66.701,
    "image_url": "https://img.24n.cz/p/2026/12/chekhiia-sygraet-s-tailandom-v-kubke-billi-dzhin-king-9-apre-9ae101853f64addf.webp",
    "image_w": 620,
    "image_h": 349
@@ -6399,8 +6616,8 @@
    ],
    "published_at": "2026-12-22T00:57:24.526305+01:00",
    "time": {
-    "ru": "7 часов назад",
-    "uk": "7 годин тому"
+    "ru": "8 часов назад",
+    "uk": "8 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 00:57",
@@ -6668,7 +6885,7 @@
      ]
     }
    },
-   "rank": 60.329,
+   "rank": 59.801,
    "video": {
     "kind": "iframe",
     "url": "https://www.youtube-nocookie.com/embed/n-xX5zbjYvc"
@@ -6686,8 +6903,8 @@
    ],
    "published_at": "2026-12-22T00:57:24.526305+01:00",
    "time": {
-    "ru": "7 часов назад",
-    "uk": "7 годин тому"
+    "ru": "8 часов назад",
+    "uk": "8 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 00:57",
@@ -6877,7 +7094,7 @@
      "body_sha256": "c29b583ab7edd8df9866dc0903f811f8be3853a8e6a16c5442b684ee33cb267a"
     }
    },
-   "rank": 69.61,
+   "rank": 69.001,
    "video": {
     "kind": "iframe",
     "url": "https://www.youtube-nocookie.com/embed/LnzuMJLZRdU"
@@ -6897,8 +7114,8 @@
    ],
    "published_at": "2026-12-22T00:23:12.925239+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "22 декабря 2026, 00:23",
@@ -7124,7 +7341,7 @@
      ]
     }
    },
-   "rank": 82.792,
+   "rank": 82.06,
    "story": [
     {
      "slug": "bukhgalteriia-stala-it-professiei-kompanii-ishchut-razrabotchikov-i-an",
@@ -7154,8 +7371,8 @@
    ],
    "published_at": "2026-12-21T22:11:27.856308+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "21 декабря 2026, 22:11",
@@ -7341,7 +7558,7 @@
      ]
     }
    },
-   "rank": 84.378,
+   "rank": 83.606,
    "thread": {
     "slug": "prazhskii-aeroport-bez-direktora-i-rekord-passazhirov",
     "title": {
@@ -7386,8 +7603,8 @@
    ],
    "published_at": "2026-12-21T22:11:27.856308+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "21 декабря 2026, 22:11",
@@ -7561,7 +7778,7 @@
      ]
     }
    },
-   "rank": 79.937,
+   "rank": 79.206,
    "image_url": "https://img.24n.cz/p/2026/12/bolnitsa-homolka-otkryla-novuiu-kukhniu-za-170-millionov-kro-b35fb43f0aefd866.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/bolnitsa-homolka-otkryla-novuiu-kukhniu-za-170-millionov-kro-b431d4ab7290cb5c.webp"
@@ -7789,7 +8006,7 @@
      ]
     }
    },
-   "rank": 79.255,
+   "rank": 78.524,
    "image_url": "https://img.24n.cz/p/2026/12/petr-matsinka-predlozhil-sdelat-zaprosy-v-gosorgany-platnymi-d39a0c4895fb3355.webp",
    "image_w": 1200,
    "image_h": 674
@@ -7960,7 +8177,7 @@
      ]
     }
    },
-   "rank": 88.062,
+   "rank": 87.249,
    "image_url": "https://img.24n.cz/p/2026/12/uchastok-ratushi-pragi-10-prodali-za-milliard-i-obiavili-kon-2de7fb0474840ad3.webp",
    "images": [
     "https://www.nasepraha.cz/wp-content/uploads/2026/12/vlasta-820x590.jpg"
@@ -7981,8 +8198,8 @@
    ],
    "published_at": "2026-12-21T21:06:57.666019+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "21 декабря 2026, 21:06",
@@ -8238,7 +8455,7 @@
      ]
     }
    },
-   "rank": 95.993,
+   "rank": 95.099,
    "thread": {
     "slug": "alza-vozobnovila-vydachu-retsepturnykh-lekarstv",
     "title": {
@@ -8529,7 +8746,7 @@
      ]
     }
    },
-   "rank": 86.452,
+   "rank": 85.639,
    "image_url": "https://img.24n.cz/p/2026/12/lipavskii-vstupit-v-ods-i-uidet-iz-politiki-v-2027-godu-c9ff4c295464dc73.webp",
    "image_w": 630,
    "image_h": 350
@@ -8546,8 +8763,8 @@
    ],
    "published_at": "2026-12-21T20:00:31.333823+01:00",
    "time": {
-    "ru": "12 часов назад",
-    "uk": "12 годин тому"
+    "ru": "13 часов назад",
+    "uk": "13 годин тому"
    },
    "date": {
     "ru": "21 декабря 2026, 20:00",
@@ -8793,7 +9010,7 @@
      ]
     }
    },
-   "rank": 59.967,
+   "rank": 59.398,
    "story": [
     {
      "slug": "politsiia-zaderzhala-chetyrekh-chelovek-v-khode-reida-v-khomutovske-by",
@@ -8823,8 +9040,8 @@
    ],
    "published_at": "2026-12-21T19:28:56.359784+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "21 декабря 2026, 19:28",
@@ -9050,7 +9267,7 @@
      ]
     }
    },
-   "rank": 67.925,
+   "rank": 67.275,
    "image_url": "https://img.24n.cz/p/2026/12/sotni-zhelaiushchikh-zapisalis-na-platnye-onkoosmotry-v-brno-cca42726466cdb5a.webp",
    "image_w": 620,
    "image_h": 349
@@ -9068,8 +9285,8 @@
    ],
    "published_at": "2026-12-21T19:28:56.359784+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "21 декабря 2026, 19:28",
@@ -9454,7 +9671,7 @@
      ]
     }
    },
-   "rank": 101.887,
+   "rank": 100.912,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -9539,8 +9756,8 @@
    ],
    "published_at": "2026-12-21T18:57:29.204584+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "21 декабря 2026, 18:57",
@@ -9768,7 +9985,7 @@
      ]
     }
    },
-   "rank": 63.112
+   "rank": 62.502
   },
   {
    "id": "n10760",
@@ -9784,8 +10001,8 @@
    ],
    "published_at": "2026-12-21T18:57:29.204584+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "21 декабря 2026, 18:57",
@@ -9957,7 +10174,7 @@
      ]
     }
    },
-   "rank": 79.942,
+   "rank": 79.17,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskie-veterinary-oshtrafovali-prodavtsov-karpov-na-33-ty-0588fe023ff136e2.webp",
    "image_w": 1366,
    "image_h": 768
@@ -10019,7 +10236,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 68.502,
+   "rank": 67.836,
    "forecast": true
   },
   {
@@ -10035,8 +10252,8 @@
    ],
    "published_at": "2026-12-21T18:26:14.725640+01:00",
    "time": {
-    "ru": "14 часов назад",
-    "uk": "14 годин тому"
+    "ru": "15 часов назад",
+    "uk": "15 годин тому"
    },
    "date": {
     "ru": "21 декабря 2026, 18:26",
@@ -10238,7 +10455,7 @@
      ]
     }
    },
-   "rank": 70.887,
+   "rank": 70.197,
    "image_url": "https://img.24n.cz/p/2026/12/pozhar-v-pardubitse-unichtozhil-piat-gruzovikov-na-100-milli-c5777438c2ed513b.webp",
    "image_w": 1280,
    "image_h": 720
@@ -10593,7 +10810,7 @@
      ]
     }
    },
-   "rank": 66.128
+   "rank": 65.478
   },
   {
    "id": "n10756",
@@ -10608,8 +10825,8 @@
    ],
    "published_at": "2026-12-21T17:22:48.048820+01:00",
    "time": {
-    "ru": "15 часов назад",
-    "uk": "15 годин тому"
+    "ru": "16 часов назад",
+    "uk": "16 годин тому"
    },
    "date": {
     "ru": "21 декабря 2026, 17:22",
@@ -10739,7 +10956,7 @@
      "body_sha256": "5ec4fc2fec45ad68018c77ea0444ca5ace6459adc2920eb5c34179ef2b97b747"
     }
    },
-   "rank": 81.869
+   "rank": 81.057
   },
   {
    "id": "n10755",
@@ -10944,7 +11161,7 @@
      "also": []
     }
    },
-   "rank": 93.264,
+   "rank": 92.33,
    "story": [
     {
      "slug": "polomka-pravitelstvennogo-airbus-sorvala-delovuiu-poezdku-cheshskoi-de",
@@ -11093,7 +11310,7 @@
      "body_sha256": "61c32ee571f9d72355d6ef574ed8aaca1af598c9e69c04616bd195b6862c2a01"
     }
    },
-   "rank": 71.639
+   "rank": 70.908
   },
   {
    "id": "n10753",
@@ -11324,7 +11541,7 @@
      ]
     }
    },
-   "rank": 75.619,
+   "rank": 74.847,
    "image_url": "https://img.24n.cz/p/2026/12/sozdatel-beat-saber-ilavskii-sobral-igru-za-dva-dnia-s-pomos-1299794f8ad43c4b.webp",
    "video": {
     "kind": "iframe",
@@ -11346,8 +11563,8 @@
    ],
    "published_at": "2026-12-21T15:17:03.195745+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "21 декабря 2026, 15:17",
@@ -11487,7 +11704,7 @@
      ]
     }
    },
-   "rank": 78.842
+   "rank": 78.03
   },
   {
    "id": "n10751",
@@ -11503,8 +11720,8 @@
    ],
    "published_at": "2026-12-21T15:17:03.195745+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "21 декабря 2026, 15:17",
@@ -11854,7 +12071,7 @@
      ]
     }
    },
-   "rank": 82.784,
+   "rank": 81.931,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -12174,7 +12391,7 @@
      ]
     }
    },
-   "rank": 93.778,
+   "rank": 92.803,
    "image_url": "https://img.24n.cz/p/2026/12/mintrud-chekhii-otchitalsia-o-vyplate-vsekh-rozhdestvenskikh-f547dd380e653f38.webp",
    "image_w": 1200,
    "image_h": 675
@@ -12472,7 +12689,7 @@
      ]
     }
    },
-   "rank": 66.426,
+   "rank": 65.736,
    "image_url": "https://img.24n.cz/p/2026/12/praga-s-23-po-31-dekabria-budet-chashche-vyvozit-razdelnyi-m-793066c032631139.webp",
    "image_w": 1366,
    "image_h": 768
@@ -12879,7 +13096,7 @@
      ]
     }
    },
-   "rank": 70.334,
+   "rank": 69.602,
    "thread": {
     "slug": "money-maker-2026-i-investitsii-v-anthropic",
     "title": {
@@ -12965,8 +13182,8 @@
    ],
    "published_at": "2026-12-21T14:15:08.394562+01:00",
    "time": {
-    "ru": "18 часов назад",
-    "uk": "18 годин тому"
+    "ru": "19 часов назад",
+    "uk": "19 годин тому"
    },
    "date": {
     "ru": "21 декабря 2026, 14:15",
@@ -13346,7 +13563,7 @@
      ]
     }
    },
-   "rank": 81.219,
+   "rank": 80.366,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -13747,7 +13964,7 @@
      ]
     }
    },
-   "rank": 84.173,
+   "rank": 83.279,
    "thread": {
     "slug": "otvetstvennost-sudei-i-prokurorov",
     "title": {
@@ -13795,8 +14012,8 @@
    ],
    "published_at": "2026-12-21T13:06:17.502807+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "21 декабря 2026, 13:06",
@@ -13950,7 +14167,7 @@
      "body_sha256": "6342456677c97d54d66320fc52f2d706edb65f0fc8ecff4eb6c6336e31ce8561"
     }
    },
-   "rank": 34.062,
+   "rank": 33.697,
    "image_url": "https://img.24n.cz/p/2026/12/pisatel-arnosht-lustig-otrazil-v-knigakh-uzhasy-kontslagerei-f2f52e82a688c9f0.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/pisatel-arnosht-lustig-otrazil-v-knigakh-uzhasy-kontslagerei-eb981f4859c9a5e6.webp",
@@ -13994,8 +14211,8 @@
    ],
    "published_at": "2026-12-21T13:06:17.502807+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "21 декабря 2026, 13:06",
@@ -14199,7 +14416,7 @@
      ]
     }
    },
-   "rank": 79.479,
+   "rank": 78.626,
    "image_url": "https://img.24n.cz/p/2026/12/ustetskii-krai-sozdast-zapas-diztopliva-na-tri-dnia-blekauta-99f989c6456f1868.webp",
    "image_w": 1200,
    "image_h": 675
@@ -14527,7 +14744,7 @@
      "also": []
     }
    },
-   "rank": 63.736,
+   "rank": 63.045,
    "story": [
     {
      "slug": "tsena-zolota-v-sentiabre-2026-pochemu-metall-rezko-podeshevel",
@@ -14557,8 +14774,8 @@
    ],
    "published_at": "2026-12-21T12:01:26.752700+01:00",
    "time": {
-    "ru": "20 часов назад",
-    "uk": "20 годин тому"
+    "ru": "21 час назад",
+    "uk": "21 годину тому"
    },
    "date": {
     "ru": "21 декабря 2026, 12:01",
@@ -14762,7 +14979,7 @@
      ]
     }
    },
-   "rank": 74.133
+   "rank": 73.321
   },
   {
    "id": "n10741",
@@ -15063,7 +15280,7 @@
      ]
     }
    },
-   "rank": 69.73,
+   "rank": 68.958,
    "image_url": "https://img.24n.cz/p/2026/12/dzhek-dorsi-perestroil-block-pod-ii-posle-uvolneniia-40-shta-f190707dd3dc54a7.webp",
    "video": {
     "kind": "iframe",
@@ -15085,8 +15302,8 @@
    ],
    "published_at": "2026-12-21T10:58:47.107448+01:00",
    "time": {
-    "ru": "21 час назад",
-    "uk": "21 годину тому"
+    "ru": "22 часа назад",
+    "uk": "22 години тому"
    },
    "date": {
     "ru": "21 декабря 2026, 10:58",
@@ -15282,7 +15499,7 @@
      "body_sha256": "cba1587fadea6a4f0378d5dae46f31d7ee1af31c136a7d2ac72bac7936e54274"
     }
    },
-   "rank": 68.993,
+   "rank": 68.221,
    "image_url": "https://img.24n.cz/p/2026/12/v-chekhii-zapretili-feierverki-blizhe-250-metrov-ot-bolnits-9506147717509baa.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/v-chekhii-zapretili-feierverki-blizhe-250-metrov-ot-bolnits-2e17d2c4c459d7ee.webp"
@@ -15315,8 +15532,8 @@
    ],
    "published_at": "2026-12-21T10:58:47.107448+01:00",
    "time": {
-    "ru": "21 час назад",
-    "uk": "21 годину тому"
+    "ru": "22 часа назад",
+    "uk": "22 години тому"
    },
    "date": {
     "ru": "21 декабря 2026, 10:58",
@@ -15498,7 +15715,7 @@
      "also": []
     }
    },
-   "rank": 76.256,
+   "rank": 75.403,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-chekhii-obvinila-piaterykh-v-torgovle-liudmi-i-tru-2c8cd1d4983dead8.webp",
    "video": {
     "kind": "iframe",
@@ -15521,8 +15738,8 @@
    ],
    "published_at": "2026-12-21T10:24:58.450185+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "21 декабря 2026, 10:24",
@@ -15828,7 +16045,7 @@
      ]
     }
    },
-   "rank": 75.401,
+   "rank": 74.548,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -15913,8 +16130,8 @@
    ],
    "published_at": "2026-12-21T10:24:58.450185+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "21 декабря 2026, 10:24",
@@ -16086,7 +16303,7 @@
      ]
     }
    },
-   "rank": 59.244,
+   "rank": 58.573,
    "image_url": "https://img.24n.cz/p/2026/11/pozhar-unichtozhil-kiosk-na-iarmarke-v-brno-ogon-zadel-sosed-a5bace3f02b654ae.webp",
    "image_w": 630,
    "image_h": 350
@@ -16263,7 +16480,7 @@
      ]
     }
    },
-   "rank": 35.535,
+   "rank": 35.129,
    "image_url": "https://img.24n.cz/p/2026/12/v-gradetse-kralove-postavili-steinbeka-v-stile-vesterna-4680c7a0f1a177b5.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/v-gradetse-kralove-postavili-steinbeka-v-stile-vesterna-f4e1c5402d8d9929.webp",
@@ -16513,7 +16730,7 @@
      ]
     }
    },
-   "rank": 35.535,
+   "rank": 35.129,
    "image_url": "https://img.24n.cz/p/2026/12/v-mysliborzhitsi-otkryli-dom-sviatoi-anezhki-dlia-nuzhdaiush-026d550d9485af48.webp",
    "image_w": 620,
    "image_h": 349
@@ -16834,7 +17051,7 @@
      ]
     }
    },
-   "rank": 78.178,
+   "rank": 77.284,
    "thread": {
     "slug": "rasshirenie-zapreta-na-pirotekhniku-v-prage",
     "title": {
@@ -17049,7 +17266,7 @@
      "also": []
     }
    },
-   "rank": 67.517
+   "rank": 66.745
   },
   {
    "id": "n10732",
@@ -17063,8 +17280,8 @@
    ],
    "published_at": "2026-12-21T09:18:49.956537+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "21 декабря 2026, 09:18",
@@ -17294,7 +17511,7 @@
      ]
     }
    },
-   "rank": 70.218
+   "rank": 69.406
   },
   {
    "id": "n10731",
@@ -17541,7 +17758,7 @@
      ]
     }
    },
-   "rank": 52.052,
+   "rank": 51.443,
    "thread": {
     "slug": "biudzhetnyi-krizis-goroda-ash",
     "title": {
@@ -17756,7 +17973,7 @@
      "body_sha256": "cb72412ca670315214711886ebf3238b98eddc2f1ccec9a2f03862912791b5e0"
     }
    },
-   "rank": 55.523
+   "rank": 54.873
   },
   {
    "id": "n10729",
@@ -18007,7 +18224,7 @@
      ]
     }
    },
-   "rank": 65.155,
+   "rank": 64.383,
    "thread": {
     "slug": "vozvrat-eet-i-zapusk-eet-2-0",
     "title": {
@@ -18329,7 +18546,7 @@
      ]
     }
    },
-   "rank": 58.296,
+   "rank": 57.606,
    "image_url": "https://img.24n.cz/p/2026/12/gosudarstvo-sozdalo-40-mest-dlia-invalidov-za-desiat-let-fd8a702842d175e2.webp",
    "image_w": 1200,
    "image_h": 675
@@ -18530,7 +18747,7 @@
      ]
     }
    },
-   "rank": 74.596
+   "rank": 73.702
   },
   {
    "id": "n10726",
@@ -18753,7 +18970,7 @@
      ]
     }
    },
-   "rank": 63.701,
+   "rank": 62.929,
    "image_url": "https://img.24n.cz/p/2026/12/wienerberger-rasshirit-park-robotov-wltr-do-36-mashin-96467be76c7eb9ed.webp",
    "video": {
     "kind": "iframe",
@@ -19048,7 +19265,7 @@
      "body_sha256": "29a8925a652a01d378a218dacba21ab025cc1513ffe396695c9d5411746792e3"
     }
    },
-   "rank": 40.232,
+   "rank": 39.745,
    "image_url": "https://img.24n.cz/p/2026/12/kompaniia-micro-predstavila-mini-suv-microverdi-deshevle-370-948485d8cae9f148.webp",
    "video": {
     "kind": "iframe",
@@ -19318,7 +19535,7 @@
      ]
     }
    },
-   "rank": 49.196,
+   "rank": 48.586,
    "image_url": "https://img.24n.cz/p/2026/12/v-rozhnove-pod-radgoshtem-nachali-vozvodit-kulturnyi-tsentr-7a52bf834e64d60d.webp",
    "image_w": 620,
    "image_h": 349
@@ -19724,7 +19941,7 @@
      ]
     }
    },
-   "rank": 59.035,
+   "rank": 58.304,
    "thread": {
     "slug": "gololeditsa-i-ledianoi-dozhd-v-chekhii",
     "title": {
@@ -20078,7 +20295,7 @@
      ]
     }
    },
-   "rank": 64.857,
+   "rank": 64.044,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -20344,7 +20561,7 @@
      ]
     }
    },
-   "rank": 61.614
+   "rank": 60.842
   },
   {
    "id": "n10720",
@@ -20641,7 +20858,7 @@
      ]
     }
    },
-   "rank": 51.239,
+   "rank": 50.589,
    "image_url": "https://img.24n.cz/p/2026/12/ornitologi-nazvali-glavnye-oshibki-pri-zimnei-podkormke-ptit-a2c55ca120c6a9eb.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/ornitologi-nazvali-glavnye-oshibki-pri-zimnei-podkormke-ptit-5b7165cb009d83d8.webp"
@@ -21033,7 +21250,7 @@
      ]
     }
    },
-   "rank": 60.847,
+   "rank": 60.075,
    "thread": {
     "slug": "gololeditsa-i-ledianoi-dozhd-v-chekhii",
     "title": {
@@ -21351,7 +21568,7 @@
      ]
     }
    },
-   "rank": 60.079,
+   "rank": 59.307,
    "story": [
     {
      "slug": "praga-8-razdast-rybii-sup-18-21-i-22-dekabria",
@@ -21580,7 +21797,7 @@
      ]
     }
    },
-   "rank": 52.387
+   "rank": 51.696
   },
   {
    "id": "n10716",
@@ -21806,7 +22023,7 @@
      ]
     }
    },
-   "rank": 39.536,
+   "rank": 39.007,
    "thread": {
     "slug": "premery-kino-do-kontsa-2026",
     "title": {
@@ -22158,7 +22375,7 @@
      ]
     }
    },
-   "rank": 49.73
+   "rank": 49.039
   },
   {
    "id": "n10714",
@@ -22278,7 +22495,7 @@
      ]
     }
    },
-   "rank": 52.655,
+   "rank": 51.924,
    "image_url": "https://img.24n.cz/p/2026/12/martina-nacheradska-nazvala-pravila-zashchity-pitomtsev-ot-s-6fea5edfba5d43f3.webp",
    "image_w": 600,
    "image_h": 315
@@ -22555,7 +22772,7 @@
      ]
     }
    },
-   "rank": 39.082
+   "rank": 38.913
   },
   {
    "id": "n10712",
@@ -22777,7 +22994,7 @@
      ]
     }
    },
-   "rank": 55.299
+   "rank": 54.487
   },
   {
    "id": "n10711",
@@ -22952,7 +23169,7 @@
      "also": []
     }
    },
-   "rank": 40.288,
+   "rank": 39.679,
    "story": [
     {
      "slug": "prezident-chekhii-petr-pavel-kritikuet-pravitelstvo-babisha",
@@ -23195,7 +23412,7 @@
      ]
     }
    },
-   "rank": 51.032,
+   "rank": 50.26,
    "image_url": "https://img.24n.cz/p/2026/12/na-vtorom-dvore-prazhskogo-grada-otkrylas-besplatnaia-vystav-59211df6638cb9e5.webp",
    "image_w": 1366,
    "image_h": 768
@@ -23434,7 +23651,7 @@
      ]
     }
    },
-   "rank": 45.66,
+   "rank": 44.969,
    "image_url": "https://img.24n.cz/p/2026/12/sparta-obygrala-kladno-v-bullitakh-blagodaria-golu-mareka-da-c85e25c751e3aecc.webp",
    "image_w": 1366,
    "image_h": 768
@@ -23494,7 +23711,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 44.058
+   "rank": 43.375
   },
   {
    "id": "n10707",
@@ -23712,7 +23929,7 @@
      "also": []
     }
    },
-   "rank": 39.163
+   "rank": 38.554
   },
   {
    "id": "n10706",
@@ -24052,7 +24269,7 @@
      ]
     }
    },
-   "rank": 46.996
+   "rank": 46.265
   },
   {
    "id": "n10705",
@@ -24275,7 +24492,7 @@
      "also": []
     }
    },
-   "rank": 49.607,
+   "rank": 48.835,
    "thread": {
     "slug": "gpt-6-astra-i-budushchee-ii-agentov",
     "title": {
@@ -24531,7 +24748,7 @@
      ]
     }
    },
-   "rank": 48.067,
+   "rank": 47.295,
    "image_url": "https://img.24n.cz/p/2026/12/vladelets-sparty-daniel-krzhetinskii-izvinilsia-za-proval-os-ac08a223ad0e1185.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -24849,7 +25066,7 @@
      ]
     }
    },
-   "rank": 58.186,
+   "rank": 57.252,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -25014,7 +25231,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 42.638
+   "rank": 41.939
   },
   {
    "id": "n10701",
@@ -25314,7 +25531,7 @@
      ]
     }
    },
-   "rank": 41.658,
+   "rank": 40.967,
    "image_url": "https://img.24n.cz/p/2026/12/most-na-severo-iuzhnoi-magistrali-v-prage-snesut-k-2035-godu-3e5f21df09448649.webp",
    "image_w": 852,
    "image_h": 479
@@ -25587,7 +25804,7 @@
      ]
     }
    },
-   "rank": 36.517,
+   "rank": 36.348,
    "image_url": "https://img.24n.cz/p/2026/12/oppozitsiia-v-chekhii-ne-mozhet-obedinitsia-protiv-babisha-1b9afd93d079952c.webp",
    "image_w": 620,
    "image_h": 349
@@ -25756,7 +25973,7 @@
      ]
     }
    },
-   "rank": 41.538,
+   "rank": 40.807,
    "image_url": "https://img.24n.cz/p/2026/12/na-cheskom-rozglase-umer-zhurnalist-petr-novachek-85a83a3feba63f03.webp",
    "image_w": 620,
    "image_h": 349
@@ -26061,7 +26278,7 @@
      ]
     }
    },
-   "rank": 20.069,
+   "rank": 19.703,
    "thread": {
     "slug": "rozhdestvenskie-iarmarki-v-prage-2026",
     "title": {
@@ -26396,7 +26613,7 @@
      ]
     }
    },
-   "rank": 42.367,
+   "rank": 41.595,
    "image_url": "https://img.24n.cz/p/2026/12/63-letnii-ivan-perenes-infarkt-v-47-let-i-zhivet-s-defibrill-d9c97a803bdd8e0e.webp",
    "image_w": 750,
    "image_h": 300
@@ -26595,7 +26812,7 @@
      ]
     }
    },
-   "rank": 51.287
+   "rank": 50.352
   },
   {
    "id": "n10695",
@@ -26931,7 +27148,7 @@
      ]
     }
    },
-   "rank": 44.597,
+   "rank": 43.785,
    "image_url": "https://img.24n.cz/p/2026/12/1password-raskryla-kak-khaker-za-piat-dnei-ukral-dannye-klie-16c5629411775541.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -27280,7 +27497,7 @@
      ]
     }
    },
-   "rank": 44.597,
+   "rank": 43.785,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -27546,7 +27763,7 @@
      ]
     }
    },
-   "rank": 32.16,
+   "rank": 31.551,
    "image_url": "https://img.24n.cz/p/2026/12/skoraia-frydek-misteka-za-utro-otrabotala-chetyre-tiazhelykh-8328e69bdd546b56.webp",
    "image_w": 768,
    "image_h": 432
@@ -27713,7 +27930,7 @@
      ]
     }
    },
-   "rank": 26.922,
+   "rank": 26.393,
    "image_url": "https://img.24n.cz/p/2026/12/strimer-radek-staryi-sobral-25-millionov-kron-na-svoiu-trilo-4b4b31a5479136ac.webp",
    "video": {
     "kind": "iframe",
@@ -27937,7 +28154,7 @@
      ]
     }
    },
-   "rank": 37.276
+   "rank": 36.545
   },
   {
    "id": "n10690",
@@ -28171,7 +28388,7 @@
      ]
     }
    },
-   "rank": 42.116,
+   "rank": 41.222,
    "image_url": "https://img.24n.cz/p/2026/11/pravitelstvo-vydelit-6-milliardov-na-zhile-dlia-vrachei-i-uc-1c0b3fdb49cbb5b8.webp",
    "image_w": 1200,
    "image_h": 675
@@ -28383,7 +28600,7 @@
      ]
     }
    },
-   "rank": 42.116,
+   "rank": 41.222,
    "thread": {
     "slug": "novye-mashiny-i-forma-dlia-prazhskoi-politsii",
     "title": {
@@ -28626,7 +28843,7 @@
      ]
     }
    },
-   "rank": 25.736,
+   "rank": 25.167,
    "video": {
     "kind": "iframe",
     "url": "https://www.youtube-nocookie.com/embed/cA_Tj7sEJf0"
@@ -28828,7 +29045,7 @@
      ]
     }
    },
-   "rank": 26.655,
+   "rank": 26.066,
    "image_url": "https://img.24n.cz/p/2026/12/arriva-vyigrala-tender-no-ceske-drahy-podali-vozrazhenie-460252dfa468b1b0.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/arriva-vyigrala-tender-no-ceske-drahy-podali-vozrazhenie-d4c885187a6a3a6b.webp",
@@ -28881,8 +29098,8 @@
    ],
    "published_at": "2026-12-20T09:00:53.752475+01:00",
    "time": {
-    "ru": "1 день назад",
-    "uk": "1 день тому"
+    "ru": "2 дня назад",
+    "uk": "2 дні тому"
    },
    "date": {
     "ru": "20 декабря 2026, 09:00",
@@ -29012,7 +29229,7 @@
      ]
     }
    },
-   "rank": 28.096,
+   "rank": 28.0,
    "image_url": "https://img.24n.cz/p/2026/12/aktrisa-iva-ianzhurova-vspomnila-stsenarista-milosha-makourk-62d377a36d0b2f2c.webp",
    "image_w": 630,
    "image_h": 350
@@ -29030,8 +29247,8 @@
    ],
    "published_at": "2026-12-20T09:00:53.752475+01:00",
    "time": {
-    "ru": "1 день назад",
-    "uk": "1 день тому"
+    "ru": "2 дня назад",
+    "uk": "2 дні тому"
    },
    "date": {
     "ru": "20 декабря 2026, 09:00",
@@ -29207,7 +29424,7 @@
      ]
     }
    },
-   "rank": 36.876,
+   "rank": 36.75,
    "image_url": "https://img.24n.cz/p/2026/12/v-ostrave-v-priiute-naruch-rabotaiut-dva-muzhchiny-vospitate-8bc80862a7bbb1a8.webp",
    "image_w": 1200,
    "image_h": 674
@@ -35525,7 +35742,7 @@
      ]
     }
    },
-   "rank": 69.46
+   "rank": 69.048
   },
   {
    "id": "n10658",
@@ -37234,8 +37451,8 @@
    ],
    "published_at": "2026-12-19T09:17:52.267766+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "19 декабря 2026, 09:17",
@@ -49919,8 +50136,8 @@
    ],
    "published_at": "2026-12-18T09:14:57.698824+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "18 декабря 2026, 09:14",
@@ -80869,285 +81086,6 @@
    ],
    "image_w": 600,
    "image_h": 315
-  },
-  {
-   "id": "n10493",
-   "ai_assisted": true,
-   "slug": "sud-ostavil-v-sile-6-let-kolonii-podrostku-za-rezniu-v-prage",
-   "source": "novinky.cz",
-   "original_url": "https://www.novinky.cz/clanek/krimi-plnil-vyzvu-ze-siti-sestnactilety-hoch-dostal-za-brutalni-utok-na-bezdomovce-v-praze-sest-let-40614185",
-   "top": false,
-   "tags": [
-    "kriminal",
-    "cesko"
-   ],
-   "published_at": "2026-12-16T13:06:56.430531+01:00",
-   "time": {
-    "ru": "5 дней назад",
-    "uk": "5 днів тому"
-   },
-   "date": {
-    "ru": "16 декабря 2026, 13:06",
-    "uk": "16 грудня 2026, 13:06"
-   },
-   "ru": {
-    "title": "Суд оставил в силе 6 лет колонии подростку за резню в Праге",
-    "lede": "Верховный суд Праги подтвердил шестилетний срок для 16-летнего подростка, который 9 января 2026 года напал на 58-летнего бездомного под мостом Главковым в районе Голешовице, выполняя вызов из социальных сетей.",
-    "meta_description": "Шестнадцатилетний юноша получил шесть лет тюрьмы за попытку убийства бездомного в Праге. Нападение произошло 9 января 2023 года под мостом Главковым, подросток действовал по вызову из соцсетей.",
-    "paras": [
-     "<p>Верховный суд Праги подтвердил приговор 16-летнему юноше, осужденному на шесть лет лишения свободы за попытку убийства и хулиганство. Как сообщила пресс-секретарь суда <b>Элишка Духкова</b>, «подростку было подтверждено уголовное наказание в виде лишения свободы на шесть лет за попытку убийства в сочетании с хулиганством».</p>",
-     "<p>Нападение произошло ночью 9 января 2023 года в подземном переходе под <b>Главкувом мостом</b> в районе <b>Голешовице</b>. Жертвой стал 58-летний бездомный мужчина, которого подросток заранее приметил как легкую цель.</p>",
-     "<p>Юноша из небольшого города за Прагой принял вызов из социальных сетей в начале года: ему предложили совершить, снять и доказать насильственное нападение на человека без крова. Он заранее осмотрел место преступления. Ночью, будучи нетрезвым, он разбудил спящего мужчину, распылил ему в глаза перцовый спрей и начал наносить удары складным ножом в грудь. По данным следствия, было нанесено не менее десяти ударов, половина из которых проникла в тело. Когда пострадавший начал громко кричать о помощи, нападавший сбежал.</p>",
-     "<p>Весь инцидент подросток снял на телефон и сразу после нападения разослал видео предполагаемому лидеру группы и нескольким другим людям. Полиция при обыске нашла в его электронных устройствах насильственные и ненавистные видео, направленные против людей другой сексуальной ориентации, другой расы и против иммигрантов. Кроме того, юноша интересовался стрельбой на пражском философском факультете и биографиями массовых убийц. По заключению экспертов, никаким психическим расстройством он не страдает.</p>",
-     "<p>Апелляционный суд добавил в квалификацию преступления предвзятый мотив: по мнению судей, молодой человек напал именно из-за принадлежности жертвы к определенной социальной группе. Председатель суда заявил: «Уголовное деяние, совершенное с намерением убить человека ради признания в группе, свидетельствует о крайней бесчеловечности». По его словам, назначенное наказание должно стать сигналом для тех, кто мыслит подобным образом, что такое поведение будет наказываться строго.</p>",
-     "<p>Пострадавший выжил благодаря теплой одежде и спальному мешку. Кроме тюремного срока, суд обязал юношу пройти в тюрьме психологическое консультирование и выплатить жертве 300 тысяч крон за причиненные страдания. Семья подростка ранее уже выплатила компенсацию за боль. Адвокаты юноши просили о условном наказании за причинение вреда здоровью, но получили отказ.</p>",
-     "<p>Дело пока не закрыто: апелляционный процесс продолжается, приговор еще не вступил в силу. Взрослому за такое преступление грозило бы вплоть до исключительного наказания, для несовершеннолетнего максимальный срок составлял десять лет.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Какой срок наказания получил юноша?",
-      "a": "Шесть лет лишения свободы за попытку убийства в сочетании с хулиганством."
-     },
-     {
-      "q": "Почему подросток напал на бездомного?",
-      "a": "Он выполнял вызов из социальных сетей: ему предложили совершить насильственное нападение на человека без крова, снять это на видео и разослать другим."
-     },
-     {
-      "q": "Что произошло с жертвой?",
-      "a": "58-летний бездомный выжил благодаря теплой одежде и спальному мешку, несмотря на то что получил не менее десяти ножевых ударов."
-     },
-     {
-      "q": "Какую компенсацию должен выплатить осужденный?",
-      "a": "300 тысяч крон за причиненные жертве страдания."
-     }
-    ],
-    "impact": "",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Верховный суд Праги оставил в силе шестилетний срок лишения свободы для 16-летнего подростка за попытку убийства и хулиганство.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Нападение на 58-летнего бездомного было совершено в январе 2023 года под Главкувым мостом в рамках вызова из социальных сетей.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Апелляционный суд добавил в квалификацию преступления предвзятый мотив из-за принадлежности жертвы к определенной социальной группе.",
-       "target": {
-        "block": 5,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Суд обязал юношу пройти психологическое консультирование в тюрьме и выплатить пострадавшему 300 тысяч крон за причиненные страдания.",
-       "target": {
-        "block": 6,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [
-      {
-       "term": "Главкувом мостом",
-       "definition": "Главкув мост — пражский мост через Влтаву, соединяющий Нове-Место и Карлин с Голешовице; часть Северо-южной магистрали.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "Голешовице",
-       "definition": "Голешовице — городская часть и кадастровая территория в Праге, расположенная на левом берегу Влтавы; почти вся её территория относится к городской части Прага 7.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "Элишка Духкова",
-       "definition": "Элишка Духкова — пресс-секретарь Врхнего суда в Праге.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      }
-     ],
-     "checklist": null,
-     "body_sha256": "482eda698beb1b306597bd461e92ead4457ef2047e8172d6594fb8f0ed1bcb62"
-    },
-    "context": {
-     "v": 1,
-     "before": "В начале 2023 года 16-летний подросток из небольшого города за Прагой принял вызов из социальных сетей: совершить, снять на видео и доказать насильственное нападение на человека без крова. Ночью 9 января 2023 года он напал на спящего 58-летнего бездомного в подземном переходе под мостом Главкува моста в районе Голешовице, распылил ему в глаза перцовый спрей и нанёс не менее десяти ударов ножом в грудь. Пострадавший выжил благодаря тёплой одежде и спальному мешку. 20 августа 2026 года Среднечешский областной суд приговорил юношу к шести годам колонии за попытку убийства и хулиганство [1]. Теперь Верховный суд Праги этот приговор подтвердил, добавив в квалификацию предвзятый мотив: по мнению судей, подросток напал именно из-за принадлежности жертвы к определённой социальной группе. Апелляционный процесс продолжается, приговор ещё не вступил в силу.",
-     "assessment": "",
-     "refs": [
-      {
-       "slug": "sud-v-prage-vynes-prigovor-za-napadenie-na-bezdomnogo-iz-sotssetei",
-       "title": "Суд в Праге вынес приговор за нападение на бездомного из соцсетей",
-       "desc": "Суд вынес приговор по делу о нападении на спящего бездомного в Праге. Молодой человек получил шесть лет тюрьмы.",
-       "date": "20 августа 2026, 20:20",
-       "img": "https://img.24n.cz/p/2026/08/sud-v-prage-vynes-prigovor-za-napadenie-na-bezdomnogo-iz-sot-c4f8bd2c332a8e94.webp"
-      }
-     ],
-     "links": [
-      {
-       "slug": "sud-v-prage-vynes-prigovor-za-napadenie-na-bezdomnogo-iz-sotssetei",
-       "title": "Суд в Праге вынес приговор за нападение на бездомного из соцсетей",
-       "desc": "Суд вынес приговор по делу о нападении на спящего бездомного в Праге. Молодой человек получил шесть лет тюрьмы.",
-       "date": "20 августа 2026, 20:20",
-       "img": "https://img.24n.cz/p/2026/08/sud-v-prage-vynes-prigovor-za-napadenie-na-bezdomnogo-iz-sot-c4f8bd2c332a8e94.webp",
-       "block": 1,
-       "phrase": "подземном переходе под Главкувом мостом"
-      }
-     ],
-     "also": []
-    }
-   },
-   "uk": {
-    "title": "Суд залишив чинним 6 років колонії підлітку за різанину в Празі",
-    "lede": "Верховний суд Праги підтвердив шестирічний термін для 16-річного підлітка, який 9 січня 2023 року напав на 58-річного бездомного під мостом Главув у районі Голешовиці, виконуючи виклик із соціальних мереж.",
-    "meta_description": "Шістнадцятирічний юнак отримав шість років тюрми за спробу вбивства бездомного в Празі. Напад стався 9 січня 2023 року під мостом Главув, підліток діяв за викликом із соцмереж.",
-    "paras": [
-     "<p>Верховний суд Праги підтвердив вирок 16-річному юнакові, засудженому до шести років позбавлення волі за спробу вбивства та хуліганство. Як повідомила речниця суду <b>Елішка Духкова</b>, «підлітку було підтверджено кримінальне покарання у вигляді позбавлення волі на шість років за спробу вбивства в поєднанні з хуліганством».</p>",
-     "<p>Напад стався вночі 9 січня 2023 року в підземному переході під <b>Главувим мостом</b> у районі <b>Голешовиці</b>. Жертвою став 58-річний бездомний чоловік, якого підліток заздалегідь визначив як легку ціль.</p>",
-     "<p>Юнак із невеликого міста за Прагою на початку року прийняв виклик із соціальних мереж: йому запропонували вчинити, зняти й довести насильницький напад на людину без даху над головою. Він заздалегідь оглянув місце злочину. Уночі, будучи напідпитку, він розбудив сплячого чоловіка, розпилив йому в очі перцевий спрей і почав завдавати ударів складаним ножем у груди. За даними слідства, було завдано щонайменше десять ударів, половина з яких проникла в тіло. Коли постраждалий почав голосно кликати на допомогу, нападник утік.</p>",
-     "<p>Увесь інцидент підліток зняв на телефон і одразу після нападу розіслав відео ймовірному лідеру групи та кільком іншим людям. Поліція під час обшуку знайшла в його електронних пристроях насильницькі та ненависницькі відео, спрямовані проти людей іншої сексуальної орієнтації, іншої раси та проти іммігрантів. Крім того, юнак цікавився стріляниною на празькому філософському факультеті та біографіями масових убивць. За висновком експертів, жодним психічним розладом він не страждає.</p>",
-     "<p>Апеляційний суд додав до кваліфікації злочину упереджений мотив: на думку суддів, молодий чоловік напав саме через належність жертви до певної соціальної групи. Голова суду заявив: «Кримінальне діяння, вчинене з наміром убити людину заради визнання в групі, свідчить про крайню нелюдяність». За його словами, призначене покарання має стати сигналом для тих, хто мислить подібним чином, що така поведінка буде суворо каратися.</p>",
-     "<p>Постраждалий вижив завдяки теплому одягу та спальному мішку. Крім тюремного терміну, суд зобов'язав юнака пройти у в'язниці психологічне консультування та виплатити жертві 300 тисяч крон за завдані страждання. Родина підлітка раніше вже виплатила компенсацію за біль. Адвокати юнака просили про умовне покарання за заподіяння шкоди здоров'ю, але отримали відмову.</p>",
-     "<p>Справа ще не закрита: апеляційний процес триває, вирок ще не набрав чинності. Дорослому за такий злочин загрожувало б аж до виняткового покарання, для неповнолітнього максимальний термін становив десять років.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Який термін покарання отримав юнак?",
-      "a": "Шість років позбавлення волі за спробу вбивства в поєднанні з хуліганством."
-     },
-     {
-      "q": "Чому підліток напав на бездомного?",
-      "a": "Він виконував виклик із соціальних мереж: йому запропонували вчинити насильницький напад на людину без даху над головою, зняти це на відео й розіслати іншим."
-     },
-     {
-      "q": "Що сталося з жертвою?",
-      "a": "58-річний бездомний вижив завдяки теплому одягу та спальному мішку, попри те що отримав щонайменше десять ножових ударів."
-     },
-     {
-      "q": "Яку компенсацію має виплатити засуджений?",
-      "a": "300 тисяч крон за завдані жертві страждання."
-     }
-    ],
-    "impact": "",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Верховний суд Праги підтвердив 16-річному юнакові шість років позбавлення волі за спробу вбивства та хуліганство.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Напад стався вночі 9 січня 2023 року в підземному переході під Главувим мостом у Голешовицях, жертвою був 58-річний бездомний.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Підліток прийняв виклик із соціальних мереж, заздалегідь оглянув місце, розпилив жертві перцевий спрей і завдав щонайменше десять ударів складаним ножем.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Апеляційний суд додав до кваліфікації упереджений мотив, а суд зобов'язав юнака виплатити жертві 300 тисяч крон і пройти психологічне консультування у в'язниці.",
-       "target": {
-        "block": 6,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [
-      {
-       "term": "хуліганство",
-       "definition": "Кримінальна кваліфікація, яку суд додав до спроби вбивства; разом із нею підліток отримав шість років позбавлення волі.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "упереджений мотив",
-       "definition": "Мотив, який апеляційний суд додав до кваліфікації злочину: на думку суддів, напад стався через належність жертви до певної соціальної групи.",
-       "target": {
-        "block": 5,
-        "paragraph": 1
-       }
-      }
-     ],
-     "checklist": null,
-     "body_sha256": "6e64e822c46b5e0bc000153b1e552f051934c9dcd9495c1d154eb1ea2537d685"
-    },
-    "context": {
-     "v": 1,
-     "before": "На початку 2023 року 16-річний підліток з невеликого міста за Прагою прийняв виклик із соцмереж: вчинити, зняти на відео й довести насильницький напад на бездомну людину. Уночі 9 січня 2023 року він напав на сплячого 58-річного безхатька в підземному переході під мостом Главува мосту в районі Голешовиці, розпилив йому в очі перцевий спрей і завдав щонайменше десять ударів ножем у груди. Постраждалий вижив завдяки теплому одягу та спальному мішку. 20 серпня 2026 року Середньочеський обласний суд засудив юнака до шести років колонії за замах на вбивство і хуліганство [1]. Тепер Верховний суд Праги цей вирок підтвердив, додавши до кваліфікації упереджений мотив: на думку суддів, підліток напав саме через належність жертви до певної соціальної групи. Апеляційний процес триває, вирок ще не набрав чинності.",
-     "assessment": "",
-     "refs": [
-      {
-       "slug": "sud-v-prage-vynes-prigovor-za-napadenie-na-bezdomnogo-iz-sotssetei",
-       "title": "Суд у Празі виніс вирок за напад на бездомного заради соцмереж",
-       "desc": "Суд виніс вирок у справі про напад на сплячого бездомного у Празі. Молодий чоловік отримав шість років в'язниці.",
-       "date": "20 серпня 2026, 20:20",
-       "img": "https://img.24n.cz/p/2026/08/sud-v-prage-vynes-prigovor-za-napadenie-na-bezdomnogo-iz-sot-c4f8bd2c332a8e94.webp"
-      }
-     ],
-     "links": [
-      {
-       "slug": "sud-v-prage-vynes-prigovor-za-napadenie-na-bezdomnogo-iz-sotssetei",
-       "title": "Суд у Празі виніс вирок за напад на бездомного заради соцмереж",
-       "desc": "Суд виніс вирок у справі про напад на сплячого бездомного у Празі. Молодий чоловік отримав шість років в'язниці.",
-       "date": "20 серпня 2026, 20:20",
-       "img": "https://img.24n.cz/p/2026/08/sud-v-prage-vynes-prigovor-za-napadenie-na-bezdomnogo-iz-sot-c4f8bd2c332a8e94.webp",
-       "block": 1,
-       "phrase": "підземному переході під Главувим мостом"
-      }
-     ],
-     "also": []
-    }
-   },
-   "rank": 43.75,
-   "sources": [
-    {
-     "domain": "zpravy.aktualne.cz",
-     "official": false,
-     "url": "https://zpravy.aktualne.cz/domaci/za-utok-na-bezdomovce-dostal-mladik-sest-let-nasilim-chtel-ziskat-prijeti-do-skupiny/r~aaa29c82b2ed57aff83f57b6f8ca23d5/",
-     "title": "Za útok na bezdomovce dostal mladík šest let. Násilím chtěl získat přijetí do skupiny – Aktuálně.cz"
-    },
-    {
-     "domain": "idnes.cz",
-     "official": false,
-     "url": "https://www.idnes.cz/zpravy/domaci/soud-mladik-sest-let-vezeni-vrazda-bezdomovec-socialni-site.A260820_125641_domaci_sahu",
-     "title": "Mladík dostal šest let vězení za útok na bezdomovce - iDNES.cz"
-    },
-    {
-     "domain": "denik.cz",
-     "official": false,
-     "url": "https://www.denik.cz/krimi/kvuli-uznani-na-siti-pobodal-spiciho-bezdomovce-mladik-dostal-u-soudu-sest-let/",
-     "title": "Kvůli uznání na síti pobodal spícího bezdomovce. Mladík u soudu dostal šest let – Deník.cz"
-    }
-   ],
-   "show_sources": true,
-   "corroboration": 3,
-   "image_url": "https://img.24n.cz/p/2026/12/sud-ostavil-v-sile-6-let-kolonii-podrostku-za-rezniu-v-prage-4cbaf9696bfcea76.webp",
-   "image_w": 1200,
-   "image_h": 675
   }
  ],
  "stories": [
