@@ -1,8 +1,228 @@
 {
- "updated_at": "2026-12-24T17:49:53+00:00",
+ "updated_at": "2026-12-24T18:53:02+00:00",
  "count": 300,
  "generated_by": "autopost",
  "articles": [
+  {
+   "id": "n10930",
+   "ai_assisted": true,
+   "slug": "deti-prinesli-podarki-zhiltsam-doma-dlia-pozhilykh-v-pardubitse",
+   "source": "irozhlas.cz",
+   "original_url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/vanoce-mohou-byt-pro-seniory-osamele-v-domove-v-pardubicich-se-jim-snazi-svatky_2612241923_ntu",
+   "top": false,
+   "tags": [
+    "cesko"
+   ],
+   "published_at": "2026-12-24T19:53:01.476093+01:00",
+   "time": {
+    "ru": "только что",
+    "uk": "щойно"
+   },
+   "date": {
+    "ru": "24 декабря 2026, 19:53",
+    "uk": "24 грудня 2026, 19:53"
+   },
+   "ru": {
+    "title": "Дети принесли подарки жильцам дома для пожилых в Пардубице",
+    "lede": "В доме У Костеличека в Пардубице каждый год собираются дети и приносят подарки, купленные по желанию жильцов, чтобы праздники не были для них одинокими.",
+    "meta_description": "В доме У Костеличека в Пардубице ежегодно проходит рождественская беседка для пожилых: дети приносят подарки, купленные по их желаниям.",
+    "paras": [
+     "<p>Обычный визит или короткий разговор могут скрасить день одинокому пожилому человеку. В Рождество это особенно важно. В пардубицком доме для пожилых U Костелички ежегодно проходит рождественская беседка: к жильцам приходят дети. В программе также раздача подарков, которые для пожилых по их пожеланиям покупают люди из общественности.</p>",
+     "<p>Восьмидесятипятилетний Владимир Бальвин знает, какие праздники идеальны. «Больше всего я люблю, когда еду к своей подруге и мы отмечаем Рождество и Новый год», рассказал он Чешскому радио Пардубице.</p>",
+     "<p>Работники дома стараются, чтобы жильцы провели праздники спокойно. «Мы стараемся, чтобы каждый пожилой человек получил какой-нибудь подарок», говорит социальный работник Эва Ржезничкова.</p>",
+     "<p>В это время года некоторым жильцам одиночество может досаждать сильнее, особенно если у них нет семьи или близкие потеряли к ним интерес. «Иногда замечаем, что пожилые становятся молчаливыми, меньше участвуют в обычных занятиях», отмечает Ржезничкова.</p>",
+     "<p>Беседку ежегодно организует также организация Bethany - Dům pomoci. Её директор Никола Йоштова считает самым ценным, что кто-то вспоминает о пожилых и дарит им своё время.</p>",
+     "<p>Внимание к одиноким людям имеет смысл и вне домов для пожилых. «Например, позвоним в дверь, поздороваемся, спросим, как дела, или предложим покупки или принесём сладости», советует Йоштова.</p>",
+     "<p>Радость пожилым можно дарить круглый год. В доме U Костелички приветствуют и добровольцев, которые могли бы сопровождать жильцов, например, на прогулку в парк или к замку.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Где проходит рождественская беседка для пожилых?",
+      "a": "В доме для пожилых U Kostelíčka в Пардубице."
+     },
+     {
+      "q": "Кто покупает подарки для жильцов?",
+      "a": "Подарки по пожеланиям пожилых покупают люди из общественности."
+     },
+     {
+      "q": "Могут ли добровольцы помогать в течение всего года?",
+      "a": "Да, дом U Kostelíčka приглашает добровольцев, которые могли бы сопровождать жильцов на прогулки в парк или к замку."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "В доме для пожилых U Костелички в Пардубице ежегодно проходит рождественская беседка с детьми и раздачей подарков, купленных по пожеланиям жильцов.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Работники дома стараются, чтобы каждый пожилой человек получил какой-нибудь подарок.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Некоторым жильцам одиночество в это время года может досаждать сильнее, особенно если у них нет семьи или близкие потеряли к ним интерес.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "В доме U Костелички приветствуют добровольцев, которые могли бы сопровождать жильцов, например, на прогулку в парк или к замку.",
+       "target": {
+        "block": 7,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [],
+     "checklist": null,
+     "body_sha256": "e7b3e56d8c8fce2b5441ed905a2c0480e1d8de198fee4b4004c283a05bef5471"
+    },
+    "context": {
+     "v": 1,
+     "before": "",
+     "assessment": "",
+     "refs": [],
+     "links": [
+      {
+       "slug": "psikhologi-sovetuiut-razvedennym-roditeliam-cheredovat-rozhdestvo-s-de",
+       "title": "Психологи советуют разведённым родителям чередовать Рождество с детьми",
+       "desc": "Психологи советуют разведённым родителям договариваться о праздниках заранее и чередовать годы, а одиноким людям составить план на вечер. Не стоит осуждать тех, кто не отмечает Рождество.",
+       "date": "24 декабря 2026, 18:49",
+       "img": "https://img.24n.cz/p/2026/12/psikhologi-sovetuiut-razvedennym-roditeliam-cheredovat-rozhd-495bab4f4be306ed.webp",
+       "block": 3,
+       "phrase": "одиночество может досаждать сильнее"
+      }
+     ],
+     "also": [
+      {
+       "slug": "dom-prestarelykh-v-nameshti-nad-oslavou-zhdet-rodnykh-na-rozhdestvo",
+       "title": "Дом престарелых в Намешти-над-Ославоу ждёт родных на Рождество",
+       "desc": "В доме для престарелых в Намешти-над-Ославой пожилые люди испекли печенье и нарядили ёлку. В рождественский вечер здесь покажут фильм, а родственники смогут навестить близких с 8 до 19 часов.",
+       "date": "23 декабря 2026, 12:42",
+       "img": "https://img.24n.cz/p/2026/12/dom-prestarelykh-v-nameshti-nad-oslavou-zhdet-rodnykh-na-roz-cbe193f36d7e9e48.webp"
+      },
+      {
+       "slug": "shkoly-pragi-4-sobrali-podarki-detiam-na-530-tysiach-kron",
+       "title": "Школы Праги 4 собрали подарки детям на 530 тысяч крон",
+       "desc": "В Праге 4 завершилась 16-я акция Děti dětem: 40 школ собрали подарки на 530 тысяч крон для центра KOMPAS и детей из социально уязвимых семей.",
+       "date": "18 декабря 2026, 17:32",
+       "img": "https://img.24n.cz/p/2026/12/shkoly-pragi-4-sobrali-podarki-detiam-na-530-tysiach-kron-560ae9b76ae69f7f.webp"
+      }
+     ]
+    }
+   },
+   "uk": {
+    "title": "Діти принесли подарунки мешканцям будинку для літніх людей у Пардубицях",
+    "lede": "У будинку U Kostelíčka в Пардубицях щороку збираються діти й приносять подарунки, куплені за бажаннями мешканців, щоб свята не були для них самотніми.",
+    "meta_description": "У будинку U Kostelíčka в Пардубицях щороку проходить різдвяна бесіда для літніх людей: діти приносять подарунки, куплені за їхніми бажаннями.",
+    "paras": [
+     "<p>Звичайний візит або коротка розмова можуть скрасити день самотній літній людині. На Різдво це особливо важливо. У пардубицькому будинку для літніх людей U Kostelíčka щороку проходить різдвяна бесіда: до мешканців приходять діти. У програмі також роздача подарунків, які для літніх людей за їхніми побажаннями купують люди з громадськості.</p>",
+     "<p>Вісімдесятип'ятирічний Владімір Бальвін знає, які свята ідеальні. «Найбільше я люблю, коли їду до своєї подруги і ми святкуємо Різдво та Новий рік», розповів він Чеському радіо Пардубиці.</p>",
+     "<p>Працівники будинку стараються, щоб мешканці провели свята спокійно. «Ми стараємося, щоб кожна літня людина отримала якийсь подарунок», каже соціальна працівниця Ева Ржезнічкова.</p>",
+     "<p>У цю пору року деяким мешканцям самотність може дошкуляти сильніше, особливо якщо в них немає родини або близькі втратили до них інтерес. «Іноді помічаємо, що літні люди стають мовчазними, менше беруть участь у звичайних заняттях», зазначає Ржезнічкова.</p>",
+     "<p>Бесіду щороку організовує також організація Bethany - Dům pomoci. Її директорка Нікола Йоштова вважає найціннішим те, що хтось згадує про літніх людей і дарує їм свій час.</p>",
+     "<p>Увага до самотніх людей має сенс і поза будинками для літніх людей. «Наприклад, подзвонимо в двері, привітаємося, запитаємо, як справи, або запропонуємо купити продукти чи принесемо солодощі», радить Йоштова.</p>",
+     "<p>Радість літнім людям можна дарувати цілий рік. У будинку U Kostelíčka вітають і волонтерів, які могли б супроводжувати мешканців, наприклад, на прогулянку в парк або до замку.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Де проходить різдвяна бесіда для літніх людей?",
+      "a": "У будинку для літніх людей U Kostelíčka в Пардубицях."
+     },
+     {
+      "q": "Хто купує подарунки для мешканців?",
+      "a": "Подарунки за побажаннями літніх людей купують люди з громадськості."
+     },
+     {
+      "q": "Чи можуть волонтери допомагати протягом усього року?",
+      "a": "Так, будинок U Kostelíčka запрошує волонтерів, які могли б супроводжувати мешканців на прогулянки в парк або до замку."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "У будинку для людей похилого віку U Костелички в Пардубице щороку проходить різдвяна бесіда з дітьми та роздавання подарунків, куплених за побажаннями мешканців.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Працівники будинку намагаються, щоб кожна літня людина отримала якийсь подарунок.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Деяким мешканцям самотність у цю пору року може докучати сильніше, особливо якщо в них немає сім'ї або близькі втратили до них інтерес.",
+       "target": {
+        "block": 4,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "У будинку U Костелички вітають волонтерів, які могли б супроводжувати мешканців, наприклад, на прогулянку в парк або до замку.",
+       "target": {
+        "block": 7,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [],
+     "checklist": null,
+     "body_sha256": "8dd59f4e9ac1a2754339791d1d61e6897271887e42a794c17eb806ccf75be6db"
+    },
+    "context": {
+     "v": 1,
+     "before": "",
+     "assessment": "",
+     "refs": [],
+     "links": [
+      {
+       "slug": "psikhologi-sovetuiut-razvedennym-roditeliam-cheredovat-rozhdestvo-s-de",
+       "title": "Психологи радять розлученим батькам чергувати Різдво з дітьми",
+       "desc": "Психологи радять розлученим батькам домовлятися про свята заздалегідь і чергувати роки, а самотнім людям скласти план на вечір. Не варто засуджувати тих, хто не святкує Різдво.",
+       "date": "24 грудня 2026, 18:49",
+       "img": "https://img.24n.cz/p/2026/12/psikhologi-sovetuiut-razvedennym-roditeliam-cheredovat-rozhd-495bab4f4be306ed.webp",
+       "block": 3,
+       "phrase": "самотність може дошкуляти сильніше"
+      }
+     ],
+     "also": [
+      {
+       "slug": "dom-prestarelykh-v-nameshti-nad-oslavou-zhdet-rodnykh-na-rozhdestvo",
+       "title": "Будинок для людей похилого віку в Намешті-над-Ославоу чекає на рідних на Різдво",
+       "desc": "У будинку для людей похилого віку в Намешті-над-Ославоу люди похилого віку спекли печиво й прикрасили ялинку. У різдвяний вечір тут покажуть фільм, а родичі зможуть відвідати близьких із 8 до 19 години.",
+       "date": "23 грудня 2026, 12:42",
+       "img": "https://img.24n.cz/p/2026/12/dom-prestarelykh-v-nameshti-nad-oslavou-zhdet-rodnykh-na-roz-cbe193f36d7e9e48.webp"
+      },
+      {
+       "slug": "shkoly-pragi-4-sobrali-podarki-detiam-na-530-tysiach-kron",
+       "title": "Школи Праги 4 зібрали подарунки дітям на 530 тисяч крон",
+       "desc": "У Празі 4 завершилася 16-та акція Děti dětem: 40 шкіл зібрали подарунки на 530 тисяч крон для центру KOMPAS і дітей із соціально вразливих сімей.",
+       "date": "18 грудня 2026, 17:32",
+       "img": "https://img.24n.cz/p/2026/12/shkoly-pragi-4-sobrali-podarki-detiam-na-530-tysiach-kron-560ae9b76ae69f7f.webp"
+      }
+     ]
+    }
+   },
+   "rank": 50.0,
+   "image_url": "https://img.24n.cz/p/2026/12/deti-prinesli-podarki-zhiltsam-doma-dlia-pozhilykh-v-pardubi-e3626aae6cba306a.webp",
+   "image_w": 620,
+   "image_h": 349
+  },
   {
    "id": "n10929",
    "ai_assisted": true,
@@ -15,8 +235,8 @@
    ],
    "published_at": "2026-12-24T18:49:52.691640+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "24 декабря 2026, 18:49",
@@ -367,8 +587,8 @@
    ],
    "published_at": "2026-12-24T18:32:31.409568+01:00",
    "time": {
-    "ru": "17 минут назад",
-    "uk": "17 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "24 декабря 2026, 18:32",
@@ -428,8 +648,8 @@
    ],
    "published_at": "2026-12-24T17:46:20.820091+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "24 декабря 2026, 17:46",
@@ -636,8 +856,8 @@
    ],
    "published_at": "2026-12-24T16:05:14.268670+01:00",
    "time": {
-    "ru": "2 часа назад",
-    "uk": "2 години тому"
+    "ru": "3 часа назад",
+    "uk": "3 години тому"
    },
    "date": {
     "ru": "24 декабря 2026, 16:05",
@@ -807,7 +1027,7 @@
      "body_sha256": "ca34c182e9812fdcc1163cc0887a750a3ba44de6c6367f94aefccb3e032e968c"
     }
    },
-   "rank": 95.0,
+   "rank": 93.907,
    "image_url": "https://img.24n.cz/p/2026/12/bolnitsa-v-rokitsanakh-perezhivet-krupneishuiu-za-60-let-rek-37b6c8c77d107280.webp",
    "image_w": 1600,
    "image_h": 1067
@@ -825,8 +1045,8 @@
    ],
    "published_at": "2026-12-24T15:33:02.142875+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "24 декабря 2026, 15:33",
@@ -1004,7 +1224,7 @@
      ]
     }
    },
-   "rank": 74.696,
+   "rank": 73.556,
    "story": [
     {
      "slug": "na-lyse-gore-sneg-rastaial-s-67-do-11-santimetrov",
@@ -1051,8 +1271,8 @@
    ],
    "published_at": "2026-12-24T15:02:28.215946+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "24 декабря 2026, 15:02",
@@ -1274,7 +1494,7 @@
      ]
     }
    },
-   "rank": 103.801,
+   "rank": 102.205,
    "story": [
     {
      "slug": "vlasti-statenitse-sovetuiut-ne-pit-vodu-iz-kolodtsev-iz-za-pfas-v-ruch",
@@ -1303,8 +1523,8 @@
    ],
    "published_at": "2026-12-24T15:02:28.215946+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "24 декабря 2026, 15:02",
@@ -1432,7 +1652,7 @@
      ]
     }
    },
-   "rank": 103.801,
+   "rank": 102.205,
    "image_url": "https://img.24n.cz/p/2026/12/kvitka-v-teplitse-nakormila-bezdomnykh-rozhdestvenskim-obedo-5d3a8f5b0012da2b.webp",
    "image_w": 1200,
    "image_h": 675
@@ -1450,8 +1670,8 @@
    ],
    "published_at": "2026-12-24T15:02:28.215946+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "24 декабря 2026, 15:02",
@@ -1603,7 +1823,7 @@
      ]
     }
    },
-   "rank": 103.801,
+   "rank": 102.205,
    "image_url": "https://img.24n.cz/p/2026/12/v-podolinskoi-bolnitse-na-rozhdestvo-rodilis-pervye-mladents-8ad19b8cb5ae4bad.webp",
    "image_w": 1200,
    "image_h": 674
@@ -1621,8 +1841,8 @@
    ],
    "published_at": "2026-12-24T14:28:03.138248+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 14:28",
@@ -1764,7 +1984,7 @@
      ]
     }
    },
-   "rank": 102.931
+   "rank": 101.335
   },
   {
    "id": "n10920",
@@ -1778,8 +1998,8 @@
    ],
    "published_at": "2026-12-24T14:28:03.138248+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 14:28",
@@ -1970,7 +2190,7 @@
      "body_sha256": "51050c071fbd97b66643b0ff471f265b0955cb1f5e18f6355d2bdce7a613258e"
     }
    },
-   "rank": 102.931,
+   "rank": 101.335,
    "image_url": "https://img.24n.cz/p/2026/12/issledovateli-vyiasnili-kak-liudi-ispolzuiut-iskusstvennyi-i-a6fd4b18b4663646.webp",
    "image_w": 1200,
    "image_h": 675
@@ -1988,8 +2208,8 @@
    ],
    "published_at": "2026-12-24T13:56:36.822911+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 13:56",
@@ -2205,7 +2425,7 @@
      ]
     }
    },
-   "rank": 77.818,
+   "rank": 76.602,
    "image_url": "https://img.24n.cz/p/2026/12/sneg-v-sochelnik-v-nizinakh-chesko-teper-byvaet-v-13-sluchae-454a22d27edd73dd.webp",
    "image_w": 1200,
    "image_h": 675
@@ -2222,8 +2442,8 @@
    ],
    "published_at": "2026-12-24T13:26:06.644487+01:00",
    "time": {
-    "ru": "5 часов назад",
-    "uk": "5 годин тому"
+    "ru": "6 часов назад",
+    "uk": "6 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 13:26",
@@ -2427,7 +2647,7 @@
      ]
     }
    },
-   "rank": 72.404
+   "rank": 71.264
   },
   {
    "id": "n10917",
@@ -2441,8 +2661,8 @@
    ],
    "published_at": "2026-12-24T12:55:28.393782+01:00",
    "time": {
-    "ru": "5 часов назад",
-    "uk": "5 годин тому"
+    "ru": "6 часов назад",
+    "uk": "6 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 12:55",
@@ -2705,8 +2925,8 @@
    ],
    "published_at": "2026-12-24T12:55:28.393782+01:00",
    "time": {
-    "ru": "5 часов назад",
-    "uk": "5 годин тому"
+    "ru": "6 часов назад",
+    "uk": "6 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 12:55",
@@ -2888,7 +3108,7 @@
      ]
     }
    },
-   "rank": 76.641,
+   "rank": 75.425,
    "image_url": "https://img.24n.cz/p/2026/12/25-letnii-ian-bug-stal-merom-kourzhima-i-ne-brosil-zvonit-v-660fb42c915512fd.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/25-letnii-ian-bug-stal-merom-kourzhima-i-ne-brosil-zvonit-v-c5b85e0101d00a58.webp",
@@ -2941,8 +3161,8 @@
    ],
    "published_at": "2026-12-24T12:01:14.313430+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 12:01",
@@ -3006,7 +3226,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 83.156
+   "rank": 81.818
   },
   {
    "id": "n10914",
@@ -3021,8 +3241,8 @@
    ],
    "published_at": "2026-12-24T11:44:30.903822+01:00",
    "time": {
-    "ru": "7 часов назад",
-    "uk": "7 годин тому"
+    "ru": "8 часов назад",
+    "uk": "8 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 11:44",
@@ -3232,7 +3452,7 @@
      ]
     }
    },
-   "rank": 84.684,
+   "rank": 83.315,
    "image_url": "https://img.24n.cz/p/2026/12/aktsiia-daruj-kelimek-v-brno-sobrala-rekordnye-5-3-mln-kron-d19c22f76b6cc013.webp",
    "image_w": 1200,
    "image_h": 675
@@ -3250,8 +3470,8 @@
    ],
    "published_at": "2026-12-24T11:14:21.881146+01:00",
    "time": {
-    "ru": "7 часов назад",
-    "uk": "7 годин тому"
+    "ru": "8 часов назад",
+    "uk": "8 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 11:14",
@@ -3453,7 +3673,7 @@
      "also": []
     }
    },
-   "rank": 93.367,
+   "rank": 91.847,
    "story": [
     {
      "slug": "praga-postroit-zdanie-dlia-kartin-mukhi-po-soglasheniiu-s-naslednitsei",
@@ -3482,8 +3702,8 @@
    ],
    "published_at": "2026-12-24T10:42:29.874143+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 10:42",
@@ -3705,7 +3925,7 @@
      ]
     }
    },
-   "rank": 101.86
+   "rank": 100.188
   },
   {
    "id": "n10911",
@@ -3719,8 +3939,8 @@
    ],
    "published_at": "2026-12-24T10:12:31.784904+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 10:12",
@@ -3912,7 +4132,7 @@
      ]
     }
    },
-   "rank": 82.691,
+   "rank": 81.322,
    "image_url": "https://img.24n.cz/p/2026/12/uchenye-iz-brno-delaiut-iz-karpa-vetchinu-i-kolbasu-82444d3ca1f9ec52.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/uchenye-iz-brno-delaiut-iz-karpa-vetchinu-i-kolbasu-bc4a407919215534.webp"
@@ -3945,8 +4165,8 @@
    ],
    "published_at": "2026-12-24T10:12:31.784904+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 10:12",
@@ -4130,7 +4350,7 @@
      ]
     }
    },
-   "rank": 68.909,
+   "rank": 67.769,
    "image_url": "https://img.24n.cz/p/2026/12/suprugi-kapits-vstretili-rozhdestvo-s-priemnoi-dochkoi-maei-aeb4073061d7882a.webp",
    "image_w": 630,
    "image_h": 350
@@ -4149,8 +4369,8 @@
    ],
    "published_at": "2026-12-24T09:40:21.213054+01:00",
    "time": {
-    "ru": "9 часов назад",
-    "uk": "9 годин тому"
+    "ru": "10 часов назад",
+    "uk": "10 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 09:40",
@@ -4470,7 +4690,7 @@
      ]
     }
    },
-   "rank": 86.549,
+   "rank": 85.104,
    "thread": {
     "slug": "money-maker-2026-i-investitsii-v-anthropic",
     "title": {
@@ -4555,8 +4775,8 @@
    ],
    "published_at": "2026-12-24T09:40:21.213054+01:00",
    "time": {
-    "ru": "9 часов назад",
-    "uk": "9 годин тому"
+    "ru": "10 часов назад",
+    "uk": "10 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 09:40",
@@ -4748,7 +4968,7 @@
      ]
     }
    },
-   "rank": 45.552,
+   "rank": 44.792,
    "image_url": "https://img.24n.cz/p/2026/12/75-letnii-kostelnik-irzhi-mikhal-ishchet-preemnika-uzhe-25-l-9eec6d6c61c2aa74.webp",
    "image_w": 630,
    "image_h": 350
@@ -4766,8 +4986,8 @@
    ],
    "published_at": "2026-12-24T09:40:21.213054+01:00",
    "time": {
-    "ru": "9 часов назад",
-    "uk": "9 годин тому"
+    "ru": "10 часов назад",
+    "uk": "10 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 09:40",
@@ -4951,7 +5171,7 @@
      ]
     }
    },
-   "rank": 86.549,
+   "rank": 85.104,
    "image_url": "https://img.24n.cz/p/2026/12/sotsiolog-obiasnila-pochemu-cheshskie-pensionery-sidiat-doma-382962052a8f7831.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/sotsiolog-obiasnila-pochemu-cheshskie-pensionery-sidiat-doma-3552f9eb8e9a1291.webp"
@@ -4985,8 +5205,8 @@
    ],
    "published_at": "2026-12-24T09:11:23.055327+01:00",
    "time": {
-    "ru": "9 часов назад",
-    "uk": "9 годин тому"
+    "ru": "10 часов назад",
+    "uk": "10 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 09:11",
@@ -5238,7 +5458,7 @@
      ]
     }
    },
-   "rank": 76.845,
+   "rank": 75.553,
    "image_url": "https://img.24n.cz/p/2026/12/deputaty-chekhii-doverili-ii-pisma-i-popravki-no-ne-zakony-d6f3479aaf2382d3.webp",
    "image_w": 1200,
    "image_h": 674
@@ -5255,8 +5475,8 @@
    ],
    "published_at": "2026-12-24T09:11:23.055327+01:00",
    "time": {
-    "ru": "9 часов назад",
-    "uk": "9 годин тому"
+    "ru": "10 часов назад",
+    "uk": "10 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 09:11",
@@ -5532,7 +5752,7 @@
      ]
     }
    },
-   "rank": 54.244,
+   "rank": 53.332,
    "image_url": "https://img.24n.cz/p/2026/12/psikhologi-obiasnili-detskie-reaktsii-vzroslykh-na-prazdnika-aa76c14ae58fade3.webp",
    "image_w": 1200,
    "image_h": 675
@@ -5550,8 +5770,8 @@
    ],
    "published_at": "2026-12-24T08:37:27.475934+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 08:37",
@@ -5819,7 +6039,7 @@
      "also": []
     }
    },
-   "rank": 80.631,
+   "rank": 79.262,
    "image_url": "https://img.24n.cz/p/2026/12/kardiologi-opisali-sindrom-sviatogo-serdtsa-posle-alkogolia-f2320118e71ff048.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/kardiologi-opisali-sindrom-sviatogo-serdtsa-posle-alkogolia-bdd883b2089986d1.webp"
@@ -5853,8 +6073,8 @@
    ],
    "published_at": "2026-12-24T08:04:21.391663+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 08:04",
@@ -5964,7 +6184,7 @@
      "body_sha256": "6c932bbe6d97f778085bc8553cbb2b67aa8c23432ff5d1fea0258b37a96c6fd4"
     }
    },
-   "rank": 53.276,
+   "rank": 52.364,
    "image_url": "https://img.24n.cz/p/2026/12/uchenye-iz-chekhii-vyiasnili-iz-chego-sostoiali-volokna-pred-2ae489b5dddc91e4.webp",
    "image_w": 1600,
    "image_h": 1067
@@ -5982,8 +6202,8 @@
    ],
    "published_at": "2026-12-24T08:04:21.391663+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 08:04",
@@ -6189,7 +6409,7 @@
      "also": []
     }
    },
-   "rank": 75.474,
+   "rank": 74.182,
    "image_url": "https://img.24n.cz/p/2026/12/tolko-dva-oblastnykh-tsentra-chekhii-ustroiat-feierverki-na-c32ef8e43dbbf51e.webp",
    "image_w": 1200,
    "image_h": 675
@@ -6206,8 +6426,8 @@
    ],
    "published_at": "2026-12-24T08:04:21.391663+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 08:04",
@@ -6393,7 +6613,7 @@
      ]
     }
    },
-   "rank": 88.793
+   "rank": 87.273
   },
   {
    "id": "n10900",
@@ -6407,8 +6627,8 @@
    ],
    "published_at": "2026-12-24T07:31:00.303091+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 07:31",
@@ -6643,7 +6863,7 @@
      ]
     }
    },
-   "rank": 80.0,
+   "rank": 79.804,
    "image_url": "https://img.24n.cz/p/2026/12/eksperty-nazvali-summu-posle-kotoroi-dengi-ne-prinosiat-scha-bf1d3944e243f9d4.webp",
    "image_w": 1200,
    "image_h": 675
@@ -6661,8 +6881,8 @@
    ],
    "published_at": "2026-12-24T07:01:11.854734+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 07:01",
@@ -6818,7 +7038,7 @@
      ]
     }
    },
-   "rank": 87.272
+   "rank": 85.752
   },
   {
    "id": "n10898",
@@ -6833,8 +7053,8 @@
    ],
    "published_at": "2026-12-24T07:01:11.854734+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 07:01",
@@ -6990,7 +7210,7 @@
      "body_sha256": "9231344d5483a19fa0069ac3b5019cb35b59c1fb792224ae898093ec602c8b2f"
     }
    },
-   "rank": 65.454
+   "rank": 64.314
   },
   {
    "id": "n10897",
@@ -7005,8 +7225,8 @@
    ],
    "published_at": "2026-12-24T05:54:32.879299+01:00",
    "time": {
-    "ru": "12 часов назад",
-    "uk": "12 годин тому"
+    "ru": "13 часов назад",
+    "uk": "13 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 05:54",
@@ -7146,7 +7366,7 @@
      ]
     }
    },
-   "rank": 64.251,
+   "rank": 63.111,
    "image_url": "https://img.24n.cz/p/2026/12/voitekh-frantsu-sygraet-poeta-v-rozhdestvenskoi-skazke-ct1-07eff5a3bbbf9ed2.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/voitekh-frantsu-sygraet-poeta-v-rozhdestvenskoi-skazke-ct1-57f85b6d3a8516d7.webp",
@@ -7191,8 +7411,8 @@
    ],
    "published_at": "2026-12-24T05:54:32.879299+01:00",
    "time": {
-    "ru": "12 часов назад",
-    "uk": "12 годин тому"
+    "ru": "13 часов назад",
+    "uk": "13 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 05:54",
@@ -7416,7 +7636,7 @@
      ]
     }
    },
-   "rank": 98.518,
+   "rank": 96.77,
    "image_url": "https://img.24n.cz/p/2026/12/byvshii-bezdomnyi-v-plzne-stal-assistentom-gorodskoi-politsi-28b8ab42554f811d.webp",
    "image_w": 1200,
    "image_h": 674
@@ -7433,8 +7653,8 @@
    ],
    "published_at": "2026-12-24T04:50:15.752962+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "15 часов назад",
+    "uk": "15 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 04:50",
@@ -7702,7 +7922,7 @@
      ]
     }
    },
-   "rank": 56.736,
+   "rank": 56.332,
    "image_url": "https://img.24n.cz/p/2026/12/molodye-chekhi-otkazalis-ot-zhivogo-karpa-no-smotriat-zolush-44230f28d782900e.webp",
    "image_w": 1200,
    "image_h": 675
@@ -7720,8 +7940,8 @@
    ],
    "published_at": "2026-12-24T04:19:57.553672+01:00",
    "time": {
-    "ru": "14 часов назад",
-    "uk": "14 годин тому"
+    "ru": "15 часов назад",
+    "uk": "15 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 04:19",
@@ -8037,7 +8257,7 @@
      ]
     }
    },
-   "rank": 87.56,
+   "rank": 85.964,
    "image_url": "https://img.24n.cz/p/2026/12/dezhurnye-vrachi-na-rozhdestvo-primut-vzroslykh-i-detei-s-10-a96e8bc1c89168c0.webp",
    "image_w": 1366,
    "image_h": 768
@@ -8055,8 +8275,8 @@
    ],
    "published_at": "2026-12-24T03:47:17.943622+01:00",
    "time": {
-    "ru": "15 часов назад",
-    "uk": "15 годин тому"
+    "ru": "16 часов назад",
+    "uk": "16 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 03:47",
@@ -8256,7 +8476,7 @@
      ]
     }
    },
-   "rank": 49.563,
+   "rank": 48.65,
    "image_url": "https://img.24n.cz/p/2026/12/praga-9-ugostila-zhitelei-u-metro-vysochanska-rybnym-i-kurin-be6dd63c98957ce5.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/praga-9-ugostila-zhitelei-u-metro-vysochanska-rybnym-i-kurin-e52950ceb3786158.webp"
@@ -8290,8 +8510,8 @@
    ],
    "published_at": "2026-12-24T01:13:14.426867+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 01:13",
@@ -8525,7 +8745,7 @@
      ]
     }
    },
-   "rank": 78.895,
+   "rank": 77.375,
    "image_url": "https://img.24n.cz/p/2026/12/klint-istvud-umer-kollegi-rasskazali-o-ego-iumore-i-dobrote-1dd840198197a9bc.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/klint-istvud-umer-kollegi-rasskazali-o-ego-iumore-i-dobrote-b3ab7104dda95677.webp"
@@ -8559,8 +8779,8 @@
    ],
    "published_at": "2026-12-24T00:39:43.131211+01:00",
    "time": {
-    "ru": "18 часов назад",
-    "uk": "18 годин тому"
+    "ru": "19 часов назад",
+    "uk": "19 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 00:39",
@@ -8782,7 +9002,7 @@
      ]
     }
    },
-   "rank": 42.949,
+   "rank": 42.113,
    "image_url": "https://img.24n.cz/p/2026/12/praga-5-razdala-na-smikhove-220-portsii-kartofelnogo-supa-a6a598203ea0ff64.webp",
    "image_w": 750,
    "image_h": 300
@@ -8799,8 +9019,8 @@
    ],
    "published_at": "2026-12-23T23:35:08.992978+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "23 декабря 2026, 23:35",
@@ -9012,7 +9232,7 @@
      ]
     }
    },
-   "rank": 45.92,
+   "rank": 45.008,
    "image_url": "https://img.24n.cz/p/2026/12/pozharnyi-dovez-ranenuiu-devochku-do-bolnitsy-i-mama-napisal-ee9b8d202d062e42.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/pozharnyi-dovez-ranenuiu-devochku-do-bolnitsy-i-mama-napisal-8e4f58966863c48a.webp",
@@ -9055,8 +9275,8 @@
    ],
    "published_at": "2026-12-23T21:00:43.416782+01:00",
    "time": {
-    "ru": "21 час назад",
-    "uk": "21 годину тому"
+    "ru": "22 часа назад",
+    "uk": "22 години тому"
    },
    "date": {
     "ru": "23 декабря 2026, 21:00",
@@ -9098,7 +9318,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 61.166
+   "rank": 59.889
   },
   {
    "id": "n10888",
@@ -9113,8 +9333,8 @@
    ],
    "published_at": "2026-12-23T20:51:45.938397+01:00",
    "time": {
-    "ru": "21 час назад",
-    "uk": "21 годину тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "23 декабря 2026, 20:51",
@@ -9406,7 +9626,7 @@
      ]
     }
    },
-   "rank": 61.711,
+   "rank": 60.418,
    "thread": {
     "slug": "peregovory-o-prazhskoi-koalitsii",
     "title": {
@@ -9497,8 +9717,8 @@
    ],
    "published_at": "2026-12-23T20:20:06.156214+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "23 декабря 2026, 20:20",
@@ -9758,7 +9978,7 @@
      ]
     }
    },
-   "rank": 71.838,
+   "rank": 70.318,
    "image_url": "https://img.24n.cz/p/2026/12/roklen360-otkliuchila-onlain-servisy-posle-khakerskoi-ataki-3ebd34d13049b997.webp",
    "image_w": 630,
    "image_h": 350
@@ -9775,8 +9995,8 @@
    ],
    "published_at": "2026-12-23T19:46:44.788880+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "23 декабря 2026, 19:46",
@@ -10036,7 +10256,7 @@
      ]
     }
    },
-   "rank": 56.828,
+   "rank": 55.612,
    "image_url": "https://img.24n.cz/p/2026/12/pardubitse-ostanovila-stroiku-dvukh-munitsipalnykh-domov-na-67d21226a3c6a673.webp",
    "image_w": 620,
    "image_h": 349
@@ -10053,8 +10273,8 @@
    ],
    "published_at": "2026-12-23T19:13:31.278605+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "23 декабря 2026, 19:13",
@@ -10222,7 +10442,7 @@
      ]
     }
    },
-   "rank": 80.771,
+   "rank": 79.023,
    "image_url": "https://img.24n.cz/p/2026/12/meriia-pragi-11-otkazalas-stroit-perekhod-na-ulitse-chodov-6a24e2e8825f4160.webp",
    "image_w": 1200,
    "image_h": 675
@@ -10481,7 +10701,7 @@
      ]
     }
    },
-   "rank": 59.008,
+   "rank": 57.716,
    "image_url": "https://img.24n.cz/p/2026/12/galereia-vystavila-tsvetnye-snimki-pisarzhika-iz-pod-tsenzur-37bf9ebb8cd8ba72.webp",
    "image_w": 1200,
    "image_h": 675
@@ -10543,7 +10763,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 56.777,
+   "rank": 55.53,
    "forecast": true
   },
   {
@@ -10891,7 +11111,7 @@
      ]
     }
    },
-   "rank": 66.345,
+   "rank": 65.836,
    "story": [
     {
      "slug": "zoopark-pragi-24-dekabria-pustit-detei-za-odnu-kronu",
@@ -11118,7 +11338,7 @@
      ]
     }
    },
-   "rank": 68.116,
+   "rank": 67.59,
    "story": [
     {
      "slug": "lish-37-zhitelei-chekhii-veriat-v-chestnuiu-politiku",
@@ -11437,7 +11657,7 @@
      ]
     }
    },
-   "rank": 63.757,
+   "rank": 62.313,
    "story": [
     {
      "slug": "ii-atakoval-servery-22-kompanii-cherez-uiazvimosti-v-linux-i-minecraft",
@@ -11787,7 +12007,7 @@
      ]
     }
    },
-   "rank": 69.638,
+   "rank": 68.042,
    "story": [
     {
      "slug": "salmonella-v-miase-iz-penny-market-opasnye-partii",
@@ -12050,7 +12270,7 @@
      ]
     }
    },
-   "rank": 58.797,
+   "rank": 58.341,
    "story": [
     {
      "slug": "ushel-iz-zhizni-soosnovatel-legendarnogo-yo-yo-band-richard-tesarik",
@@ -12320,7 +12540,7 @@
      ]
     }
    },
-   "rank": 63.006,
+   "rank": 61.562,
    "thread": {
     "slug": "otvetstvennost-sudei-i-prokurorov",
     "title": {
@@ -12616,7 +12836,7 @@
      ]
     }
    },
-   "rank": 65.525,
+   "rank": 64.005,
    "thread": {
     "slug": "rozhdestvenskie-supy-i-vifleemskii-svet-v-prage",
     "title": {
@@ -12791,7 +13011,7 @@
      "body_sha256": "59fb057d1cf3c86658da470363f483e2c5cea718374e94c2df670e7a34e5014d"
     }
    },
-   "rank": 49.144,
+   "rank": 48.004,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-proverit-nakleiki-na-noutbuke-deputata-neshnery-4b6b6c4050cf9dcd.webp",
    "image_w": 1064,
    "image_h": 598
@@ -13004,7 +13224,7 @@
      "also": []
     }
    },
-   "rank": 51.757,
+   "rank": 50.541,
    "story": [
     {
      "slug": "strelba-v-chribska-geroi-ukhozhchik-poluchit-medal-za-spasenie",
@@ -13225,7 +13445,7 @@
      ]
     }
    },
-   "rank": 63.863,
+   "rank": 62.343,
    "image_url": "https://img.24n.cz/p/2026/12/patria-finance-predupredila-klientov-ob-utechke-loginov-3c244b3b26028bcf.webp",
    "image_w": 1200,
    "image_h": 674
@@ -13437,7 +13657,7 @@
      ]
     }
    },
-   "rank": 63.863
+   "rank": 62.343
   },
   {
    "id": "n10871",
@@ -13816,7 +14036,7 @@
      ]
     }
    },
-   "rank": 66.753,
+   "rank": 66.227,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -14122,7 +14342,7 @@
      ]
     }
    },
-   "rank": 80.104,
+   "rank": 79.473,
    "story": [
     {
      "slug": "minekologii-zamenit-nauchnyi-sovet-novoi-strukturoi",
@@ -14481,7 +14701,7 @@
      ]
     }
    },
-   "rank": 62.406,
+   "rank": 60.886,
    "thread": {
     "slug": "gololeditsa-i-ledianoi-dozhd-v-chekhii",
     "title": {
@@ -14790,7 +15010,7 @@
      ]
     }
    },
-   "rank": 62.406,
+   "rank": 60.886,
    "story": [
     {
      "slug": "ministerstvo-kultury-otsenilo-besplatnye-dni-v-zamkakh-v-10-12-mln-kro",
@@ -15032,7 +15252,7 @@
      "body_sha256": "cbe36191e4d3a206a0dc12b1b2e22c35a59871d8b7ee06a68b52e9fad9771b01"
     }
    },
-   "rank": 53.045,
+   "rank": 51.753,
    "image_url": "https://img.24n.cz/p/2026/12/populo-posle-provala-v-anglii-delaet-stavku-na-video-i-frans-50ae805651dcf625.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -15273,7 +15493,7 @@
      ]
     }
    },
-   "rank": 64.659,
+   "rank": 63.063,
    "image_url": "https://img.24n.cz/p/2026/12/pavilon-shkoly-v-cherchanakh-otkryli-chastichno-posle-prover-5d540f972220fdd7.webp",
    "image_w": 1174,
    "image_h": 660
@@ -15433,7 +15653,7 @@
      ]
     }
    },
-   "rank": 55.422,
+   "rank": 54.054,
    "image_url": "https://img.24n.cz/p/2026/12/praga-5-odobrila-proekt-novogo-kvartala-na-barrandove-56d1726f38f2b8ea.webp",
    "images": [
     "https://www.nasepraha.cz/wp-content/uploads/2026/12/Barrandov_tramline-820x590.jpg"
@@ -15642,7 +15862,7 @@
      ]
     }
    },
-   "rank": 30.417,
+   "rank": 29.657,
    "image_url": "https://img.24n.cz/p/2026/12/dom-prestarelykh-v-nameshti-nad-oslavou-zhdet-rodnykh-na-roz-cbe193f36d7e9e48.webp",
    "image_w": 620,
    "image_h": 349
@@ -15980,7 +16200,7 @@
      ]
     }
    },
-   "rank": 60.833,
+   "rank": 59.313,
    "image_url": "https://img.24n.cz/p/2026/12/rozhdestvenskii-uzhin-v-chekhii-podorozhal-do-821-krony-iz-z-c4b020ea5d3c278f.webp",
    "image_w": 1200,
    "image_h": 675
@@ -16214,7 +16434,7 @@
      ]
     }
    },
-   "rank": 65.997,
+   "rank": 64.325,
    "image_url": "https://img.24n.cz/p/2026/12/brnenskaia-phonexia-predstavila-sistemu-dlia-vyiavleniia-pod-791a508138f4d732.webp",
    "image_w": 1200,
    "image_h": 675
@@ -16468,7 +16688,7 @@
      ]
     }
    },
-   "rank": 35.552
+   "rank": 34.64
   },
   {
    "id": "n10860",
@@ -16710,7 +16930,7 @@
      ]
     }
    },
-   "rank": 55.58,
+   "rank": 54.136,
    "thread": {
     "slug": "reforma-zarplat-gossluzhashchikh-v-chekhii",
     "title": {
@@ -17086,7 +17306,7 @@
      ]
     }
    },
-   "rank": 61.431,
+   "rank": 59.834,
    "thread": {
     "slug": "epidemiia-grippa-v-chekhii",
     "title": {
@@ -17368,7 +17588,7 @@
      ]
     }
    },
-   "rank": 59.789,
+   "rank": 58.192,
    "thread": {
     "slug": "sekrety-dolgoletiia-ot-khirurga-shebeka",
     "title": {
@@ -17628,7 +17848,7 @@
      ]
     }
    },
-   "rank": 37.012,
+   "rank": 36.024,
    "thread": {
     "slug": "semki-finala-trilogii-vysehrad",
     "title": {
@@ -18067,7 +18287,7 @@
      ]
     }
    },
-   "rank": 47.07,
+   "rank": 45.778,
    "thread": {
     "slug": "spory-o-finansirovanii-cheshskogo-zdravookhraneniia",
     "title": {
@@ -18341,7 +18561,7 @@
      ]
     }
    },
-   "rank": 55.377,
+   "rank": 53.857,
    "image_url": "https://img.24n.cz/p/2026/12/zoopark-pragi-24-dekabria-pustit-detei-za-odnu-kronu-dcb23617c8954c39.webp",
    "image_w": 750,
    "image_h": 300
@@ -18546,7 +18766,7 @@
      ]
     }
    },
-   "rank": 47.07,
+   "rank": 45.778,
    "image_url": "https://img.24n.cz/p/2026/12/v-prage-razdali-5-tysiach-portsii-salata-nuzhdaiushchimsia-4647713ab4ff1882.webp",
    "image_w": 1366,
    "image_h": 768
@@ -18708,7 +18928,7 @@
      "body_sha256": "9a166b779acebe150397a7d36f26cef907ff9beb59df700da9753291ed2dc71f"
     }
    },
-   "rank": 49.156,
+   "rank": 47.788,
    "image_url": "https://img.24n.cz/p/2026/12/politseiskii-iz-ostravy-lishilsia-pensii-za-podrabotku-na-bo-3101c1ce7b7be00e.webp",
    "image_w": 1366,
    "image_h": 768
@@ -18965,7 +19185,7 @@
      ]
     }
    },
-   "rank": 33.989,
+   "rank": 33.001,
    "story": [
     {
      "slug": "stat-a-cpi-property-group-gotoviat-novyi-dogovor-po-chuchle-arena-prah",
@@ -19356,7 +19576,7 @@
      ]
     }
    },
-   "rank": 41.833,
+   "rank": 40.617,
    "thread": {
     "slug": "poshliny-na-posylki-iz-za-predelov-es",
     "title": {
@@ -19805,7 +20025,7 @@
      ]
     }
    },
-   "rank": 60.135,
+   "rank": 58.386,
    "thread": {
     "slug": "kritika-ministra-oborony-zuny",
     "title": {
@@ -20164,7 +20384,7 @@
      "also": []
     }
    },
-   "rank": 51.482,
+   "rank": 49.962,
    "thread": {
     "slug": "stroitelstvo-uchastka-trassy-d35",
     "title": {
@@ -20379,7 +20599,7 @@
      ]
     }
    },
-   "rank": 43.76,
+   "rank": 42.468,
    "image_url": "https://img.24n.cz/p/2026/12/ostrava-vydelit-140-mln-kron-na-novuiu-kompaniiu-dlia-zhilia-032c2cb99fa9082b.jpeg",
    "image_w": 630,
    "image_h": 350
@@ -20592,7 +20812,7 @@
      ]
     }
    },
-   "rank": 48.151
+   "rank": 46.707
   },
   {
    "id": "n10846",
@@ -20957,7 +21177,7 @@
      ]
     }
    },
-   "rank": 50.686
+   "rank": 49.165
   },
   {
    "id": "n10845",
@@ -21190,7 +21410,7 @@
      ]
     }
    },
-   "rank": 50.686
+   "rank": 49.165
   },
   {
    "id": "n10844",
@@ -21371,7 +21591,7 @@
      ]
     }
    },
-   "rank": 45.617,
+   "rank": 44.249,
    "story": [
     {
      "slug": "moneta-vklad-a-vyber-eur-bankomaty-chto-meniaetsia-dlia-klientov",
@@ -21707,7 +21927,7 @@
      ]
     }
    },
-   "rank": 52.328,
+   "rank": 50.731,
    "thread": {
     "slug": "korruptsionnyi-skandal-v-bolnitse-motol",
     "title": {
@@ -22144,7 +22364,7 @@
      "also": []
     }
    },
-   "rank": 51.569,
+   "rank": 49.973,
    "thread": {
     "slug": "spory-vokrug-detskogo-sertifikata",
     "title": {
@@ -22359,7 +22579,7 @@
      ]
     }
    },
-   "rank": 39.636
+   "rank": 38.344
   },
   {
    "id": "n10840",
@@ -22545,7 +22765,7 @@
      ]
     }
    },
-   "rank": 32.641,
+   "rank": 31.577,
    "image_url": "https://img.24n.cz/p/2026/12/v-iichine-vystavili-starinnyi-mekhanicheskii-vertep-xix-veka-7658a171906743ff.webp",
    "image_w": 620,
    "image_h": 349
@@ -22734,7 +22954,7 @@
      "body_sha256": "247539275afb77f8540a7201cf01a6a8f34a5b7b479ce8c6fc5f38f3fe405e51"
     }
    },
-   "rank": 20.289,
+   "rank": 19.605,
    "image_url": "https://img.24n.cz/p/2026/12/cirk-la-putyka-nabrala-300-zaiavok-no-lish-12-iz-chekhii-591e029b3eb17bb7.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/cirk-la-putyka-nabrala-300-zaiavok-no-lish-12-iz-chekhii-de5fcae399c4b09c.webp",
@@ -23216,7 +23436,7 @@
      ]
     }
    },
-   "rank": 33.726,
+   "rank": 32.548,
    "thread": {
     "slug": "proryvy-v-kvantovykh-vychisleniiakh",
     "title": {
@@ -23618,7 +23838,7 @@
      ]
     }
    },
-   "rank": 41.341,
+   "rank": 39.897,
    "thread": {
     "slug": "bezrabotitsa-v-chekhii-na-urovne-5",
     "title": {
@@ -23919,7 +24139,7 @@
      ]
     }
    },
-   "rank": 36.327,
+   "rank": 35.035,
    "image_url": "https://img.24n.cz/p/2026/12/fio-banka-vernet-dengi-30-klientam-posle-krazhi-polumilliona-a005c35a42d22167.webp",
    "image_w": 1000,
    "image_h": 562
@@ -24132,7 +24352,7 @@
      ]
     }
    },
-   "rank": 29.916,
+   "rank": 28.852,
    "image_url": "https://img.24n.cz/p/2026/12/ekologi-trebuiut-vykliuchit-luch-mira-na-zhizhkovskoi-bashne-c62f181015a2bc49.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/ekologi-trebuiut-vykliuchit-luch-mira-na-zhizhkovskoi-bashne-42d03707b8a89735.webp"
@@ -24280,7 +24500,7 @@
      "body_sha256": "c94fe0df7e2b3acc465d1963cf990ea6d3d118e2384cb4ec6570ae61cd8ac16f"
     }
    },
-   "rank": 26.172,
+   "rank": 25.222,
    "video": {
     "kind": "file",
     "url": "https://vod.idnes.cz/2612/22/VF261222_165346_flv_high_jda.mp4"
@@ -24499,7 +24719,7 @@
      ]
     }
    },
-   "rank": 39.781
+   "rank": 38.337
   },
   {
    "id": "n10832",
@@ -24867,7 +25087,7 @@
      ]
     }
    },
-   "rank": 67.013,
+   "rank": 66.417,
    "thread": {
     "slug": "kritika-ministra-oborony-zuny",
     "title": {
@@ -25123,7 +25343,7 @@
      ]
     }
    },
-   "rank": 34.978,
+   "rank": 33.686,
    "image_url": "https://img.24n.cz/p/2026/12/gelena-vondrachkova-otmenila-kontsert-v-lutserne-iz-za-kolla-3af21950ec2f510b.webp",
    "image_w": 1366,
    "image_h": 768
@@ -25199,7 +25419,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 32.054
+   "rank": 30.777
   },
   {
    "id": "n10829",
@@ -25505,7 +25725,7 @@
      ]
     }
    },
-   "rank": 37.177,
+   "rank": 35.657,
    "thread": {
     "slug": "chekhiia-i-tsel-nato-po-raskhodam-na-oboronu",
     "title": {
@@ -25563,8 +25783,8 @@
    ],
    "published_at": "2026-12-22T19:45:24.209392+01:00",
    "time": {
-    "ru": "1 день назад",
-    "uk": "1 день тому"
+    "ru": "2 дня назад",
+    "uk": "2 дні тому"
    },
    "date": {
     "ru": "22 декабря 2026, 19:45",
@@ -25709,7 +25929,7 @@
      "body_sha256": "587c3faec602c9cb81fbef503c342d129a4c7b135155e9ba0af8159aeb1c4eb0"
     }
    },
-   "rank": 41.787,
+   "rank": 40.25,
    "image_url": "https://img.24n.cz/p/2026/12/zamok-sovinets-zakryli-iz-za-obrusheniia-krepostnoi-steny-2e5d4c608e4312d5.webp",
    "image_w": 1200,
    "image_h": 674
@@ -25727,8 +25947,8 @@
    ],
    "published_at": "2026-12-22T19:13:14.022194+01:00",
    "time": {
-    "ru": "1 день назад",
-    "uk": "1 день тому"
+    "ru": "2 дня назад",
+    "uk": "2 дні тому"
    },
    "date": {
     "ru": "22 декабря 2026, 19:13",
@@ -25877,7 +26097,7 @@
      "body_sha256": "fb54da139034214c5ae888711451c16d85cb6ca357e6b56c5c0a3c5565a8a0aa"
     }
    },
-   "rank": 39.118,
+   "rank": 38.5,
    "image_url": "https://img.24n.cz/p/2026/12/promet-tools-obvinila-strnada-v-popytke-zakhvatit-tatra-truc-38f99405a65e0a2c.webp",
    "image_w": 1200,
    "image_h": 675
@@ -25894,8 +26114,8 @@
    ],
    "published_at": "2026-12-22T19:13:14.022194+01:00",
    "time": {
-    "ru": "1 день назад",
-    "uk": "1 день тому"
+    "ru": "2 дня назад",
+    "uk": "2 дні тому"
    },
    "date": {
     "ru": "22 декабря 2026, 19:13",
@@ -26107,7 +26327,7 @@
      "also": []
     }
    },
-   "rank": 37.34,
+   "rank": 36.75,
    "thread": {
     "slug": "restitutsiia-valderode-i-sudba-zamka-grubyi-rogozets",
     "title": {
@@ -26152,8 +26372,8 @@
    ],
    "published_at": "2026-12-22T19:13:14.022194+01:00",
    "time": {
-    "ru": "1 день назад",
-    "uk": "1 день тому"
+    "ru": "2 дня назад",
+    "uk": "2 дні тому"
    },
    "date": {
     "ru": "22 декабря 2026, 19:13",
@@ -26357,7 +26577,7 @@
      ]
     }
    },
-   "rank": 26.671,
+   "rank": 26.25,
    "image_url": "https://img.24n.cz/p/2026/12/byvshii-ministr-oborony-miloslav-vybornyi-umer-na-75-m-godu-4b4438c931d82d99.webp",
    "image_w": 630,
    "image_h": 350
@@ -41767,8 +41987,8 @@
    ],
    "published_at": "2026-12-21T19:28:56.359784+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "21 декабря 2026, 19:28",
@@ -42012,8 +42232,8 @@
    ],
    "published_at": "2026-12-21T19:28:56.359784+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "21 декабря 2026, 19:28",
@@ -42483,8 +42703,8 @@
    ],
    "published_at": "2026-12-21T18:57:29.204584+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "21 декабря 2026, 18:57",
@@ -42728,8 +42948,8 @@
    ],
    "published_at": "2026-12-21T18:57:29.204584+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "21 декабря 2026, 18:57",
@@ -57282,8 +57502,8 @@
    ],
    "published_at": "2026-12-20T19:43:46.607684+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "20 декабря 2026, 19:43",
@@ -57502,8 +57722,8 @@
    ],
    "published_at": "2026-12-20T19:43:46.607684+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "20 декабря 2026, 19:43",
@@ -57885,8 +58105,8 @@
    ],
    "published_at": "2026-12-20T19:01:30.572042+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "20 декабря 2026, 19:01",
@@ -66637,8 +66857,8 @@
    ],
    "published_at": "2026-12-19T18:56:06.337311+01:00",
    "time": {
-    "ru": "4 дня назад",
-    "uk": "4 дні тому"
+    "ru": "5 дней назад",
+    "uk": "5 днів тому"
    },
    "date": {
     "ru": "19 декабря 2026, 18:56",
@@ -75665,8 +75885,8 @@
    ],
    "published_at": "2026-12-18T19:37:26.808736+01:00",
    "time": {
-    "ru": "5 дней назад",
-    "uk": "5 днів тому"
+    "ru": "6 дней назад",
+    "uk": "6 днів тому"
    },
    "date": {
     "ru": "18 декабря 2026, 19:37",
@@ -75948,8 +76168,8 @@
    ],
    "published_at": "2026-12-18T19:07:59.809149+01:00",
    "time": {
-    "ru": "5 дней назад",
-    "uk": "5 днів тому"
+    "ru": "6 дней назад",
+    "uk": "6 днів тому"
    },
    "date": {
     "ru": "18 декабря 2026, 19:07",
@@ -76268,262 +76488,6 @@
      600
     ]
    ]
-  },
-  {
-   "id": "n10628",
-   "ai_assisted": true,
-   "slug": "sn-emovna-otkazalas-prodlit-lgotu-po-nds-dlia-ct-i-cro",
-   "source": "seznamzpravy.cz",
-   "original_url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ct-a-cro-uz-nebudou-mit-vyjimku-na-odpocty-dph-snemovna-ji-neprodlouzila-323364",
-   "top": false,
-   "tags": [
-    "zakon",
-    "cesko"
-   ],
-   "published_at": "2026-12-18T19:07:59.809149+01:00",
-   "time": {
-    "ru": "5 дней назад",
-    "uk": "5 днів тому"
-   },
-   "date": {
-    "ru": "18 декабря 2026, 19:07",
-    "uk": "18 грудня 2026, 19:07"
-   },
-   "ru": {
-    "title": "Снјемовна отказалась продлить льготу по НДС для ČT и ČRo",
-    "lede": "18 декабря 2026 года Снјемовна Чехии отказалась продлить налоговое исключение по НДС для Чешского телевидения и Чешского радио, что приведет к значительным убыткам.",
-    "meta_description": "Снјемовна Чехии не продлила исключение по НДС для Чешского телевидения и Чешского радио, что грозит им потерями в сотни миллионов крон.",
-    "paras": [
-     "<p>В ходе обсуждения законопроекта о налоге на добавленную стоимость (НДС) 18 декабря 2026 года чешская Снјемовна отвергла предложение о продлении налогового исключения для Чешского телевидения (ČT) и Чешского радио (ČRo). Это решение вступит в силу с 1 января 2028 года, когда оба медиа потеряют возможность использовать льготы по НДС, что приведет к убыткам в сотни миллионов крон.</p>",
-     "<p>Исключение, введенное в 2017 году, позволяло ЧТ и ЧР снижать свои налоговые обязательства. Чешское телевидение прогнозирует, что потеряет около <b>400 миллионов крон</b> в год, тогда как Чешское радио оценивает свои убытки в <b>120-130 миллионов крон</b> ежегодно. Таким образом, общий финансовый ущерб может достигнуть <b>530 миллионов крон</b> в год с 2028 года.</p>",
-     "<p>Народные депутаты от партии STAN, Луция Седмиградска и Эстер Веимерова, предложили продление исключения до конца <b>2030 года</b>. Однако за это предложение проголосовали только <b>48 из 129</b> депутатов, и <b>65</b> высказались против.</p>",
-     "<p>Министр финансов Алена Схильлерова заявила, что исключение противоречит директиве ЕС по НДС и не имеет отношения к обсуждаемому законопроекту. Она также добавила, что работает над изменениями в финансировании общественных медиа и готова пересмотреть исключение.</p>",
-     "<p>Бывший министр культуры Мартин Бакса предостерег, что отмена исключения приведет к серьезным финансовым последствиям для обоих медиа и создаст сложности в налоговом учете.</p>",
-     "<p>Законопроект о НДС также упрощает правила для трансакций в рамках ЕС и меняет нормы о поставках энергии.</p>",
-     "<p>Новую редакцию закона должен одобрить Сенат, после чего её подпишет президент. Вопрос о продлении исключения может ещё вернуться на повестку, но сроки для этого пока не определены.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Что произошло с исключением по НДС для ČT и ČRo?",
-      "a": "Снјемовна Чехии 18 декабря 2026 года отказалась продлить исключение до 2030 года. Оно истечет в конце 2027 года."
-     },
-     {
-      "q": "Какова финансовая потеря для ČT и ČRo?",
-      "a": "Чешское телевидение ожидает потерю около 400 миллионов крон в год, Чешское радио - 120-130 миллионов крон. Общий ущерб составит около 530 миллионов крон."
-     },
-     {
-      "q": "Кто предложил продление исключения и как прошло голосование?",
-      "a": "Предложение о продлении исключения сделали депутаты STAN Луция Седмиградска и Эстер Веимерова. В голосовании поддержали его 48 депутатов, против высказались 65."
-     },
-     {
-      "q": "Будет ли правительство еще рассматривать это исключение?",
-      "a": "Министр финансов Алена Схильлерова сообщила, что работает над изменениями в финансировании общественных медиа и может включить вопрос о налоговом исключении в свои предложения."
-     }
-    ],
-    "impact": "Снјемовна Чехии приняла решение, которое приведет к значительным потерям для Чешского телевидения и Чешского радио, начиная с 2028 года. Оба медиа должны будут пересмотреть свои финансовые планы в связи с предстоящими убытками в размере сотен миллионов крон.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Снјемовна отвергла продление налогового исключения по НДС для ČT и ČRo, и с 1 января 2028 года оба медиа потеряют льготу.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "ČT прогнозирует потерю около 400 миллионов крон в год, а ČRo — 120–130 миллионов крон ежегодно.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Предложение STAN продлить исключение до конца 2030 года поддержали 48 из 129 депутатов, против высказались 65.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Министр финансов Алена Схильлерова заявила, что исключение противоречит директиве ЕС по НДС и не относится к обсуждаемому законопроекту.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [
-      {
-       "term": "Снјемовна",
-       "definition": "Нижняя палата парламента Чехии, которая рассматривала законопроект о НДС и голосовала по предложению о продлении исключения.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "STAN",
-       "definition": "STAN — чешское правоцентристское либеральное политическое движение, изначально ориентированное на коммунальную и региональную политику, а после 2010 и особенно 2017 года — и на общенациональную.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "Алена Схильлерова",
-       "definition": "Чешская политикиня, с декабря 2025 года министр финансов и заместитель председателя третьего правительства Андрея Бабиша.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      }
-     ],
-     "checklist": null,
-     "body_sha256": "10c6a9d0b402488e7abbf7f7f3217f2a438fc1a77662f6b6624dbecc0b5a0a93"
-    },
-    "context": {
-     "v": 1,
-     "before": "",
-     "assessment": "",
-     "refs": [],
-     "links": [],
-     "also": [
-      {
-       "slug": "dvorzhak-predlozhil-zakrepit-finansirovanie-ct-khartiei-na-neskolko-le",
-       "title": "Дворжак предложил закрепить финансирование ČT хартией на несколько лет",
-       "desc": "Петр Дворжак о своём отстранении от руководства кинофондом, отмене телесборов и строительстве Влтавской филармонии в Праге.",
-       "date": "8 декабря 2026, 08:58",
-       "img": ""
-      },
-      {
-       "slug": "obshchestvennye-smi-chekhii-ne-poluchat-deneg-iz-gosbiudzheta",
-       "title": "Общественные СМИ Чехии не получат денег из госбюджета",
-       "desc": "Министр финансов Чехии Алена Шиллерова заявила, что ČT и ČRo не будут получать деньги из госбюджета. Новый механизм финансирования будет предсказуемым…",
-       "date": "30 ноября 2026, 04:45",
-       "img": ""
-      }
-     ]
-    }
-   },
-   "uk": {
-    "title": "Палата депутатів відмовилася продовжити пільгу з ПДВ для ČT і ČRo",
-    "lede": "18 грудня 2026 року Палата депутатів Чехії відмовилася продовжити податкове виключення з ПДВ для Чеського телебачення і Чеського радіо, що призведе до значних збитків.",
-    "meta_description": "Палата депутатів Чехії не продовжила виключення з ПДВ для Чеського телебачення і Чеського радіо, що загрожує їм втратами в сотні мільйонів крон.",
-    "paras": [
-     "<p>Під час обговорення законопроєкту про податок на додану вартість (ПДВ) 18 грудня 2026 року чеська Палата депутатів відхилила пропозицію про продовження податкового виключення для Чеського телебачення (ČT) і Чеського радіо (ČRo). Це рішення набуде чинності з 1 січня 2028 року, коли обидва медіа втратять можливість користуватися пільгами з ПДВ, що призведе до збитків у сотні мільйонів крон.</p>",
-     "<p>Виключення, запроваджене 2017 року, дозволяло ČT і ČRo знижувати свої податкові зобов'язання. Чеське телебачення прогнозує, що втратить близько <b>400 мільйонів крон</b> на рік, тоді як Чеське радіо оцінює свої збитки в <b>120-130 мільйонів крон</b> щороку. Таким чином, загальна фінансова шкода може сягнути <b>530 мільйонів крон</b> на рік із 2028 року.</p>",
-     "<p>Народні депутати від партії STAN Луція Седмиградська та Естер Веїмерова запропонували продовжити виключення до кінця <b>2030 року</b>. Однак за цю пропозицію проголосували лише <b>48 із 129</b> депутатів, і <b>65</b> висловилися проти.</p>",
-     "<p>Міністерка фінансів Алена Схіллерова заявила, що виключення суперечить директиві ЄС із ПДВ і не має стосунку до законопроєкту, який обговорюється. Вона також додала, що працює над змінами у фінансуванні суспільних медіа і готова переглянути виключення.</p>",
-     "<p>Колишній міністр культури Мартін Бакса попередив, що скасування виключення призведе до серйозних фінансових наслідків для обох медіа і створить складнощі в податковому обліку.</p>",
-     "<p>Законопроєкт про ПДВ також спрощує правила для трансакцій у межах ЄС і змінює норми щодо постачання енергії.</p>",
-     "<p>Нову редакцію закону має схвалити Сенат, після чого її підпише президент. Питання про продовження виключення може ще повернутися до порядку денного, але терміни для цього поки не визначені.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Що сталося з виключенням з ПДВ для ČT і ČRo?",
-      "a": "Палата депутатів Чехії 18 грудня 2026 року відмовилася продовжити виключення до 2030 року. Воно спливе наприкінці 2027 року."
-     },
-     {
-      "q": "Якою є фінансова втрата для ČT і ČRo?",
-      "a": "Чеське телебачення очікує втрату близько 400 мільйонів крон на рік, Чеське радіо - 120-130 мільйонів крон. Загальна шкода становитиме близько 530 мільйонів крон."
-     },
-     {
-      "q": "Хто запропонував продовжити виключення і як пройшло голосування?",
-      "a": "Пропозицію про продовження виключення зробили депутати STAN Луція Седмиградська та Естер Веїмерова. У голосуванні її підтримали 48 депутатів, проти висловилися 65."
-     },
-     {
-      "q": "Чи розглядатиме уряд це виключення ще раз?",
-      "a": "Міністерка фінансів Алена Схіллерова повідомила, що працює над змінами у фінансуванні суспільних медіа і може включити питання про податкове виключення до своїх пропозицій."
-     }
-    ],
-    "impact": "",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Снјемовна відхилила продовження податкового винятку з ПДВ для ČT і ČRo, і з 1 січня 2028 року обидва медіа втратять пільгу.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "ČT прогнозує втрату близько 400 мільйонів крон на рік, а ČRo — 120–130 мільйонів крон щорічно.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Пропозицію STAN продовжити виняток до кінця 2030 року підтримали 48 із 129 депутатів, проти висловилися 65.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Міністерка фінансів Алена Схильлерова заявила, що виняток суперечить директиві ЄС з ПДВ і не стосується обговорюваного законопроєкту.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [],
-     "checklist": null,
-     "body_sha256": "be300f1d934130a1b641ae10b23a5421a5a4d418f74d6beaa00d6975f0107d26"
-    },
-    "context": {
-     "v": 1,
-     "before": "",
-     "assessment": "",
-     "refs": [],
-     "links": [],
-     "also": [
-      {
-       "slug": "dvorzhak-predlozhil-zakrepit-finansirovanie-ct-khartiei-na-neskolko-le",
-       "title": "Дворжак запропонував закріпити фінансування ČT хартією на кілька років",
-       "desc": "Петр Дворжак про своє відсторонення від керівництва кінофондом, скасування телезборів і будівництво Влтавської філармонії у Празі.",
-       "date": "8 грудня 2026, 08:58",
-       "img": ""
-      },
-      {
-       "slug": "obshchestvennye-smi-chekhii-ne-poluchat-deneg-iz-gosbiudzheta",
-       "title": "Громадські ЗМІ Чехії не отримають грошей з держбюджету",
-       "desc": "Міністерка фінансів Чехії Алена Шиллерова заявила, що ČT і ČRo не отримуватимуть грошей з держбюджету. Новий механізм фінансування буде передбачуваним…",
-       "date": "30 листопада 2026, 04:45",
-       "img": ""
-      }
-     ]
-    }
-   },
-   "rank": 40.25,
-   "sources": [
-    {
-     "domain": "denikn.cz",
-     "official": false,
-     "url": "https://denikn.cz/minuta/2286050/",
-     "title": "Rozpočtový výbor nedoporučil prodloužit výjimku u DPH pro ČT a ČRo"
-    },
-    {
-     "domain": "lupa.cz",
-     "official": false,
-     "url": "https://www.lupa.cz/aktuality/poslanci-neprodlouzili-danovou-vyjimku-pro-ct-a-rozhlas-ve-hre-je-pul-miliardy-rocne/",
-     "title": "Poslanci neprodloužili daňovou výjimku pro ČT a rozhlas. Ve hře je půl miliardy ročně - Lupa.cz"
-    },
-    {
-     "domain": "ceskyzpravodaj24.cz",
-     "official": false,
-     "url": "https://ceskyzpravodaj24.cz/ct-a-cro-bez-prodlouzeni-vyjimky/",
-     "title": "ČT a ČRo bez prodloužení výjimky – Český zpravodaj"
-    }
-   ],
-   "show_sources": true,
-   "corroboration": 3,
-   "image_url": "https://img.24n.cz/p/2026/12/sn-emovna-otkazalas-prodlit-lgotu-po-nds-dlia-ct-i-cro-9ce1160df8e9d8fd.webp",
-   "image_w": 1200,
-   "image_h": 674
   }
  ],
  "stories": [
