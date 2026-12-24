@@ -1,8 +1,233 @@
 {
- "updated_at": "2026-12-24T14:02:29+00:00",
+ "updated_at": "2026-12-24T14:33:03+00:00",
  "count": 300,
  "generated_by": "autopost",
  "articles": [
+  {
+   "id": "n10925",
+   "ai_assisted": true,
+   "slug": "v-beskidakh-poshel-sneg-a-dorogi-moravii-pokrylis-ldom",
+   "source": "novinky.cz",
+   "original_url": "https://www.novinky.cz/clanek/pocasi-na-lyse-hore-i-pustevnach-v-beskydech-huste-snezi-40615407",
+   "top": false,
+   "tags": [
+    "cesko",
+    "zdorovie"
+   ],
+   "published_at": "2026-12-24T15:33:02.142875+01:00",
+   "time": {
+    "ru": "только что",
+    "uk": "щойно"
+   },
+   "date": {
+    "ru": "24 декабря 2026, 15:33",
+    "uk": "24 грудня 2026, 15:33"
+   },
+   "ru": {
+    "title": "В Бескидах пошёл снег, а дороги Моравии покрылись льдом",
+    "lede": "В районе Лысе горы и на Пустевнах в Бескидах начался снегопад, а дороги в горах Моравии покрылись ледяной коркой.",
+    "meta_description": "В горах Чехии выпал свежий снег, а дороги Моравии покрылись наледью. Синоптики прогнозируют потепление к вечеру четверга.",
+    "paras": [
+     "<p>Снег пошёл в рождественское утро, граница снегопадов сначала держалась примерно на высоте шестисот метров над уровнем моря. На Лысе горы, где перед праздниками лежало около пятнадцати сантиметров снега, быстро прибавляется свежий слой. Снег порадовал туристов и любителей зимних видов спорта на других горных курортах региона, где температура держится около нуля.</p>",
+     "<p>Днём и вечером в четверг осадки ослабнут и перейдут в местные ливни, облачность с северо-запада временно уменьшится. Одновременно потеплеет, а граница снегопадов поднимется выше одиннадцати метров над уровнем моря.</p>",
+     "<p>В горных районах Моравии дороги низших классов местами в четверг утром при понижении температуры покрывались льдом. Проехать по ним можно было с повышенной осторожностью - это следует из данных Управления дорог и автомагистралей Чешской Республики.</p>",
+     "<p>Управление дорог предупреждает о снеге на проезжей части дороги I/44 на Червеногорске седло на стыке регионов Шумперка и Есеницко. На автомагистрали D35 возле Оломоуца есть риск аквапланирования.</p>",
+     "<p>По прогнозу Чешского гидрометеорологического института, в четверг в Злинском, Моравскослезском и Оломоуцком краях будет пасмурно с дождём, а в высоких точках преимущественно можно ожидать дождь со снегом или снегопад. К вечеру осадки прекратятся. Самые высокие дневные температуры ожидаются от трёх до семи градусов Цельсия, в горах будет прохладнее.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Где начался сильный снегопад?",
+      "a": "Снег пошел в Бескидах на Лысы горы и Пустевнами, а также на других курортах региона."
+     },
+     {
+      "q": "Какая ситуация на дорогах?",
+      "a": "Дороги низших классов в горах Моравии местами покрылись наледью, проезд по ним возможен с повышенной осторожностью."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "В рождественское утро в районе Лысе горы и на Пустевнах в Бескидах начался снегопад.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "В горных районах Моравии дороги низших классов местами в четверг утром покрывались льдом из-за понижения температуры.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [],
+     "checklist": null,
+     "body_sha256": "cb4eed1fcda0226a64ca3fe027440326322944ba02989b282e9c3e89d74c906a"
+    },
+    "context": {
+     "v": 1,
+     "before": "В горах Чехии перед Рождеством прошла сильная оттепель. Снег таял очень быстро, особенно на востоке страны. Например, на Лысе горе слой снега уменьшился с 67 до 11 сантиметров, а на многих станциях в Бескидах и других чешских Карпатах снег исчез полностью [1]. В рождественское утро погода снова изменилась. В Бескидах, в районе Лысы горы и на Пустевнах, начался снегопад. Снег порадовал туристов и любителей зимних видов спорта.",
+     "assessment": "Сейчас в горах Моравии сложные условия. Дороги низших классов местами покрылись льдом, поэтому Управление дорог и автомагистралей Чешской Республики призывает водителей быть осторожнее. По данным управления, снег лежит на дороге I/44 на Червеногорске седло, а на автомагистрали D35 возле Оломоуца есть риск аквапланирования. По прогнозу Чешского гидрометеорологического института, днём и вечером осадки ослабнут. Граница снегопадов поднимется выше, а к вечеру дождь и снег прекратятся.",
+     "refs": [
+      {
+       "slug": "na-lyse-gore-sneg-rastaial-s-67-do-11-santimetrov",
+       "title": "На Лысе горе снег растаял с 67 до 11 сантиметров",
+       "desc": "На чешских горах наблюдается оттепель, которая привела к значительному таянию снега, особенно на востоке страны.",
+       "date": "22 декабря 2026, 13:21",
+       "img": "https://img.24n.cz/p/2026/12/na-lyse-gore-sneg-rastaial-s-67-do-11-santimetrov-e4d0974279278e38.webp"
+      }
+     ],
+     "links": [
+      {
+       "slug": "led-na-iuge-chekhii-stal-prichinoi-bolee-30-avarii-i-travm-u-20-chelov",
+       "title": "Лёд на юге Чехии стал причиной более 30 аварий и травм у 20 человек",
+       "desc": "На юге Чехии из-за гололедицы произошло более 30 аварий, пострадали два десятка человек. Дорожники солят трассы, но лед появляется снова.",
+       "date": "26 ноября 2026, 09:55",
+       "img": "https://img.24n.cz/p/2026/11/led-na-iuge-chekhii-stal-prichinoi-bolee-30-avarii-i-travm-u-d89b3accf94fbbe5.webp",
+       "block": 2,
+       "phrase": "дороги низших классов местами"
+      }
+     ],
+     "also": [
+      {
+       "slug": "chmu-predupredil-o-gololede-i-snege-v-chekhii-do-kontsa-nedeli",
+       "title": "ČHMÚ предупредил о гололёде и снеге в Чехии до конца недели",
+       "desc": "ČHMÚ предупреждает о гололёде, снегопадах и морозах в Чехии с 7 по 13 декабря. Подробный прогноз на неделю: когда снег, когда оттепель и морозы до −14°C.",
+       "date": "7 декабря 2026, 06:47",
+       "img": "https://img.24n.cz/p/2026/12/chmu-predupredil-o-gololede-i-snege-v-chekhii-do-kontsa-nede-40b2db7cf47ce23f.webp"
+      },
+      {
+       "slug": "pervye-lyzhniki-vyshli-na-sneg-na-kurortakh-pod-pragoi",
+       "title": "Первые лыжники вышли на снег на курортах под Прагой",
+       "desc": "Горнолыжные курорты в регионах Příbramsko и около Праги успешно открыли сезон. Читайте об условиях на склонах и посещаемости.",
+       "date": "6 декабря 2026, 18:53",
+       "img": "https://img.24n.cz/p/2026/12/pervye-lyzhniki-vyshli-na-sneg-na-kurortakh-pod-pragoi-168e484ae15b901c.webp"
+      }
+     ]
+    }
+   },
+   "uk": {
+    "title": "У Бескидах пішов сніг, а дороги Моравії вкрилися льодом",
+    "lede": "У районі Лисої гори та на Пустевнах у Бескидах почався снігопад, а дороги в горах Моравії вкрилися крижаною кіркою.",
+    "meta_description": "У горах Чехії випав свіжий сніг, а дороги Моравії вкрилися ожеледицею. Синоптики прогнозують потепління до вечора четверга.",
+    "paras": [
+     "<p>Сніг пішов різдвяного ранку, межа снігопадів спочатку трималася приблизно на висоті шестисот метрів над рівнем моря. На Лисій горі, де перед святами лежало близько п'ятнадцяти сантиметрів снігу, свіжий шар швидко додається. Сніг потішив туристів і любителів зимових видів спорту на інших гірських курортах регіону, де температура тримається близько нуля.</p>",
+     "<p>Удень і ввечері в четвер опади ослабнуть і перейдуть у місцеві зливи, хмарність із північного заходу тимчасово зменшиться. Водночас потеплішає, а межа снігопадів підніметься вище одинадцяти метрів над рівнем моря.</p>",
+     "<p>У гірських районах Моравії дороги нижчих класів місцями в четвер уранці при зниженні температури вкривалися льодом. Проїхати ними можна було з підвищеною обережністю - це випливає з даних Управління доріг і автомагістралей Чеської Республіки.</p>",
+     "<p>Управління доріг попереджає про сніг на проїзній частині дороги I/44 на Червеногорському сідлі на стику регіонів Шумперка і Єсеницько. На автомагістралі D35 біля Оломоуца є ризик аквапланування.</p>",
+     "<p>За прогнозом Чеського гідрометеорологічного інституту, в четвер у Злінському, Моравськосілезькому та Оломоуцькому краях буде похмуро з дощем, а у високих точках переважно можна очікувати дощ зі снігом або снігопад. До вечора опади припиняться. Найвищі денні температури очікуються від трьох до семи градусів Цельсія, у горах буде прохолодніше.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Де почався сильний снігопад?",
+      "a": "Сніг пішов у Бескидах на Лисій горі та Пустевнах, а також на інших курортах регіону."
+     },
+     {
+      "q": "Яка ситуація на дорогах?",
+      "a": "Дороги нижчих класів у горах Моравії місцями вкрилися ожеледицею, проїзд ними можливий з підвищеною обережністю."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Різдвяним ранком у районі Лисе гори та на Пустевнах у Бескидах почався снігопад.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "У гірських районах Моравії дороги нижчих класів подекуди у четвер вранці вкривалися кридою через зниження температури.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [],
+     "checklist": null,
+     "body_sha256": "c1ef70ac4dedaed2799111e628b029cad62f9ce739147edb88753f435c132cef"
+    },
+    "context": {
+     "v": 1,
+     "before": "У горах Чехії перед Різдвом пройшла сильна відлига. Сніг танув дуже швидко, особливо на сході країни. Наприклад, на Лисій горі шар снігу зменшився з 67 до 11 сантиметрів, а на багатьох станціях у Бескидах та інших чеських Карпатах сніг зник повністю [1]. Різдвяного ранку погода знову змінилася. У Бескидах, у районі Лисої гори та на Пустевнах, почався снігопад. Сніг потішив туристів і любителів зимових видів спорту.",
+     "assessment": "Зараз у горах Моравії складні умови. Дороги нижчих класів місцями вкрилися льодом, тому Управління доріг і автомагістралей Чеської Республіки закликає водіїв бути обережнішими. За даними управління, сніг лежить на дорозі I/44 на Червеногорському сідлі, а на автомагістралі D35 біля Оломоуца є ризик аквапланування. За прогнозом Чеського гідрометеорологічного інституту, вдень і ввечері опади ослабнуть. Межа снігопадів підніметься вище, а до вечора дощ і сніг припиняться.",
+     "refs": [
+      {
+       "slug": "na-lyse-gore-sneg-rastaial-s-67-do-11-santimetrov",
+       "title": "На Лисій горі сніг розтанув з 67 до 11 сантиметрів",
+       "desc": "У чеських горах спостерігається відтепель, яка призвела до значного танення снігу, особливо на сході країни.",
+       "date": "22 грудня 2026, 13:21",
+       "img": "https://img.24n.cz/p/2026/12/na-lyse-gore-sneg-rastaial-s-67-do-11-santimetrov-e4d0974279278e38.webp"
+      }
+     ],
+     "links": [
+      {
+       "slug": "led-na-iuge-chekhii-stal-prichinoi-bolee-30-avarii-i-travm-u-20-chelov",
+       "title": "Ожеледиця на півдні Чехії спричинила понад 30 аварій і травми у 20 людей",
+       "desc": "На півдні Чехії через ожеледицю сталося понад 30 аварій, постраждали два десятки людей. Дорожники солять траси, але лід з'являється знову.",
+       "date": "26 листопада 2026, 09:55",
+       "img": "https://img.24n.cz/p/2026/11/led-na-iuge-chekhii-stal-prichinoi-bolee-30-avarii-i-travm-u-d89b3accf94fbbe5.webp",
+       "block": 2,
+       "phrase": "дороги нижчих класів місцями"
+      }
+     ],
+     "also": [
+      {
+       "slug": "chmu-predupredil-o-gololede-i-snege-v-chekhii-do-kontsa-nedeli",
+       "title": "ČHMÚ попередив про ожеледицю та сніг у Чехії до кінця тижня",
+       "desc": "ČHMÚ попереджає про ожеледицю, снігопади та морози в Чехії з 7 по 13 грудня. Детальний прогноз на тиждень: коли сніг, коли відлига і морози до −14°C.",
+       "date": "7 грудня 2026, 06:47",
+       "img": "https://img.24n.cz/p/2026/12/chmu-predupredil-o-gololede-i-snege-v-chekhii-do-kontsa-nede-40b2db7cf47ce23f.webp"
+      },
+      {
+       "slug": "pervye-lyzhniki-vyshli-na-sneg-na-kurortakh-pod-pragoi",
+       "title": "Перші лижники вийшли на сніг на курортах під Прагою",
+       "desc": "Гірськолижні курорти в регіонах Příbramsko та біля Праги успішно відкрили сезон. Читайте про умови на схилах та відвідуваність.",
+       "date": "6 грудня 2026, 18:53",
+       "img": "https://img.24n.cz/p/2026/12/pervye-lyzhniki-vyshli-na-sneg-na-kurortakh-pod-pragoi-168e484ae15b901c.webp"
+      }
+     ]
+    }
+   },
+   "rank": 75.0,
+   "story": [
+    {
+     "slug": "na-lyse-gore-sneg-rastaial-s-67-do-11-santimetrov",
+     "ru": "На Лысе горе снег растаял с 67 до 11 сантиметров",
+     "uk": "На Лисій горі сніг розтанув з 67 до 11 сантиметрів",
+     "published_at": "2026-12-22T13:21:37.468854+01:00",
+     "date": {
+      "ru": "22 декабря 2026, 13:21",
+      "uk": "22 грудня 2026, 13:21"
+     }
+    }
+   ],
+   "image_url": "https://img.24n.cz/p/2026/12/v-beskidakh-poshel-sneg-a-dorogi-moravii-pokrylis-ldom-5986d93407c4f6bd.webp",
+   "images": [
+    "https://img.24n.cz/p/2026/12/v-beskidakh-poshel-sneg-a-dorogi-moravii-pokrylis-ldom-b0bac45596203532.webp"
+   ],
+   "photo_spots": [
+    {
+     "url": "https://img.24n.cz/p/2026/12/v-beskidakh-poshel-sneg-a-dorogi-moravii-pokrylis-ldom-b0bac45596203532.webp",
+     "after": 2,
+     "caption": "заснеженные указатели троп в зимнем лесу"
+    }
+   ],
+   "image_w": 1200,
+   "image_h": 675,
+   "images_wh": [
+    [
+     1200,
+     675
+    ]
+   ]
+  },
   {
    "id": "n10924",
    "ai_assisted": true,
@@ -17,8 +242,8 @@
    ],
    "published_at": "2026-12-24T15:02:28.215946+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "30 минут назад",
+    "uk": "30 хвилин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 15:02",
@@ -269,8 +494,8 @@
    ],
    "published_at": "2026-12-24T15:02:28.215946+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "30 минут назад",
+    "uk": "30 хвилин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 15:02",
@@ -416,8 +641,8 @@
    ],
    "published_at": "2026-12-24T15:02:28.215946+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "30 минут назад",
+    "uk": "30 хвилин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 15:02",
@@ -587,8 +812,8 @@
    ],
    "published_at": "2026-12-24T14:28:03.138248+01:00",
    "time": {
-    "ru": "34 минуты назад",
-    "uk": "34 хвилини тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "24 декабря 2026, 14:28",
@@ -744,8 +969,8 @@
    ],
    "published_at": "2026-12-24T14:28:03.138248+01:00",
    "time": {
-    "ru": "34 минуты назад",
-    "uk": "34 хвилини тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "24 декабря 2026, 14:28",
@@ -1188,8 +1413,8 @@
    ],
    "published_at": "2026-12-24T13:26:06.644487+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "24 декабря 2026, 13:26",
@@ -1972,7 +2197,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 87.974
+   "rank": 87.326
   },
   {
    "id": "n10914",
@@ -2198,7 +2423,7 @@
      ]
     }
    },
-   "rank": 89.611,
+   "rank": 88.948,
    "image_url": "https://img.24n.cz/p/2026/12/aktsiia-daruj-kelimek-v-brno-sobrala-rekordnye-5-3-mln-kron-d19c22f76b6cc013.webp",
    "image_w": 1200,
    "image_h": 675
@@ -2216,8 +2441,8 @@
    ],
    "published_at": "2026-12-24T11:14:21.881146+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "24 декабря 2026, 11:14",
@@ -2419,7 +2644,7 @@
      "also": []
     }
    },
-   "rank": 98.842,
+   "rank": 98.106,
    "story": [
     {
      "slug": "praga-postroit-zdanie-dlia-kartin-mukhi-po-soglasheniiu-s-naslednitsei",
@@ -2671,7 +2896,7 @@
      ]
     }
    },
-   "rank": 107.882
+   "rank": 107.072
   },
   {
    "id": "n10911",
@@ -2685,8 +2910,8 @@
    ],
    "published_at": "2026-12-24T10:12:31.784904+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 10:12",
@@ -2878,7 +3103,7 @@
      ]
     }
    },
-   "rank": 87.618,
+   "rank": 86.955,
    "image_url": "https://img.24n.cz/p/2026/12/uchenye-iz-brno-delaiut-iz-karpa-vetchinu-i-kolbasu-82444d3ca1f9ec52.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/uchenye-iz-brno-delaiut-iz-karpa-vetchinu-i-kolbasu-bc4a407919215534.webp"
@@ -2911,8 +3136,8 @@
    ],
    "published_at": "2026-12-24T10:12:31.784904+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 10:12",
@@ -3096,7 +3321,7 @@
      ]
     }
    },
-   "rank": 73.015,
+   "rank": 72.463,
    "image_url": "https://img.24n.cz/p/2026/12/suprugi-kapits-vstretili-rozhdestvo-s-priemnoi-dochkoi-maei-aeb4073061d7882a.webp",
    "image_w": 630,
    "image_h": 350
@@ -3436,7 +3661,7 @@
      ]
     }
    },
-   "rank": 91.749,
+   "rank": 91.05,
    "thread": {
     "slug": "money-maker-2026-i-investitsii-v-anthropic",
     "title": {
@@ -3714,7 +3939,7 @@
      ]
     }
    },
-   "rank": 48.289,
+   "rank": 47.921,
    "image_url": "https://img.24n.cz/p/2026/12/75-letnii-kostelnik-irzhi-mikhal-ishchet-preemnika-uzhe-25-l-9eec6d6c61c2aa74.webp",
    "image_w": 630,
    "image_h": 350
@@ -3917,7 +4142,7 @@
      ]
     }
    },
-   "rank": 91.749,
+   "rank": 91.05,
    "image_url": "https://img.24n.cz/p/2026/12/sotsiolog-obiasnila-pochemu-cheshskie-pensionery-sidiat-doma-382962052a8f7831.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/sotsiolog-obiasnila-pochemu-cheshskie-pensionery-sidiat-doma-3552f9eb8e9a1291.webp"
@@ -3951,8 +4176,8 @@
    ],
    "published_at": "2026-12-24T09:11:23.055327+01:00",
    "time": {
-    "ru": "5 часов назад",
-    "uk": "5 годин тому"
+    "ru": "6 часов назад",
+    "uk": "6 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 09:11",
@@ -4204,7 +4429,7 @@
      ]
     }
    },
-   "rank": 81.499,
+   "rank": 80.873,
    "image_url": "https://img.24n.cz/p/2026/12/deputaty-chekhii-doverili-ii-pisma-i-popravki-no-ne-zakony-d6f3479aaf2382d3.webp",
    "image_w": 1200,
    "image_h": 674
@@ -4221,8 +4446,8 @@
    ],
    "published_at": "2026-12-24T09:11:23.055327+01:00",
    "time": {
-    "ru": "5 часов назад",
-    "uk": "5 годин тому"
+    "ru": "6 часов назад",
+    "uk": "6 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 09:11",
@@ -4498,7 +4723,7 @@
      ]
     }
    },
-   "rank": 57.529,
+   "rank": 57.087,
    "image_url": "https://img.24n.cz/p/2026/12/psikhologi-obiasnili-detskie-reaktsii-vzroslykh-na-prazdnika-aa76c14ae58fade3.webp",
    "image_w": 1200,
    "image_h": 675
@@ -4785,7 +5010,7 @@
      "also": []
     }
    },
-   "rank": 85.558,
+   "rank": 84.896,
    "image_url": "https://img.24n.cz/p/2026/12/kardiologi-opisali-sindrom-sviatogo-serdtsa-posle-alkogolia-f2320118e71ff048.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/kardiologi-opisali-sindrom-sviatogo-serdtsa-posle-alkogolia-bdd883b2089986d1.webp"
@@ -4819,8 +5044,8 @@
    ],
    "published_at": "2026-12-24T08:04:21.391663+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 08:04",
@@ -4930,7 +5155,7 @@
      "body_sha256": "6c932bbe6d97f778085bc8553cbb2b67aa8c23432ff5d1fea0258b37a96c6fd4"
     }
    },
-   "rank": 56.56,
+   "rank": 56.119,
    "image_url": "https://img.24n.cz/p/2026/12/uchenye-iz-chekhii-vyiasnili-iz-chego-sostoiali-volokna-pred-2ae489b5dddc91e4.webp",
    "image_w": 1600,
    "image_h": 1067
@@ -4948,8 +5173,8 @@
    ],
    "published_at": "2026-12-24T08:04:21.391663+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 08:04",
@@ -5155,7 +5380,7 @@
      "also": []
     }
    },
-   "rank": 80.127,
+   "rank": 79.502,
    "image_url": "https://img.24n.cz/p/2026/12/tolko-dva-oblastnykh-tsentra-chekhii-ustroiat-feierverki-na-c32ef8e43dbbf51e.webp",
    "image_w": 1200,
    "image_h": 675
@@ -5172,8 +5397,8 @@
    ],
    "published_at": "2026-12-24T08:04:21.391663+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 08:04",
@@ -5359,7 +5584,7 @@
      ]
     }
    },
-   "rank": 94.267
+   "rank": 93.532
   },
   {
    "id": "n10900",
@@ -5373,8 +5598,8 @@
    ],
    "published_at": "2026-12-24T07:31:00.303091+01:00",
    "time": {
-    "ru": "7 часов назад",
-    "uk": "7 годин тому"
+    "ru": "8 часов назад",
+    "uk": "8 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 07:31",
@@ -5784,7 +6009,7 @@
      ]
     }
    },
-   "rank": 92.747
+   "rank": 92.011
   },
   {
    "id": "n10898",
@@ -5956,7 +6181,7 @@
      "body_sha256": "9231344d5483a19fa0069ac3b5019cb35b59c1fb792224ae898093ec602c8b2f"
     }
    },
-   "rank": 69.56
+   "rank": 69.008
   },
   {
    "id": "n10897",
@@ -6112,7 +6337,7 @@
      ]
     }
    },
-   "rank": 68.357,
+   "rank": 67.805,
    "image_url": "https://img.24n.cz/p/2026/12/voitekh-frantsu-sygraet-poeta-v-rozhdestvenskoi-skazke-ct1-07eff5a3bbbf9ed2.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/voitekh-frantsu-sygraet-poeta-v-rozhdestvenskoi-skazke-ct1-57f85b6d3a8516d7.webp",
@@ -6382,7 +6607,7 @@
      ]
     }
    },
-   "rank": 104.814,
+   "rank": 103.967,
    "image_url": "https://img.24n.cz/p/2026/12/byvshii-bezdomnyi-v-plzne-stal-assistentom-gorodskoi-politsi-28b8ab42554f811d.webp",
    "image_w": 1200,
    "image_h": 674
@@ -6686,8 +6911,8 @@
    ],
    "published_at": "2026-12-24T04:19:57.553672+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 04:19",
@@ -7003,7 +7228,7 @@
      ]
     }
    },
-   "rank": 93.308,
+   "rank": 92.536,
    "image_url": "https://img.24n.cz/p/2026/12/dezhurnye-vrachi-na-rozhdestvo-primut-vzroslykh-i-detei-s-10-a96e8bc1c89168c0.webp",
    "image_w": 1366,
    "image_h": 768
@@ -7222,7 +7447,7 @@
      ]
     }
    },
-   "rank": 52.847,
+   "rank": 52.406,
    "image_url": "https://img.24n.cz/p/2026/12/praga-9-ugostila-zhitelei-u-metro-vysochanska-rybnym-i-kurin-be6dd63c98957ce5.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/praga-9-ugostila-zhitelei-u-metro-vysochanska-rybnym-i-kurin-e52950ceb3786158.webp"
@@ -7256,8 +7481,8 @@
    ],
    "published_at": "2026-12-24T01:13:14.426867+01:00",
    "time": {
-    "ru": "13 часов назад",
-    "uk": "13 годин тому"
+    "ru": "14 часов назад",
+    "uk": "14 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 01:13",
@@ -7491,7 +7716,7 @@
      ]
     }
    },
-   "rank": 84.37,
+   "rank": 83.634,
    "image_url": "https://img.24n.cz/p/2026/12/klint-istvud-umer-kollegi-rasskazali-o-ego-iumore-i-dobrote-1dd840198197a9bc.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/klint-istvud-umer-kollegi-rasskazali-o-ego-iumore-i-dobrote-b3ab7104dda95677.webp"
@@ -7748,7 +7973,7 @@
      ]
     }
    },
-   "rank": 45.96,
+   "rank": 45.555,
    "image_url": "https://img.24n.cz/p/2026/12/praga-5-razdala-na-smikhove-220-portsii-kartofelnogo-supa-a6a598203ea0ff64.webp",
    "image_w": 750,
    "image_h": 300
@@ -7978,7 +8203,7 @@
      ]
     }
    },
-   "rank": 49.205,
+   "rank": 48.764,
    "image_url": "https://img.24n.cz/p/2026/12/pozharnyi-dovez-ranenuiu-devochku-do-bolnitsy-i-mama-napisal-ee9b8d202d062e42.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/pozharnyi-dovez-ranenuiu-devochku-do-bolnitsy-i-mama-napisal-8e4f58966863c48a.webp",
@@ -8064,7 +8289,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 65.764
+   "rank": 65.146
   },
   {
    "id": "n10888",
@@ -8372,7 +8597,7 @@
      ]
     }
    },
-   "rank": 66.364,
+   "rank": 65.739,
    "thread": {
     "slug": "peregovory-o-prazhskoi-koalitsii",
     "title": {
@@ -8463,8 +8688,8 @@
    ],
    "published_at": "2026-12-23T20:20:06.156214+01:00",
    "time": {
-    "ru": "18 часов назад",
-    "uk": "18 годин тому"
+    "ru": "19 часов назад",
+    "uk": "19 годин тому"
    },
    "date": {
     "ru": "23 декабря 2026, 20:20",
@@ -8724,7 +8949,7 @@
      ]
     }
    },
-   "rank": 77.313,
+   "rank": 76.577,
    "image_url": "https://img.24n.cz/p/2026/12/roklen360-otkliuchila-onlain-servisy-posle-khakerskoi-ataki-3ebd34d13049b997.webp",
    "image_w": 630,
    "image_h": 350
@@ -9002,7 +9227,7 @@
      ]
     }
    },
-   "rank": 61.208,
+   "rank": 60.619,
    "image_url": "https://img.24n.cz/p/2026/12/pardubitse-ostanovila-stroiku-dvukh-munitsipalnykh-domov-na-67d21226a3c6a673.webp",
    "image_w": 620,
    "image_h": 349
@@ -9019,8 +9244,8 @@
    ],
    "published_at": "2026-12-23T19:13:31.278605+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "23 декабря 2026, 19:13",
@@ -9188,7 +9413,7 @@
      ]
     }
    },
-   "rank": 87.067,
+   "rank": 86.221,
    "image_url": "https://img.24n.cz/p/2026/12/meriia-pragi-11-otkazalas-stroit-perekhod-na-ulitse-chodov-6a24e2e8825f4160.webp",
    "image_w": 1200,
    "image_h": 675
@@ -9447,7 +9672,7 @@
      ]
     }
    },
-   "rank": 63.661,
+   "rank": 63.036,
    "image_url": "https://img.24n.cz/p/2026/12/galereia-vystavila-tsvetnye-snimki-pisarzhika-iz-pod-tsenzur-37bf9ebb8cd8ba72.webp",
    "image_w": 1200,
    "image_h": 675
@@ -9464,8 +9689,8 @@
    ],
    "published_at": "2026-12-23T18:32:10.429351+01:00",
    "time": {
-    "ru": "20 часов назад",
-    "uk": "20 годин тому"
+    "ru": "21 час назад",
+    "uk": "21 годину тому"
    },
    "date": {
     "ru": "23 декабря 2026, 18:32",
@@ -9509,7 +9734,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 61.266,
+   "rank": 60.663,
    "forecast": true
   },
   {
@@ -9524,8 +9749,8 @@
    ],
    "published_at": "2026-12-23T18:05:48.299639+01:00",
    "time": {
-    "ru": "20 часов назад",
-    "uk": "20 годин тому"
+    "ru": "21 час назад",
+    "uk": "21 годину тому"
    },
    "date": {
     "ru": "23 декабря 2026, 18:05",
@@ -9857,7 +10082,7 @@
      ]
     }
    },
-   "rank": 68.177,
+   "rank": 67.931,
    "story": [
     {
      "slug": "zoopark-pragi-24-dekabria-pustit-detei-za-odnu-kronu",
@@ -9883,8 +10108,8 @@
    ],
    "published_at": "2026-12-23T17:03:48.477178+01:00",
    "time": {
-    "ru": "21 час назад",
-    "uk": "21 годину тому"
+    "ru": "22 часа назад",
+    "uk": "22 години тому"
    },
    "date": {
     "ru": "23 декабря 2026, 17:03",
@@ -10084,7 +10309,7 @@
      ]
     }
    },
-   "rank": 70.011,
+   "rank": 69.756,
    "story": [
     {
      "slug": "lish-37-zhitelei-chekhii-veriat-v-chestnuiu-politiku",
@@ -10114,8 +10339,8 @@
    ],
    "published_at": "2026-12-23T17:03:48.477178+01:00",
    "time": {
-    "ru": "21 час назад",
-    "uk": "21 годину тому"
+    "ru": "22 часа назад",
+    "uk": "22 години тому"
    },
    "date": {
     "ru": "23 декабря 2026, 17:03",
@@ -10403,7 +10628,7 @@
      ]
     }
    },
-   "rank": 68.958,
+   "rank": 68.259,
    "story": [
     {
      "slug": "ii-atakoval-servery-22-kompanii-cherez-uiazvimosti-v-linux-i-minecraft",
@@ -10430,8 +10655,8 @@
    ],
    "published_at": "2026-12-23T16:30:57.554009+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "23 декабря 2026, 16:30",
@@ -10753,7 +10978,7 @@
      ]
     }
    },
-   "rank": 75.386,
+   "rank": 74.614,
    "story": [
     {
      "slug": "salmonella-v-miase-iz-penny-market-opasnye-partii",
@@ -10783,8 +11008,8 @@
    ],
    "published_at": "2026-12-23T16:30:57.554009+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "23 декабря 2026, 16:30",
@@ -11016,7 +11241,7 @@
      ]
     }
    },
-   "rank": 60.439,
+   "rank": 60.218,
    "story": [
     {
      "slug": "ushel-iz-zhizni-soosnovatel-legendarnogo-yo-yo-band-richard-tesarik",
@@ -11043,8 +11268,8 @@
    ],
    "published_at": "2026-12-23T16:30:57.554009+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "23 декабря 2026, 16:30",
@@ -11286,7 +11511,7 @@
      ]
     }
    },
-   "rank": 68.207,
+   "rank": 67.508,
    "thread": {
     "slug": "otvetstvennost-sudei-i-prokurorov",
     "title": {
@@ -11582,7 +11807,7 @@
      ]
     }
    },
-   "rank": 71.0,
+   "rank": 70.264,
    "thread": {
     "slug": "rozhdestvenskie-supy-i-vifleemskii-svet-v-prage",
     "title": {
@@ -11757,7 +11982,7 @@
      "body_sha256": "59fb057d1cf3c86658da470363f483e2c5cea718374e94c2df670e7a34e5014d"
     }
    },
-   "rank": 53.25,
+   "rank": 52.698,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-proverit-nakleiki-na-noutbuke-deputata-neshnery-4b6b6c4050cf9dcd.webp",
    "image_w": 1064,
    "image_h": 598
@@ -11775,8 +12000,8 @@
    ],
    "published_at": "2026-12-23T15:23:24.590278+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "23 декабря 2026, 15:23",
@@ -11970,7 +12195,7 @@
      "also": []
     }
    },
-   "rank": 56.136,
+   "rank": 55.548,
    "story": [
     {
      "slug": "strelba-v-chribska-geroi-ukhozhchik-poluchit-medal-za-spasenie",
@@ -12191,7 +12416,7 @@
      ]
     }
    },
-   "rank": 69.338,
+   "rank": 68.602,
    "image_url": "https://img.24n.cz/p/2026/12/patria-finance-predupredila-klientov-ob-utechke-loginov-3c244b3b26028bcf.webp",
    "image_w": 1200,
    "image_h": 674
@@ -12403,7 +12628,7 @@
      ]
     }
    },
-   "rank": 69.338
+   "rank": 68.602
   },
   {
    "id": "n10871",
@@ -12782,7 +13007,7 @@
      ]
     }
    },
-   "rank": 68.648,
+   "rank": 68.394,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -13088,7 +13313,7 @@
      ]
     }
    },
-   "rank": 82.378,
+   "rank": 82.073,
    "story": [
     {
      "slug": "minekologii-zamenit-nauchnyi-sovet-novoi-strukturoi",
@@ -13447,7 +13672,7 @@
      ]
     }
    },
-   "rank": 67.88,
+   "rank": 67.145,
    "thread": {
     "slug": "gololeditsa-i-ledianoi-dozhd-v-chekhii",
     "title": {
@@ -13756,7 +13981,7 @@
      ]
     }
    },
-   "rank": 67.88,
+   "rank": 67.145,
    "story": [
     {
      "slug": "ministerstvo-kultury-otsenilo-besplatnye-dni-v-zamkakh-v-10-12-mln-kro",
@@ -13998,7 +14223,7 @@
      "body_sha256": "cbe36191e4d3a206a0dc12b1b2e22c35a59871d8b7ee06a68b52e9fad9771b01"
     }
    },
-   "rank": 57.698,
+   "rank": 57.073,
    "image_url": "https://img.24n.cz/p/2026/12/populo-posle-provala-v-anglii-delaet-stavku-na-video-i-frans-50ae805651dcf625.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -14239,7 +14464,7 @@
      ]
     }
    },
-   "rank": 70.407,
+   "rank": 69.635,
    "image_url": "https://img.24n.cz/p/2026/12/pavilon-shkoly-v-cherchanakh-otkryli-chastichno-posle-prover-5d540f972220fdd7.webp",
    "image_w": 1174,
    "image_h": 660
@@ -14399,7 +14624,7 @@
      ]
     }
    },
-   "rank": 60.349,
+   "rank": 59.687,
    "image_url": "https://img.24n.cz/p/2026/12/praga-5-odobrila-proekt-novogo-kvartala-na-barrandove-56d1726f38f2b8ea.webp",
    "images": [
     "https://www.nasepraha.cz/wp-content/uploads/2026/12/Barrandov_tramline-820x590.jpg"
@@ -14608,7 +14833,7 @@
      ]
     }
    },
-   "rank": 33.154,
+   "rank": 32.786,
    "image_url": "https://img.24n.cz/p/2026/12/dom-prestarelykh-v-nameshti-nad-oslavou-zhdet-rodnykh-na-roz-cbe193f36d7e9e48.webp",
    "image_w": 620,
    "image_h": 349
@@ -14946,7 +15171,7 @@
      ]
     }
    },
-   "rank": 66.308,
+   "rank": 65.572,
    "image_url": "https://img.24n.cz/p/2026/12/rozhdestvenskii-uzhin-v-chekhii-podorozhal-do-821-krony-iz-z-c4b020ea5d3c278f.webp",
    "image_w": 1200,
    "image_h": 675
@@ -15180,7 +15405,7 @@
      ]
     }
    },
-   "rank": 72.02,
+   "rank": 71.21,
    "image_url": "https://img.24n.cz/p/2026/12/brnenskaia-phonexia-predstavila-sistemu-dlia-vyiavleniia-pod-791a508138f4d732.webp",
    "image_w": 1200,
    "image_h": 675
@@ -15434,7 +15659,7 @@
      ]
     }
    },
-   "rank": 38.836
+   "rank": 38.395
   },
   {
    "id": "n10860",
@@ -15676,7 +15901,7 @@
      ]
     }
    },
-   "rank": 60.781,
+   "rank": 60.082,
    "thread": {
     "slug": "reforma-zarplat-gossluzhashchikh-v-chekhii",
     "title": {
@@ -16052,7 +16277,7 @@
      ]
     }
    },
-   "rank": 67.179,
+   "rank": 66.406,
    "thread": {
     "slug": "epidemiia-grippa-v-chekhii",
     "title": {
@@ -16334,7 +16559,7 @@
      ]
     }
    },
-   "rank": 65.537,
+   "rank": 64.764,
    "thread": {
     "slug": "sekrety-dolgoletiia-ot-khirurga-shebeka",
     "title": {
@@ -16594,7 +16819,7 @@
      ]
     }
    },
-   "rank": 40.57,
+   "rank": 40.092,
    "thread": {
     "slug": "semki-finala-trilogii-vysehrad",
     "title": {
@@ -17033,7 +17258,7 @@
      ]
     }
    },
-   "rank": 51.724,
+   "rank": 51.098,
    "thread": {
     "slug": "spory-o-finansirovanii-cheshskogo-zdravookhraneniia",
     "title": {
@@ -17307,7 +17532,7 @@
      ]
     }
    },
-   "rank": 60.852,
+   "rank": 60.116,
    "image_url": "https://img.24n.cz/p/2026/12/zoopark-pragi-24-dekabria-pustit-detei-za-odnu-kronu-dcb23617c8954c39.webp",
    "image_w": 750,
    "image_h": 300
@@ -17512,7 +17737,7 @@
      ]
     }
    },
-   "rank": 51.724,
+   "rank": 51.098,
    "image_url": "https://img.24n.cz/p/2026/12/v-prage-razdali-5-tysiach-portsii-salata-nuzhdaiushchimsia-4647713ab4ff1882.webp",
    "image_w": 1366,
    "image_h": 768
@@ -17674,7 +17899,7 @@
      "body_sha256": "9a166b779acebe150397a7d36f26cef907ff9beb59df700da9753291ed2dc71f"
     }
    },
-   "rank": 54.083,
+   "rank": 53.421,
    "image_url": "https://img.24n.cz/p/2026/12/politseiskii-iz-ostravy-lishilsia-pensii-za-podrabotku-na-bo-3101c1ce7b7be00e.webp",
    "image_w": 1366,
    "image_h": 768
@@ -17931,7 +18156,7 @@
      ]
     }
    },
-   "rank": 37.548,
+   "rank": 37.069,
    "story": [
     {
      "slug": "stat-a-cpi-property-group-gotoviat-novyi-dogovor-po-chuchle-arena-prah",
@@ -18322,7 +18547,7 @@
      ]
     }
    },
-   "rank": 46.212,
+   "rank": 45.624,
    "thread": {
     "slug": "poshliny-na-posylki-iz-za-predelov-es",
     "title": {
@@ -18771,7 +18996,7 @@
      ]
     }
    },
-   "rank": 66.43,
+   "rank": 65.584,
    "thread": {
     "slug": "kritika-ministra-oborony-zuny",
     "title": {
@@ -19130,7 +19355,7 @@
      "also": []
     }
    },
-   "rank": 56.957,
+   "rank": 56.221,
    "thread": {
     "slug": "stroitelstvo-uchastka-trassy-d35",
     "title": {
@@ -19345,7 +19570,7 @@
      ]
     }
    },
-   "rank": 48.413,
+   "rank": 47.788,
    "image_url": "https://img.24n.cz/p/2026/12/ostrava-vydelit-140-mln-kron-na-novuiu-kompaniiu-dlia-zhilia-032c2cb99fa9082b.jpeg",
    "image_w": 630,
    "image_h": 350
@@ -19558,7 +19783,7 @@
      ]
     }
    },
-   "rank": 53.352
+   "rank": 52.653
   },
   {
    "id": "n10846",
@@ -19923,7 +20148,7 @@
      ]
     }
    },
-   "rank": 56.16
+   "rank": 55.424
   },
   {
    "id": "n10845",
@@ -20156,7 +20381,7 @@
      ]
     }
    },
-   "rank": 56.16
+   "rank": 55.424
   },
   {
    "id": "n10844",
@@ -20337,7 +20562,7 @@
      ]
     }
    },
-   "rank": 50.544,
+   "rank": 49.882,
    "story": [
     {
      "slug": "moneta-vklad-a-vyber-eur-bankomaty-chto-meniaetsia-dlia-klientov",
@@ -20673,7 +20898,7 @@
      ]
     }
    },
-   "rank": 58.076,
+   "rank": 57.303,
    "thread": {
     "slug": "korruptsionnyi-skandal-v-bolnitse-motol",
     "title": {
@@ -21110,7 +21335,7 @@
      "also": []
     }
    },
-   "rank": 57.318,
+   "rank": 56.545,
    "thread": {
     "slug": "spory-vokrug-detskogo-sertifikata",
     "title": {
@@ -21325,7 +21550,7 @@
      ]
     }
    },
-   "rank": 44.289
+   "rank": 43.664
   },
   {
    "id": "n10840",
@@ -21511,7 +21736,7 @@
      ]
     }
    },
-   "rank": 36.474,
+   "rank": 35.959,
    "image_url": "https://img.24n.cz/p/2026/12/v-iichine-vystavili-starinnyi-mekhanicheskii-vertep-xix-veka-7658a171906743ff.webp",
    "image_w": 620,
    "image_h": 349
@@ -21700,7 +21925,7 @@
      "body_sha256": "247539275afb77f8540a7201cf01a6a8f34a5b7b479ce8c6fc5f38f3fe405e51"
     }
    },
-   "rank": 22.753,
+   "rank": 22.421,
    "image_url": "https://img.24n.cz/p/2026/12/cirk-la-putyka-nabrala-300-zaiavok-no-lish-12-iz-chekhii-591e029b3eb17bb7.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/cirk-la-putyka-nabrala-300-zaiavok-no-lish-12-iz-chekhii-de5fcae399c4b09c.webp",
@@ -22182,7 +22407,7 @@
      ]
     }
    },
-   "rank": 37.969,
+   "rank": 37.398,
    "thread": {
     "slug": "proryvy-v-kvantovykh-vychisleniiakh",
     "title": {
@@ -22584,7 +22809,7 @@
      ]
     }
    },
-   "rank": 46.542,
+   "rank": 45.843,
    "thread": {
     "slug": "bezrabotitsa-v-chekhii-na-urovne-5",
     "title": {
@@ -22885,7 +23110,7 @@
      ]
     }
    },
-   "rank": 40.98,
+   "rank": 40.355,
    "image_url": "https://img.24n.cz/p/2026/12/fio-banka-vernet-dengi-30-klientam-posle-krazhi-polumilliona-a005c35a42d22167.webp",
    "image_w": 1000,
    "image_h": 562
@@ -23098,7 +23323,7 @@
      ]
     }
    },
-   "rank": 33.749,
+   "rank": 33.233,
    "image_url": "https://img.24n.cz/p/2026/12/ekologi-trebuiut-vykliuchit-luch-mira-na-zhizhkovskoi-bashne-c62f181015a2bc49.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/ekologi-trebuiut-vykliuchit-luch-mira-na-zhizhkovskoi-bashne-42d03707b8a89735.webp"
@@ -23246,7 +23471,7 @@
      "body_sha256": "c94fe0df7e2b3acc465d1963cf990ea6d3d118e2384cb4ec6570ae61cd8ac16f"
     }
    },
-   "rank": 29.593,
+   "rank": 29.134,
    "video": {
     "kind": "file",
     "url": "https://vod.idnes.cz/2612/22/VF261222_165346_flv_high_jda.mp4"
@@ -23465,7 +23690,7 @@
      ]
     }
    },
-   "rank": 44.982
+   "rank": 44.283
   },
   {
    "id": "n10832",
@@ -23833,7 +24058,7 @@
      ]
     }
    },
-   "rank": 69.161,
+   "rank": 68.872,
    "thread": {
     "slug": "kritika-ministra-oborony-zuny",
     "title": {
@@ -24089,7 +24314,7 @@
      ]
     }
    },
-   "rank": 39.632,
+   "rank": 39.006,
    "image_url": "https://img.24n.cz/p/2026/12/gelena-vondrachkova-otmenila-kontsert-v-lutserne-iz-za-kolla-3af21950ec2f510b.webp",
    "image_w": 1366,
    "image_h": 768
@@ -24165,7 +24390,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 36.652
+   "rank": 36.034
   },
   {
    "id": "n10829",
@@ -24471,7 +24696,7 @@
      ]
     }
    },
-   "rank": 42.652,
+   "rank": 41.916,
    "thread": {
     "slug": "chekhiia-i-tsel-nato-po-raskhodam-na-oboronu",
     "title": {
@@ -24675,7 +24900,7 @@
      "body_sha256": "587c3faec602c9cb81fbef503c342d129a4c7b135155e9ba0af8159aeb1c4eb0"
     }
    },
-   "rank": 48.083,
+   "rank": 47.237,
    "image_url": "https://img.24n.cz/p/2026/12/zamok-sovinets-zakryli-iz-za-obrusheniia-krepostnoi-steny-2e5d4c608e4312d5.webp",
    "image_w": 1200,
    "image_h": 674
@@ -24843,7 +25068,7 @@
      "body_sha256": "fb54da139034214c5ae888711451c16d85cb6ca357e6b56c5c0a3c5565a8a0aa"
     }
    },
-   "rank": 45.14,
+   "rank": 44.331,
    "image_url": "https://img.24n.cz/p/2026/12/promet-tools-obvinila-strnada-v-popytke-zakhvatit-tatra-truc-38f99405a65e0a2c.webp",
    "image_w": 1200,
    "image_h": 675
@@ -25073,7 +25298,7 @@
      "also": []
     }
    },
-   "rank": 43.088,
+   "rank": 42.316,
    "thread": {
     "slug": "restitutsiia-valderode-i-sudba-zamka-grubyi-rogozets",
     "title": {
@@ -25323,7 +25548,7 @@
      ]
     }
    },
-   "rank": 30.777,
+   "rank": 30.226,
    "image_url": "https://img.24n.cz/p/2026/12/byvshii-ministr-oborony-miloslav-vybornyi-umer-na-75-m-godu-4b4438c931d82d99.webp",
    "image_w": 630,
    "image_h": 350
@@ -25498,7 +25723,7 @@
      ]
     }
    },
-   "rank": 30.134
+   "rank": 29.582
   },
   {
    "id": "n10823",
@@ -25707,7 +25932,7 @@
      ]
     }
    },
-   "rank": 40.178,
+   "rank": 39.443,
    "image_url": "https://img.24n.cz/p/2026/12/praga-1-otlozhila-vozvrashchenie-uchenikov-v-shkolu-na-masno-1b71f31aa0847ee4.webp",
    "image_w": 750,
    "image_h": 300
@@ -25769,7 +25994,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 32.842,
+   "rank": 32.238,
    "forecast": true
   },
   {
@@ -25984,7 +26209,7 @@
      ]
     }
    },
-   "rank": 42.477,
+   "rank": 41.667,
    "thread": {
     "slug": "epidemiia-grippa-v-chekhii",
     "title": {
@@ -26264,7 +26489,7 @@
      ]
     }
    },
-   "rank": 39.773,
+   "rank": 39.0,
    "image_url": "https://img.24n.cz/p/2026/12/eksperty-otkliuchili-uiazvimye-servery-posle-ataki-cherez-ne-4b83a84a51c697d8.webp",
    "image_w": 1200,
    "image_h": 675
@@ -26547,7 +26772,7 @@
      ]
     }
    },
-   "rank": 30.885,
+   "rank": 30.26,
    "story": [
     {
      "slug": "s-2027-goda-deklaratsiiu-budut-podavat-pri-dokhode-ot-100-tysiach-kron",
@@ -26733,7 +26958,7 @@
      "also": []
     }
    },
-   "rank": 29.068,
+   "rank": 28.48,
    "image_url": "https://img.24n.cz/p/2026/12/sud-priznal-zakonnym-perevod-iirzhikovskogo-v-tiurmu-v-prage-e9ed85482b2d0bbb.webp",
    "image_w": 1200,
    "image_h": 675
@@ -26752,8 +26977,8 @@
    ],
    "published_at": "2026-12-22T15:27:22.025213+01:00",
    "time": {
-    "ru": "1 день назад",
-    "uk": "1 день тому"
+    "ru": "2 дня назад",
+    "uk": "2 дні тому"
    },
    "date": {
     "ru": "22 декабря 2026, 15:27",
@@ -27079,7 +27304,7 @@
      ]
     }
    },
-   "rank": 28.479,
+   "rank": 28.0,
    "thread": {
     "slug": "spor-o-biudzhete-es-na-2028-2034-gody",
     "title": {
@@ -43256,8 +43481,8 @@
    ],
    "published_at": "2026-12-21T15:17:03.195745+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "21 декабря 2026, 15:17",
@@ -43413,8 +43638,8 @@
    ],
    "published_at": "2026-12-21T15:17:03.195745+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "21 декабря 2026, 15:17",
@@ -76217,266 +76442,6 @@
    "image_url": "https://img.24n.cz/p/2026/12/svetovoi-park-u-dvoretskogo-mosta-v-prage-otkroiut-v-sentiab-3402c79f8c2cf7e7.webp",
    "image_w": 1200,
    "image_h": 675
-  },
-  {
-   "id": "n10623",
-   "ai_assisted": true,
-   "slug": "smartwings-s-18-dekabria-zapuskaet-reisy-iz-pragi-v-london-i-koshitse",
-   "source": "novinky.cz",
-   "original_url": "https://www.novinky.cz/clanek/ekonomika-smartwings-spousti-ctyri-nove-linky-opet-budou-letat-i-do-dubaje-40614664",
-   "top": false,
-   "tags": [
-    "cesko",
-    "dosug"
-   ],
-   "published_at": "2026-12-18T17:32:05.788681+01:00",
-   "time": {
-    "ru": "5 дней назад",
-    "uk": "5 днів тому"
-   },
-   "date": {
-    "ru": "18 декабря 2026, 17:32",
-    "uk": "18 грудня 2026, 17:32"
-   },
-   "ru": {
-    "title": "Smartwings с 18 декабря запускает рейсы из Праги в Лондон и Кошице",
-    "lede": "С 18 декабря чешская авиакомпания Smartwings начинает летать в Лондон и Кошице, а к 22 декабря восстановит рейсы в Дубай. Всего в зимнем расписании 2026/2027 будет 40 прямых направлений из Праги.",
-    "meta_description": "Smartwings с 18 декабря 2026 года запускает рейсы в Лондон, Кошице, Кишинев и Амстердам, а с 22 декабря восстанавливает полеты в Дубай. Всего зимой будет 40 прямых направлений.",
-    "paras": [
-     "<p>С 18 декабря 2026 года стартуют регулярные рейсы из Праги в лондонский аэропорт Гатвицк и в Кошице. На следующий день, 19 декабря, появится линия в Кишинев, а 20 декабря - в Амстердам. Кроме того, с 22 декабря Smartwings снова будет летать в Дубай.</p>",
-     "<p>Новый маршрут в Лондон изначально будет выполняться четыре раза в неделю: по понедельникам, четвергам, пятницам и воскресеньям. С 7 февраля 2027 года добавится второй воскресный рейс, и частота вырастет до пяти раз в неделю. Рейсы в Амстердам также начнутся с четырех раз в неделю, а с марта 2027 года станут ежедневными.</p>",
-     "<p>Линии в Кошице и Кишинев, которые изначально планировались как сезонные на период праздников, получат серьезное усиление. В рождественские и новогодние дни рейсы в Кошице будут выполняться ежедневно, а с января 2027 года - четыре раза в неделю. С Пасхи частоту снова планируют довести до ежедневной. В Кишинев в праздничный период будет два рейса в неделю, а с 7 января 2027 года - три рейса в неделю.</p>",
-     "<blockquote>«Я очень рад, что можем предложить нашим пассажирам четыре новые линии из Праги перед Рождеством. Уже сейчас мы интенсивно работаем над открытием дальнейших направлений, чтобы у пассажиров был еще более широкий выбор прямых рейсов», заявил генеральный директор Smartwings Эмре Пекесен.</blockquote>",
-     "<p>Из-за высокого спроса на путешествия в рождественские и новогодние каникулы авиакомпания также увеличила частоту рейсов в другие популярные направления, включая испанскую Малагу и португальскую Мадеиру.</p>",
-     "<p>Всего в зимнем расписании 2026/2027 Smartwings предложит прямые рейсы в 40 направлений. Напомним, что с 1 октября 2026 года чешскую авиагруппу, включая ČSA, владеет турецкая авиакомпания Pegasus Airlines. Сумма сделки составила 154 миллиона евро, или 3,8 миллиарда крон.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Когда начнутся новые рейсы Smartwings?",
-      "a": "Новые рейсы начнутся с 18 декабря 2026 года: в Лондон и Кошице. 19 декабря добавится Кишинев, 20 декабря - Амстердам."
-     },
-     {
-      "q": "Сколько новых направлений открывает Smartwings?",
-      "a": "Smartwings открывает четыре новых направления: Лондон, Кошице, Кишинев и Амстердам."
-     },
-     {
-      "q": "Когда восстановятся рейсы в Дубай?",
-      "a": "Рейсы в Дубай восстановятся с 22 декабря 2026 года."
-     },
-     {
-      "q": "Какова частота рейсов в Лондон?",
-      "a": "Рейсы в Лондон будут выполняться четыре раза в неделю, а с 7 февраля 2027 года - пять раз в неделю."
-     }
-    ],
-    "impact": "Жители Чехии смогут летать прямыми рейсами в Лондон, Амстердам, Кошице и Кишинев без пересадок. Рейсы в Дубай возобновятся с 22 декабря 2026 года. Всего зимой 2026/2027 из Праги будет доступно 40 прямых направлений.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "С 18 декабря 2026 года авиакомпания Smartwings запускает регулярные рейсы из Праги в Лондон и Кошице.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Зимнее расписание Smartwings на 2026/2027 годы включает в общей сложности 40 прямых направлений из Праги.",
-       "target": {
-        "block": 6,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Чешская авиагруппа, включая ČSA, с 1 октября 2026 года принадлежит турецкой авиакомпании Pegasus Airlines.",
-       "target": {
-        "block": 6,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [
-      {
-       "term": "Smartwings",
-       "definition": "Smartwings — крупнейшая чешская авиакомпания, базирующаяся в Праге; выполняет регулярные и чартерные рейсы.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "ČSA",
-       "definition": "ČSA — чешская авиакомпания, с октября 2024 года прекратившая собственные полёты; её бренд перешёл к Smartwings Group.",
-       "target": {
-        "block": 6,
-        "paragraph": 1
-       }
-      }
-     ],
-     "checklist": null,
-     "body_sha256": "dc0bfc420af2ad7c707645d38ac9b3bcca32eda8072f77a2d6f2f952e3c7c73e"
-    },
-    "context": {
-     "v": 1,
-     "before": "В сентябре 2026 года Smartwings продлила на три года сотрудничество с туроператором TUI. Тогда же авиакомпания анонсировала новые зимние направления из Праги, среди них Венеция, Берген и Лиссабон [1]. С 1 октября 2026 года владельцем чешской авиагруппы, куда входят Smartwings и ČSA, стала турецкая Pegasus Airlines. Она заплатила 154 миллиона евро. Теперь компания объявила новый этап расширения: с 18 декабря открываются рейсы в Лондон и Кошице, затем в Кишинев и Амстердам, а к 22 декабря вернётся Дубай.",
-     "assessment": "Это уже подтверждённое расписание, а не намерения. Даты запуска и частота рейсов названы, билеты, судя по всему, идут в продажу. Заявления касаются будущего: гендиректор Эмре Пекесен говорит, что компания работает над новыми направлениями, но какие именно, пока не сообщает. Линии в Кошице и Кишинев задумывались как сезонные на праздники. Однако компания решила оставить их и после, увеличив частоту. Для пассажиров из Праги это значит, что зимой 2026/2027 у них будет 40 прямых направлений, а в рождественские каникулы больше рейсов на Мадеиру и в Малагу.",
-     "refs": [
-      {
-       "slug": "smartwings-i-tui-prodlili-sotrudnichestvo-na-tri-goda-novye-reisy-iz-p",
-       "title": "Smartwings и TUI продлили сотрудничество на три года: новые рейсы из Праги",
-       "desc": "Smartwings и TUI продлили сотрудничество на три года. С зимнего сезона 2026/2027 авиакомпания запустит прямые рейсы из Праги в Венецию, Берген и…",
-       "date": "10 сентября 2026, 02:28",
-       "img": "https://img.24n.cz/p/2026/09/smartwings-i-tui-prodlili-sotrudnichestvo-na-tri-goda-novye-12fb5669f6e462e2.webp"
-      }
-     ],
-     "links": [],
-     "also": [
-      {
-       "slug": "smartwings-i-tui-prodlili-sotrudnichestvo-na-tri-goda-novye-reisy-iz-p",
-       "title": "Smartwings и TUI продлили сотрудничество на три года: новые рейсы из Праги",
-       "desc": "Smartwings и TUI продлили сотрудничество на три года. С зимнего сезона 2026/2027 авиакомпания запустит прямые рейсы из Праги в Венецию, Берген и…",
-       "date": "10 сентября 2026, 02:28",
-       "img": "https://img.24n.cz/p/2026/09/smartwings-i-tui-prodlili-sotrudnichestvo-na-tri-goda-novye-12fb5669f6e462e2.webp"
-      },
-      {
-       "slug": "perevozchiki-chekhii-usilili-poezda-na-prazdniki-bilety-raskupaiut",
-       "title": "Перевозчики Чехии усилили поезда на праздники, билеты раскупают",
-       "desc": "České dráhy, RegioJet и Arriva добавляют вагоны и дополнительные поезда на Рождество. Многие рейсы, включая Прага-Кошице на 23 декабря, уже раскуплены.",
-       "date": "16 декабря 2026, 21:34",
-       "img": ""
-      }
-     ]
-    }
-   },
-   "uk": {
-    "title": "Smartwings з 18 грудня запускає рейси з Праги до Лондона й Кошице",
-    "lede": "З 18 грудня чеська авіакомпанія Smartwings починає літати до Лондона й Кошице, а до 22 грудня відновить рейси до Дубая. Загалом у зимовому розкладі 2026/2027 буде 40 прямих напрямків із Праги.",
-    "meta_description": "Smartwings з 18 грудня 2026 року запускає рейси до Лондона, Кошице, Кишинева й Амстердама, а з 22 грудня відновлює польоти до Дубая. Загалом узимку буде 40 прямих напрямків.",
-    "paras": [
-     "<p>З 18 грудня 2026 року стартують регулярні рейси з Праги до лондонського аеропорту Гатвік і до Кошице. Наступного дня, 19 грудня, з'явиться лінія до Кишинева, а 20 грудня - до Амстердама. Крім того, з 22 грудня Smartwings знову літатиме до Дубая.</p>",
-     "<p>Новий маршрут до Лондона спочатку виконуватиметься чотири рази на тиждень: у понеділок, четвер, п'ятницю й неділю. З 7 лютого 2027 року додасться другий недільний рейс, і частота зросте до п'яти разів на тиждень. Рейси до Амстердама також почнуться з чотирьох разів на тиждень, а з березня 2027 року стануть щоденними.</p>",
-     "<p>Лінії до Кошице й Кишинева, які спочатку планували як сезонні на період свят, отримають серйозне посилення. У різдвяні та новорічні дні рейси до Кошице виконуватимуться щодня, а із січня 2027 року - чотири рази на тиждень. З Великодня частоту знову планують довести до щоденної. До Кишинева у святковий період буде два рейси на тиждень, а з 7 січня 2027 року - три рейси на тиждень.</p>",
-     "<blockquote>«Я дуже радий, що можемо запропонувати нашим пасажирам чотири нові лінії з Праги перед Різдвом. Уже зараз ми інтенсивно працюємо над відкриттям подальших напрямків, щоб у пасажирів був ще ширший вибір прямих рейсів», заявив генеральний директор Smartwings Емре Пекесен.</blockquote>",
-     "<p>Через високий попит на подорожі в різдвяні та новорічні канікули авіакомпанія також збільшила частоту рейсів до інших популярних напрямків, зокрема до іспанської Малаги й португальської Мадейри.</p>",
-     "<p>Загалом у зимовому розкладі 2026/2027 Smartwings запропонує прямі рейси до 40 напрямків. Нагадаємо, що з 1 жовтня 2026 року чеську авіагрупу, включно з ČSA, володіє турецька авіакомпанія Pegasus Airlines. Сума угоди становила 154 мільйони євро, або 3,8 мільярда крон.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Коли почнуться нові рейси Smartwings?",
-      "a": "Нові рейси почнуться з 18 грудня 2026 року: до Лондона й Кошице. 19 грудня додасться Кишинів, 20 грудня - Амстердам."
-     },
-     {
-      "q": "Скільки нових напрямків відкриває Smartwings?",
-      "a": "Smartwings відкриває чотири нові напрямки: Лондон, Кошице, Кишинів і Амстердам."
-     },
-     {
-      "q": "Коли відновляться рейси до Дубая?",
-      "a": "Рейси до Дубая відновляться з 22 грудня 2026 року."
-     },
-     {
-      "q": "Яка частота рейсів до Лондона?",
-      "a": "Рейси до Лондона виконуватимуться чотири рази на тиждень, а з 7 лютого 2027 року - п'ять разів на тиждень."
-     }
-    ],
-    "impact": "",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "З 18 грудня 2026 року авіакомпанія Smartwings запускає регулярні рейси з Праги до Лондона та Кошице.",
-       "target": {
-        "block": 1,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Зимовий розклад Smartwings на 2026/2027 роки включає загалом 40 прямих напрямків із Праги.",
-       "target": {
-        "block": 6,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Чеська авіагрупа, включно з ČSA, з 1 жовтня 2026 року належить турецькій авіакомпанії Pegasus Airlines.",
-       "target": {
-        "block": 6,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [],
-     "checklist": null,
-     "body_sha256": "75366f84fd178096fd3cd85c0f1260c75c8e22ac4be3ea47c7676a290cfd7ab7"
-    },
-    "context": {
-     "v": 1,
-     "before": "У вересні 2026 року Smartwings продовжила на три роки співпрацю з туроператором TUI. Тоді ж авіакомпанія анонсувала нові зимові напрямки з Праги, серед них Венеція, Берген і Лісабон [1]. З 1 жовтня 2026 року власником чеської авіагрупи, до якої входять Smartwings і ČSA, стала турецька Pegasus Airlines. Вона заплатила 154 мільйони євро. Тепер компанія оголосила новий етап розширення: з 18 грудня відкриваються рейси до Лондона і Кошице, потім до Кишинева й Амстердама, а до 22 грудня повернеться Дубай.",
-     "assessment": "Це вже підтверджений розклад, а не наміри. Дати запуску й частота рейсів названі, квитки, судячи з усього, надходять у продаж. Заяви стосуються майбутнього: гендиректор Емре Пекесен каже, що компанія працює над новими напрямками, але якими саме, поки не повідомляє. Лінії до Кошице й Кишинева задумувалися як сезонні на свята. Однак компанія вирішила залишити їх і після, збільшивши частоту. Для пасажирів із Праги це означає, що взимку 2026/2027 у них буде 40 прямих напрямків, а на різдвяні канікули більше рейсів на Мадейру й до Малаги.",
-     "refs": [
-      {
-       "slug": "smartwings-i-tui-prodlili-sotrudnichestvo-na-tri-goda-novye-reisy-iz-p",
-       "title": "Smartwings та TUI продовжили співпрацю на три роки: нові рейси з Праги",
-       "desc": "Smartwings та TUI продовжили співпрацю на три роки. З зимового сезону 2026/2027 авіакомпанія запустить прямі рейси з Праги до Венеції, Бергена та…",
-       "date": "10 вересня 2026, 02:28",
-       "img": "https://img.24n.cz/p/2026/09/smartwings-i-tui-prodlili-sotrudnichestvo-na-tri-goda-novye-12fb5669f6e462e2.webp"
-      }
-     ],
-     "links": [],
-     "also": [
-      {
-       "slug": "smartwings-i-tui-prodlili-sotrudnichestvo-na-tri-goda-novye-reisy-iz-p",
-       "title": "Smartwings та TUI продовжили співпрацю на три роки: нові рейси з Праги",
-       "desc": "Smartwings та TUI продовжили співпрацю на три роки. З зимового сезону 2026/2027 авіакомпанія запустить прямі рейси з Праги до Венеції, Бергена та…",
-       "date": "10 вересня 2026, 02:28",
-       "img": "https://img.24n.cz/p/2026/09/smartwings-i-tui-prodlili-sotrudnichestvo-na-tri-goda-novye-12fb5669f6e462e2.webp"
-      },
-      {
-       "slug": "perevozchiki-chekhii-usilili-poezda-na-prazdniki-bilety-raskupaiut",
-       "title": "Перевізники Чехії підсилили поїзди на свята, квитки розкуповують",
-       "desc": "České dráhy, RegioJet і Arriva додають вагони та додаткові поїзди на Різдво. Багато рейсів, зокрема Прага-Кошице на 23 грудня, вже розкуплені.",
-       "date": "16 грудня 2026, 21:34",
-       "img": ""
-      }
-     ]
-    }
-   },
-   "rank": 47.25,
-   "story": [
-    {
-     "slug": "smartwings-i-tui-prodlili-sotrudnichestvo-na-tri-goda-novye-reisy-iz-p",
-     "ru": "Smartwings и TUI продлили сотрудничество на три года: новые рейсы из Праги",
-     "uk": "Smartwings та TUI продовжили співпрацю на три роки: нові рейси з Праги",
-     "published_at": "2026-09-10T02:28:38.687994+02:00",
-     "date": {
-      "ru": "10 сентября 2026, 02:28",
-      "uk": "10 вересня 2026, 02:28"
-     }
-    }
-   ],
-   "sources": [
-    {
-     "domain": "idnes.cz",
-     "official": false,
-     "url": "https://www.idnes.cz/ekonomika/doprava/smartwings-zprovoznily-ctyri-nove-linky-obnovuji-i-spojeni-do-dubaje.A261218_130231_eko-doprava_ven",
-     "title": "Smartwings zprovoznily čtyři nové linky, znovu létají i do Dubaje - iDNES.cz"
-    },
-    {
-     "domain": "press.news",
-     "official": false,
-     "url": "https://press.news/cs/article/285708-smartwings-behem-jedineho-vikendu-oteviraji-ctyri-nove-linky-do-londyna-amsterdamu-kosic-a-kisineva-a-obnovuji-spojeni-do-dubaje",
-     "title": "Smartwings během jediného víkendu otevírají čtyři nové linky – do Londýna, Amsterdamu, Košic a Kišiněva, a obnovují spojení do Dubaje | PressNews"
-    },
-    {
-     "domain": "bizinet.cz",
-     "official": false,
-     "url": "https://www.bizinet.cz/clanek/smartwings-spousti-ctyri-nove-linky-opet-budou-letat-i-do-dubaje-3516026",
-     "title": "Smartwings spouští čtyři nové linky, opět budou létat i do Dubaje"
-    }
-   ],
-   "show_sources": true,
-   "corroboration": 3,
-   "image_url": "https://img.24n.cz/p/2026/12/smartwings-s-18-dekabria-zapuskaet-reisy-iz-pragi-v-london-i-247d3dd589746247.webp",
-   "image_w": 1200,
-   "image_h": 674
   }
  ],
  "stories": [
