@@ -1,8 +1,182 @@
 {
- "updated_at": "2026-12-25T08:09:28+00:00",
+ "updated_at": "2026-12-25T08:42:35+00:00",
  "count": 300,
  "generated_by": "autopost",
  "articles": [
+  {
+   "id": "n10953",
+   "ai_assisted": true,
+   "slug": "tsk-otsenivaet-zaiavki-na-tender-po-dostroike-libenskogo-mosta-v-prage",
+   "source": "prazsky.denik.cz",
+   "original_url": "https://prazsky.denik.cz/zpravy-region/dostavba-libenskeho-mostu-ma-zacit-na-jare-pracovat-se-bude-i-na-lanovem/?utm_source=rss&utm_medium=feed-vse&utm_campaign=prazsky.denik.cz&utm_content=zpravy-region",
+   "top": false,
+   "tags": [
+    "praha"
+   ],
+   "published_at": "2026-12-25T09:42:34.348357+01:00",
+   "time": {
+    "ru": "только что",
+    "uk": "щойно"
+   },
+   "date": {
+    "ru": "25 декабря 2026, 09:42",
+    "uk": "25 грудня 2026, 09:42"
+   },
+   "ru": {
+    "title": "TSK оценивает заявки на тендер по достройке Либеньского моста в Праге",
+    "lede": "Техническая администрация коммуникаций Праги (TSK) оценивает заявки на тендер по достройке Либеньского моста. Работы могут начаться весной 2027 года и продлиться около двух лет.",
+    "meta_description": "TSK планирует достроить Либеньский мост весной 2027 года, работы займут около двух лет. В 2027-м также отремонтируют канатный мост на Южной магистрали за 125 млн крон с сужением до двух полос.",
+    "paras": [
+     "<p>«У нас есть заявки, и мы проводим оценку конкурса», заявил директор TSK Гаек. Если всё пойдёт без проблем, достройка может начаться в начале следующего строительного сезона, то есть весной 2027 года, и продлиться около двух лет.</p>",
+     "<p>История с мостом тянется с 2022 года, когда TSK выбрала для реконструкции компанию Metrostav TBR. Позже руководство города утвердило серьёзные изменения проекта, включая замену моста через реку репликой вместо первоначально запланированной реконструкции. Антимонопольное ведомство решило, что из-за изменения проекта это фактически новый заказ без тендера, и запретило TSK продолжать работу по первоначальному контракту.</p>",
+     "<p>К тому моменту TSK уже снесла один из мостов, входящих в комплекс Либеньского моста, и начала строить его замену. После решения антимонопольного органа недостроенную конструкцию пришлось законсервировать. Осенью 2026 года TSK объявила отдельный тендер на завершение строительства.</p>",
+     "<h3>Канатный мост на Южной магистрали</h3>",
+     "<p>Помимо Либеньского моста, в 2027 году начнутся работы на канатном мосту с официальным названием Y529-SDO-ČSD через Митас, который находится на Йижни спойке в районе Страшнице. По словам Гаека, на мосту необходимо обновить гидроизоляцию примерно за 125 миллионов крон.</p>",
+     "<p>Работы будут сопровождаться сужением дороги до двух полос в каждом направлении. По оценке Гаека, они могут начаться в апреле 2027 года и продлиться пять месяцев.</p>",
+     "<h3>Другие мосты Праги</h3>",
+     "<p>В 2027 году TSK также планирует ремонт мостов на улице Кольбенове в Праге-9 и на Камыцке в Праге-6. Мост на улице Ке Червенему двору в Праге-3 снесут: там уже начали строить трамвайную линию через территорию бывшей Жижковской грузовой станции. После этого построят новый мост.</p>",
+     "<p>Из крупных мостов через Влтаву дальше всего в подготовке продвинулось обслуживание Штефаникува моста. Его будут координировать с планируемой реконструкцией Револучни улицы.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Что будет с канатным мостом на Южной магистрали?",
+      "a": "На мосту Y529-SDO-ČSD через Mitas обновят гидроизоляцию примерно за 125 миллионов крон. Работы могут начаться в апреле 2027 года и продлятся пять месяцев, с сужением до двух полос в каждом направлении."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Директор TSK Гаек заявил, что заявки на тендер по достройке Либеньского моста есть и сейчас оцениваются.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Если всё пойдёт без проблем, достройка может начаться весной 2027 года и продлиться около двух лет.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Антимонопольное ведомство решило, что из-за изменения проекта это фактически новый заказ без тендера, и запретило TSK продолжать работу по первоначальному контракту.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Осенью 2026 года TSK объявила отдельный тендер на завершение строительства.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [],
+     "checklist": null,
+     "body_sha256": "fe31a57eb3c6a0f6a8f312f22d25adc0ee1a89d0edc2db06383a93f283f5f6b1"
+    },
+    "context": {
+     "v": 1,
+     "before": "",
+     "assessment": "",
+     "refs": [],
+     "links": [],
+     "also": [
+      {
+       "slug": "most-na-severo-iuzhnoi-magistrali-v-prage-snesut-k-2035-godu",
+       "title": "Мост на Северо-южной магистрали в Праге снесут к 2035 году",
+       "desc": "Мост на Северо-южной магистрали в Праге будет снесён между 2030 и 2035 годами из-за критического состояния.",
+       "date": "20 декабря 2026, 18:37",
+       "img": "https://img.24n.cz/p/2026/12/most-na-severo-iuzhnoi-magistrali-v-prage-snesut-k-2035-godu-3e5f21df09448649.webp"
+      }
+     ]
+    }
+   },
+   "uk": {
+    "title": "TSK оцінює заявки на тендер із добудови Либенського мосту в Празі",
+    "lede": "Технічна адміністрація комунікацій Праги (TSK) оцінює заявки на тендер із добудови Либенського мосту. Роботи можуть розпочатися навесні 2027 року і тривати близько двох років.",
+    "meta_description": "TSK планує добудувати Либенський міст навесні 2027 року, роботи триватимуть близько двох років. У 2027-му також відремонтують канатний міст на Південній магістралі за 125 млн крон із звуженням до двох смуг.",
+    "paras": [
+     "<p>«У нас є заявки, і ми проводимо оцінку конкурсу», заявив директор TSK Гаєк. Якщо все піде без проблем, добудова може розпочатися на початку наступного будівельного сезону, тобто навесні 2027 року, і тривати близько двох років.</p>",
+     "<p>Історія з мостом тягнеться з 2022 року, коли TSK обрала для реконструкції компанію Metrostav TBR. Пізніше керівництво міста затвердило серйозні зміни проєкту, зокрема заміну мосту через річку реплікою замість початково запланованої реконструкції. Антимонопольне відомство вирішило, що через зміну проєкту це фактично нове замовлення без тендера, і заборонило TSK продовжувати роботу за початковим контрактом.</p>",
+     "<p>На той момент TSK уже знесла один із мостів, що входять до комплексу Либенського мосту, і почала будувати його заміну. Після рішення антимонопольного органу недобудовану конструкцію довелося законсервувати. Восени 2026 року TSK оголосила окремий тендер на завершення будівництва.</p>",
+     "<h3>Канатний міст на Південній магістралі</h3>",
+     "<p>Крім Либенського мосту, у 2027 році розпочнуться роботи на канатному мосту з офіційною назвою Y529-SDO-ČSD через Митас, який розташований на Їжні спойці в районі Страшніце. За словами Гаєка, на мосту необхідно оновити гідроізоляцію приблизно за 125 мільйонів крон.</p>",
+     "<p>Роботи супроводжуватимуться звуженням дороги до двох смуг у кожному напрямку. За оцінкою Гаєка, вони можуть розпочатися у квітні 2027 року і тривати п'ять місяців.</p>",
+     "<h3>Інші мости Праги</h3>",
+     "<p>У 2027 році TSK також планує ремонт мостів на вулиці Кольбеновій у Празі-9 та на Камицькій у Празі-6. Міст на вулиці Ке Червенему двору в Празі-3 знесуть: там уже почали будувати трамвайну лінію через територію колишньої Жижковської вантажної станції. Після цього збудують новий міст.</p>",
+     "<p>Із великих мостів через Влтаву найдалі в підготовці просунулося обслуговування Штефанікового мосту. Його координуватимуть із запланованою реконструкцією Револучні вулиці.</p>"
+    ],
+    "faq": [
+     {
+      "q": "Що буде з канатним мостом на Південній магістралі?",
+      "a": "На мосту Y529-SDO-ČSD через Mitas оновлять гідроізоляцію приблизно за 125 мільйонів крон. Роботи можуть розпочатися у квітні 2027 року і триватимуть п'ять місяців, зі звуженням до двох смуг у кожному напрямку."
+     }
+    ],
+    "impact": "",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "Директор TSK Гаєк заявив, що заявки на тендер щодо добудови Либеньського мосту є і зараз оцінюються.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Якщо все піде без проблем, добудова може початися навесні 2027 року і тривати близько двох років.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Антимонопольне відомство вирішило, що через зміну проєкту це фактично нове замовлення без тендеру, і заборонило TSK продовжувати роботу за початковим контрактом.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Восени 2026 року TSK оголосила окремий тендер на завершення будівництва.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [],
+     "checklist": null,
+     "body_sha256": "233efdec670a4fb97ca943b5c9cbc3529dd79bf5d82a8e238b68781015e0deea"
+    },
+    "context": {
+     "v": 1,
+     "before": "",
+     "assessment": "",
+     "refs": [],
+     "links": [],
+     "also": [
+      {
+       "slug": "most-na-severo-iuzhnoi-magistrali-v-prage-snesut-k-2035-godu",
+       "title": "Міст на Північно-південній магістралі в Празі знесуть до 2035 року",
+       "desc": "Міст на Північно-південній магістралі в Празі буде знесено між 2030 і 2035 роками через критичний стан.",
+       "date": "20 грудня 2026, 18:37",
+       "img": "https://img.24n.cz/p/2026/12/most-na-severo-iuzhnoi-magistrali-v-prage-snesut-k-2035-godu-3e5f21df09448649.webp"
+      }
+     ]
+    }
+   },
+   "rank": 95.0,
+   "image_url": "https://img.24n.cz/p/2026/12/tsk-otsenivaet-zaiavki-na-tender-po-dostroike-libenskogo-mos-cdeb8062b0ab1efe.webp",
+   "image_w": 1366,
+   "image_h": 768
+  },
   {
    "id": "n10952",
    "ai_assisted": true,
@@ -16,8 +190,8 @@
    ],
    "published_at": "2026-12-25T09:09:27.316326+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "33 минуты назад",
+    "uk": "33 хвилини тому"
    },
    "date": {
     "ru": "25 декабря 2026, 09:09",
@@ -268,8 +442,8 @@
    ],
    "published_at": "2026-12-25T09:09:27.316326+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "33 минуты назад",
+    "uk": "33 хвилини тому"
    },
    "date": {
     "ru": "25 декабря 2026, 09:09",
@@ -483,8 +657,8 @@
    ],
    "published_at": "2026-12-25T08:38:40.645659+01:00",
    "time": {
-    "ru": "30 минут назад",
-    "uk": "30 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "25 декабря 2026, 08:38",
@@ -927,8 +1101,8 @@
    ],
    "published_at": "2026-12-25T08:38:40.645659+01:00",
    "time": {
-    "ru": "30 минут назад",
-    "uk": "30 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "25 декабря 2026, 08:38",
@@ -1092,8 +1266,8 @@
    ],
    "published_at": "2026-12-25T08:09:51.201159+01:00",
    "time": {
-    "ru": "59 минут назад",
-    "uk": "59 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "25 декабря 2026, 08:09",
@@ -1282,8 +1456,8 @@
    ],
    "published_at": "2026-12-25T08:09:51.201159+01:00",
    "time": {
-    "ru": "59 минут назад",
-    "uk": "59 хвилин тому"
+    "ru": "1 час назад",
+    "uk": "1 годину тому"
    },
    "date": {
     "ru": "25 декабря 2026, 08:09",
@@ -1510,8 +1684,8 @@
    ],
    "published_at": "2026-12-25T07:35:07.359981+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "25 декабря 2026, 07:35",
@@ -1987,8 +2161,8 @@
    ],
    "published_at": "2026-12-25T06:32:13.943503+01:00",
    "time": {
-    "ru": "2 часа назад",
-    "uk": "2 години тому"
+    "ru": "3 часа назад",
+    "uk": "3 години тому"
    },
    "date": {
     "ru": "25 декабря 2026, 06:32",
@@ -2312,7 +2486,7 @@
      ]
     }
    },
-   "rank": 80.0,
+   "rank": 79.801,
    "thread": {
     "slug": "klempirzh-uvolniaet-rukovoditelei-uchrezhdenii-kultury",
     "title": {
@@ -2388,8 +2562,8 @@
    ],
    "published_at": "2026-12-25T06:32:13.943503+01:00",
    "time": {
-    "ru": "2 часа назад",
-    "uk": "2 години тому"
+    "ru": "3 часа назад",
+    "uk": "3 години тому"
    },
    "date": {
     "ru": "25 декабря 2026, 06:32",
@@ -2539,7 +2713,7 @@
      ]
     }
    },
-   "rank": 105.0
+   "rank": 104.738
   },
   {
    "id": "n10942",
@@ -2830,7 +3004,7 @@
      ]
     }
    },
-   "rank": 79.761,
+   "rank": 79.124,
    "image_url": "https://img.24n.cz/p/2026/12/detdom-vo-valmeze-prosit-daritelei-ne-obeshchat-detiam-lishn-d440b4020cfbafdd.webp",
    "image_w": 1366,
    "image_h": 768
@@ -2848,8 +3022,8 @@
    ],
    "published_at": "2026-12-25T04:19:06.982312+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "25 декабря 2026, 04:19",
@@ -3135,7 +3309,7 @@
      ]
     }
    },
-   "rank": 97.343,
+   "rank": 96.546,
    "image_url": "https://img.24n.cz/p/2026/12/s-1-ianvaria-2027-goda-v-chekhii-zapretiat-kletochnoe-soderz-98976ff823c63001.webp",
    "image_w": 1366,
    "image_h": 768
@@ -3152,8 +3326,8 @@
    ],
    "published_at": "2026-12-25T03:15:18.965203+01:00",
    "time": {
-    "ru": "5 часов назад",
-    "uk": "5 годин тому"
+    "ru": "6 часов назад",
+    "uk": "6 годин тому"
    },
    "date": {
     "ru": "25 декабря 2026, 03:15",
@@ -3631,7 +3805,7 @@
      ]
     }
    },
-   "rank": 74.12,
+   "rank": 73.482,
    "sources": [
     {
      "domain": "mujrozhlas.cz",
@@ -3842,7 +4016,7 @@
      ]
     }
    },
-   "rank": 102.853,
+   "rank": 101.936,
    "story": [
     {
      "slug": "voitekh-frantsu-sygraet-poeta-v-rozhdestvenskoi-skazke-ct1",
@@ -3924,8 +4098,8 @@
    ],
    "published_at": "2026-12-24T22:18:18.909040+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 22:18",
@@ -4092,7 +4266,7 @@
      ]
     }
    },
-   "rank": 88.657,
+   "rank": 87.86,
    "sources": [
     {
      "domain": "valassky.denik.cz",
@@ -4132,8 +4306,8 @@
    ],
    "published_at": "2026-12-24T22:18:18.909040+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 22:18",
@@ -4271,7 +4445,7 @@
      "body_sha256": "9b96388a440bcd8145d1c276be3cd7fb580e01b195ef3ae443c757da3d937300"
     }
    },
-   "rank": 54.968,
+   "rank": 54.473,
    "sources": [
     {
      "domain": "novinky.cz",
@@ -4613,7 +4787,7 @@
      "also": []
     }
    },
-   "rank": 72.096,
+   "rank": 71.443,
    "sources": [
     {
      "domain": "mluvenypanacek.cz",
@@ -4845,7 +5019,7 @@
      ]
     }
    },
-   "rank": 92.318,
+   "rank": 91.481,
    "image_url": "https://img.24n.cz/p/2026/12/praga-otmetit-100-let-rozhdestvenskomu-zaplyvu-cherez-vltavu-732909d67e5d8d16.webp",
    "image_w": 1200,
    "image_h": 674
@@ -4863,8 +5037,8 @@
    ],
    "published_at": "2026-12-24T21:12:50.159694+01:00",
    "time": {
-    "ru": "11 часов назад",
-    "uk": "11 годин тому"
+    "ru": "12 часов назад",
+    "uk": "12 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 21:12",
@@ -5001,7 +5175,7 @@
      "body_sha256": "c30670691459d9c1d887800297e657378a99dce9ca043cb8156558df6b94f2fc"
     }
    },
-   "rank": 65.311
+   "rank": 64.713
   },
   {
    "id": "n10931",
@@ -5016,8 +5190,8 @@
    ],
    "published_at": "2026-12-24T20:24:33.084677+01:00",
    "time": {
-    "ru": "12 часов назад",
-    "uk": "12 годин тому"
+    "ru": "13 часов назад",
+    "uk": "13 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 20:24",
@@ -5335,7 +5509,7 @@
      ]
     }
    },
-   "rank": 90.215,
+   "rank": 89.377,
    "thread": {
     "slug": "usilenie-transporta-v-prage-iz-za-mitinga-na-letne",
     "title": {
@@ -5625,7 +5799,7 @@
      ]
     }
    },
-   "rank": 42.58,
+   "rank": 42.181,
    "image_url": "https://img.24n.cz/p/2026/12/deti-prinesli-podarki-zhiltsam-doma-dlia-pozhilykh-v-pardubi-e3626aae6cba306a.webp",
    "image_w": 620,
    "image_h": 349
@@ -5977,7 +6151,7 @@
      ]
     }
    },
-   "rank": 66.912,
+   "rank": 66.274,
    "image_url": "https://img.24n.cz/p/2026/12/psikhologi-sovetuiut-razvedennym-roditeliam-cheredovat-rozhd-495bab4f4be306ed.webp",
    "image_w": 630,
    "image_h": 350
@@ -5994,8 +6168,8 @@
    ],
    "published_at": "2026-12-24T18:32:31.409568+01:00",
    "time": {
-    "ru": "14 часов назад",
-    "uk": "14 годин тому"
+    "ru": "15 часов назад",
+    "uk": "15 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 18:32",
@@ -6039,7 +6213,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 68.242,
+   "rank": 67.588,
    "forecast": true
   },
   {
@@ -6248,7 +6422,7 @@
      "body_sha256": "a1f6ca2edf275ddd85de548e397849595ab675aa9cb8a07e0e0ab6ea4e3b578c"
     }
    },
-   "rank": 73.899
+   "rank": 73.181
   },
   {
    "id": "n10926",
@@ -6434,7 +6608,7 @@
      "body_sha256": "ca34c182e9812fdcc1163cc0887a750a3ba44de6c6367f94aefccb3e032e968c"
     }
    },
-   "rank": 75.692,
+   "rank": 74.935,
    "image_url": "https://img.24n.cz/p/2026/12/bolnitsa-v-rokitsanakh-perezhivet-krupneishuiu-za-60-let-rek-37b6c8c77d107280.webp",
    "image_w": 1600,
    "image_h": 1067
@@ -6452,8 +6626,8 @@
    ],
    "published_at": "2026-12-24T15:33:02.142875+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 15:33",
@@ -6631,7 +6805,7 @@
      ]
     }
    },
-   "rank": 59.175,
+   "rank": 58.578,
    "story": [
     {
      "slug": "na-lyse-gore-sneg-rastaial-s-67-do-11-santimetrov",
@@ -6901,7 +7075,7 @@
      ]
     }
    },
-   "rank": 82.073,
+   "rank": 81.236,
    "story": [
     {
      "slug": "vlasti-statenitse-sovetuiut-ne-pit-vodu-iz-kolodtsev-iz-za-pfas-v-ruch",
@@ -7059,7 +7233,7 @@
      ]
     }
    },
-   "rank": 82.073,
+   "rank": 81.236,
    "image_url": "https://img.24n.cz/p/2026/12/kvitka-v-teplitse-nakormila-bezdomnykh-rozhdestvenskim-obedo-5d3a8f5b0012da2b.webp",
    "image_w": 1200,
    "image_h": 675
@@ -7230,7 +7404,7 @@
      ]
     }
    },
-   "rank": 82.073,
+   "rank": 81.236,
    "image_url": "https://img.24n.cz/p/2026/12/v-podolinskoi-bolnitse-na-rozhdestvo-rodilis-pervye-mladents-8ad19b8cb5ae4bad.webp",
    "image_w": 1200,
    "image_h": 674
@@ -7248,8 +7422,8 @@
    ],
    "published_at": "2026-12-24T14:28:03.138248+01:00",
    "time": {
-    "ru": "18 часов назад",
-    "uk": "18 годин тому"
+    "ru": "19 часов назад",
+    "uk": "19 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 14:28",
@@ -7391,7 +7565,7 @@
      ]
     }
    },
-   "rank": 81.203
+   "rank": 80.366
   },
   {
    "id": "n10920",
@@ -7405,8 +7579,8 @@
    ],
    "published_at": "2026-12-24T14:28:03.138248+01:00",
    "time": {
-    "ru": "18 часов назад",
-    "uk": "18 годин тому"
+    "ru": "19 часов назад",
+    "uk": "19 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 14:28",
@@ -7597,7 +7771,7 @@
      "body_sha256": "51050c071fbd97b66643b0ff471f265b0955cb1f5e18f6355d2bdce7a613258e"
     }
    },
-   "rank": 81.203,
+   "rank": 80.366,
    "image_url": "https://img.24n.cz/p/2026/12/issledovateli-vyiasnili-kak-liudi-ispolzuiut-iskusstvennyi-i-a6fd4b18b4663646.webp",
    "image_w": 1200,
    "image_h": 675
@@ -7832,7 +8006,7 @@
      ]
     }
    },
-   "rank": 61.263,
+   "rank": 60.626,
    "image_url": "https://img.24n.cz/p/2026/12/sneg-v-sochelnik-v-nizinakh-chesko-teper-byvaet-v-13-sluchae-454a22d27edd73dd.webp",
    "image_w": 1200,
    "image_h": 675
@@ -7849,8 +8023,8 @@
    ],
    "published_at": "2026-12-24T13:26:06.644487+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "24 декабря 2026, 13:26",
@@ -8054,7 +8228,7 @@
      ]
     }
    },
-   "rank": 56.884
+   "rank": 56.286
   },
   {
    "id": "n10917",
@@ -8315,7 +8489,7 @@
      ]
     }
    },
-   "rank": 75.609,
+   "rank": 75.315,
    "image_url": "https://img.24n.cz/p/2026/12/donio-zakryla-tri-srochnykh-sbora-na-milliony-kron-c3d30c74ea86032a.webp",
    "image_w": 630,
    "image_h": 350
@@ -8515,7 +8689,7 @@
      ]
     }
    },
-   "rank": 60.086,
+   "rank": 59.448,
    "image_url": "https://img.24n.cz/p/2026/12/25-letnii-ian-bug-stal-merom-kourzhima-i-ne-brosil-zvonit-v-660fb42c915512fd.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/25-letnii-ian-bug-stal-merom-kourzhima-i-ne-brosil-zvonit-v-c5b85e0101d00a58.webp",
@@ -8633,7 +8807,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 64.946
+   "rank": 64.244
   },
   {
    "id": "n10914",
@@ -8859,7 +9033,7 @@
      ]
     }
    },
-   "rank": 66.059,
+   "rank": 65.342,
    "image_url": "https://img.24n.cz/p/2026/12/aktsiia-daruj-kelimek-v-brno-sobrala-rekordnye-5-3-mln-kron-d19c22f76b6cc013.webp",
    "image_w": 1200,
    "image_h": 675
@@ -8877,8 +9051,8 @@
    ],
    "published_at": "2026-12-24T11:14:21.881146+01:00",
    "time": {
-    "ru": "21 час назад",
-    "uk": "21 годину тому"
+    "ru": "22 часа назад",
+    "uk": "22 години тому"
    },
    "date": {
     "ru": "24 декабря 2026, 11:14",
@@ -9080,7 +9254,7 @@
      "also": []
     }
    },
-   "rank": 72.673,
+   "rank": 71.876,
    "story": [
     {
      "slug": "praga-postroit-zdanie-dlia-kartin-mukhi-po-soglasheniiu-s-naslednitsei",
@@ -9109,8 +9283,8 @@
    ],
    "published_at": "2026-12-24T10:42:29.874143+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "24 декабря 2026, 10:42",
@@ -9332,7 +9506,7 @@
      ]
     }
    },
-   "rank": 79.097
+   "rank": 78.22
   },
   {
    "id": "n10911",
@@ -9346,8 +9520,8 @@
    ],
    "published_at": "2026-12-24T10:12:31.784904+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "24 декабря 2026, 10:12",
@@ -9539,7 +9713,7 @@
      ]
     }
    },
-   "rank": 64.066,
+   "rank": 63.349,
    "image_url": "https://img.24n.cz/p/2026/12/uchenye-iz-brno-delaiut-iz-karpa-vetchinu-i-kolbasu-82444d3ca1f9ec52.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/uchenye-iz-brno-delaiut-iz-karpa-vetchinu-i-kolbasu-bc4a407919215534.webp"
@@ -9572,8 +9746,8 @@
    ],
    "published_at": "2026-12-24T10:12:31.784904+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "24 декабря 2026, 10:12",
@@ -9757,7 +9931,7 @@
      ]
     }
    },
-   "rank": 53.389,
+   "rank": 52.791,
    "image_url": "https://img.24n.cz/p/2026/12/suprugi-kapits-vstretili-rozhdestvo-s-priemnoi-dochkoi-maei-aeb4073061d7882a.webp",
    "image_w": 630,
    "image_h": 350
@@ -9776,8 +9950,8 @@
    ],
    "published_at": "2026-12-24T09:40:21.213054+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "24 декабря 2026, 09:40",
@@ -10097,7 +10271,7 @@
      ]
     }
    },
-   "rank": 66.89,
+   "rank": 66.132,
    "thread": {
     "slug": "money-maker-2026-i-investitsii-v-anthropic",
     "title": {
@@ -10182,8 +10356,8 @@
    ],
    "published_at": "2026-12-24T09:40:21.213054+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "24 декабря 2026, 09:40",
@@ -10375,7 +10549,7 @@
      ]
     }
    },
-   "rank": 35.205,
+   "rank": 34.806,
    "image_url": "https://img.24n.cz/p/2026/12/75-letnii-kostelnik-irzhi-mikhal-ishchet-preemnika-uzhe-25-l-9eec6d6c61c2aa74.webp",
    "image_w": 630,
    "image_h": 350
@@ -10393,8 +10567,8 @@
    ],
    "published_at": "2026-12-24T09:40:21.213054+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "24 декабря 2026, 09:40",
@@ -10578,7 +10752,7 @@
      ]
     }
    },
-   "rank": 66.89,
+   "rank": 66.132,
    "image_url": "https://img.24n.cz/p/2026/12/sotsiolog-obiasnila-pochemu-cheshskie-pensionery-sidiat-doma-382962052a8f7831.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/sotsiolog-obiasnila-pochemu-cheshskie-pensionery-sidiat-doma-3552f9eb8e9a1291.webp"
@@ -10612,8 +10786,8 @@
    ],
    "published_at": "2026-12-24T09:11:23.055327+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "24 декабря 2026, 09:11",
@@ -10865,7 +11039,7 @@
      ]
     }
    },
-   "rank": 59.256,
+   "rank": 58.578,
    "image_url": "https://img.24n.cz/p/2026/12/deputaty-chekhii-doverili-ii-pisma-i-popravki-no-ne-zakony-d6f3479aaf2382d3.webp",
    "image_w": 1200,
    "image_h": 674
@@ -10882,8 +11056,8 @@
    ],
    "published_at": "2026-12-24T09:11:23.055327+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "24 декабря 2026, 09:11",
@@ -11159,7 +11333,7 @@
      ]
     }
    },
-   "rank": 41.828,
+   "rank": 41.349,
    "image_url": "https://img.24n.cz/p/2026/12/psikhologi-obiasnili-detskie-reaktsii-vzroslykh-na-prazdnika-aa76c14ae58fade3.webp",
    "image_w": 1200,
    "image_h": 675
@@ -11446,7 +11620,7 @@
      "also": []
     }
    },
-   "rank": 62.006,
+   "rank": 61.289,
    "image_url": "https://img.24n.cz/p/2026/12/kardiologi-opisali-sindrom-sviatogo-serdtsa-posle-alkogolia-f2320118e71ff048.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/kardiologi-opisali-sindrom-sviatogo-serdtsa-posle-alkogolia-bdd883b2089986d1.webp"
@@ -11591,7 +11765,7 @@
      "body_sha256": "6c932bbe6d97f778085bc8553cbb2b67aa8c23432ff5d1fea0258b37a96c6fd4"
     }
    },
-   "rank": 40.859,
+   "rank": 40.381,
    "image_url": "https://img.24n.cz/p/2026/12/uchenye-iz-chekhii-vyiasnili-iz-chego-sostoiali-volokna-pred-2ae489b5dddc91e4.webp",
    "image_w": 1600,
    "image_h": 1067
@@ -11816,7 +11990,7 @@
      "also": []
     }
    },
-   "rank": 57.884,
+   "rank": 57.207,
    "image_url": "https://img.24n.cz/p/2026/12/tolko-dva-oblastnykh-tsentra-chekhii-ustroiat-feierverki-na-c32ef8e43dbbf51e.webp",
    "image_w": 1200,
    "image_h": 675
@@ -12020,7 +12194,7 @@
      ]
     }
    },
-   "rank": 68.099
+   "rank": 67.302
   },
   {
    "id": "n10900",
@@ -12270,7 +12444,7 @@
      ]
     }
    },
-   "rank": 72.725,
+   "rank": 72.43,
    "image_url": "https://img.24n.cz/p/2026/12/eksperty-nazvali-summu-posle-kotoroi-dengi-ne-prinosiat-scha-bf1d3944e243f9d4.webp",
    "image_w": 1200,
    "image_h": 675
@@ -12445,7 +12619,7 @@
      ]
     }
    },
-   "rank": 66.579
+   "rank": 65.781
   },
   {
    "id": "n10898",
@@ -12617,7 +12791,7 @@
      "body_sha256": "9231344d5483a19fa0069ac3b5019cb35b59c1fb792224ae898093ec602c8b2f"
     }
    },
-   "rank": 49.934
+   "rank": 49.336
   },
   {
    "id": "n10897",
@@ -12773,7 +12947,7 @@
      ]
     }
    },
-   "rank": 48.731,
+   "rank": 48.133,
    "image_url": "https://img.24n.cz/p/2026/12/voitekh-frantsu-sygraet-poeta-v-rozhdestvenskoi-skazke-ct1-07eff5a3bbbf9ed2.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/voitekh-frantsu-sygraet-poeta-v-rozhdestvenskoi-skazke-ct1-57f85b6d3a8516d7.webp",
@@ -13043,7 +13217,7 @@
      ]
     }
    },
-   "rank": 74.72,
+   "rank": 73.803,
    "image_url": "https://img.24n.cz/p/2026/12/byvshii-bezdomnyi-v-plzne-stal-assistentom-gorodskoi-politsi-28b8ab42554f811d.webp",
    "image_w": 1200,
    "image_h": 674
@@ -13329,7 +13503,7 @@
      ]
     }
    },
-   "rank": 51.244,
+   "rank": 51.032,
    "image_url": "https://img.24n.cz/p/2026/12/molodye-chekhi-otkazalis-ot-zhivogo-karpa-no-smotriat-zolush-44230f28d782900e.webp",
    "image_w": 1200,
    "image_h": 675
@@ -13664,7 +13838,7 @@
      ]
     }
    },
-   "rank": 65.832,
+   "rank": 64.995,
    "image_url": "https://img.24n.cz/p/2026/12/dezhurnye-vrachi-na-rozhdestvo-primut-vzroslykh-i-detei-s-10-a96e8bc1c89168c0.webp",
    "image_w": 1366,
    "image_h": 768
@@ -13883,7 +14057,7 @@
      ]
     }
    },
-   "rank": 37.146,
+   "rank": 36.668,
    "image_url": "https://img.24n.cz/p/2026/12/praga-9-ugostila-zhitelei-u-metro-vysochanska-rybnym-i-kurin-be6dd63c98957ce5.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/praga-9-ugostila-zhitelei-u-metro-vysochanska-rybnym-i-kurin-e52950ceb3786158.webp"
@@ -14152,7 +14326,7 @@
      ]
     }
    },
-   "rank": 58.202,
+   "rank": 57.405,
    "image_url": "https://img.24n.cz/p/2026/12/klint-istvud-umer-kollegi-rasskazali-o-ego-iumore-i-dobrote-1dd840198197a9bc.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/klint-istvud-umer-kollegi-rasskazali-o-ego-iumore-i-dobrote-b3ab7104dda95677.webp"
@@ -14409,7 +14583,7 @@
      ]
     }
    },
-   "rank": 31.567,
+   "rank": 31.129,
    "image_url": "https://img.24n.cz/p/2026/12/praga-5-razdala-na-smikhove-220-portsii-kartofelnogo-supa-a6a598203ea0ff64.webp",
    "image_w": 750,
    "image_h": 300
@@ -14639,7 +14813,7 @@
      ]
     }
    },
-   "rank": 33.504,
+   "rank": 33.026,
    "image_url": "https://img.24n.cz/p/2026/12/pozharnyi-dovez-ranenuiu-devochku-do-bolnitsy-i-mama-napisal-ee9b8d202d062e42.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/pozharnyi-dovez-ranenuiu-devochku-do-bolnitsy-i-mama-napisal-8e4f58966863c48a.webp",
@@ -14725,7 +14899,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 43.783
+   "rank": 43.113
   },
   {
    "id": "n10888",
@@ -15033,7 +15207,7 @@
      ]
     }
    },
-   "rank": 44.121,
+   "rank": 43.443,
    "thread": {
     "slug": "peregovory-o-prazhskoi-koalitsii",
     "title": {
@@ -15385,7 +15559,7 @@
      ]
     }
    },
-   "rank": 51.145,
+   "rank": 50.348,
    "image_url": "https://img.24n.cz/p/2026/12/roklen360-otkliuchila-onlain-servisy-posle-khakerskoi-ataki-3ebd34d13049b997.webp",
    "image_w": 630,
    "image_h": 350
@@ -15663,7 +15837,7 @@
      ]
     }
    },
-   "rank": 40.273,
+   "rank": 39.636,
    "image_url": "https://img.24n.cz/p/2026/12/pardubitse-ostanovila-stroiku-dvukh-munitsipalnykh-domov-na-67d21226a3c6a673.webp",
    "image_w": 620,
    "image_h": 349
@@ -15849,7 +16023,7 @@
      ]
     }
    },
-   "rank": 56.973,
+   "rank": 56.056,
    "image_url": "https://img.24n.cz/p/2026/12/meriia-pragi-11-otkazalas-stroit-perekhod-na-ulitse-chodov-6a24e2e8825f4160.webp",
    "image_w": 1200,
    "image_h": 675
@@ -16108,7 +16282,7 @@
      ]
     }
    },
-   "rank": 41.418,
+   "rank": 40.741,
    "image_url": "https://img.24n.cz/p/2026/12/galereia-vystavila-tsvetnye-snimki-pisarzhika-iz-pod-tsenzur-37bf9ebb8cd8ba72.webp",
    "image_w": 1200,
    "image_h": 675
@@ -16170,7 +16344,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 39.808,
+   "rank": 39.154,
    "forecast": true
   },
   {
@@ -16518,7 +16692,7 @@
      ]
     }
    },
-   "rank": 59.42,
+   "rank": 59.154,
    "story": [
     {
      "slug": "zoopark-pragi-24-dekabria-pustit-detei-za-odnu-kronu",
@@ -16745,7 +16919,7 @@
      ]
     }
    },
-   "rank": 60.953,
+   "rank": 60.677,
    "story": [
     {
      "slug": "lish-37-zhitelei-chekhii-veriat-v-chestnuiu-politiku",
@@ -17064,7 +17238,7 @@
      ]
     }
    },
-   "rank": 44.098,
+   "rank": 43.341,
    "story": [
     {
      "slug": "ii-atakoval-servery-22-kompanii-cherez-uiazvimosti-v-linux-i-minecraft",
@@ -17414,7 +17588,7 @@
      ]
     }
    },
-   "rank": 47.91,
+   "rank": 47.073,
    "story": [
     {
      "slug": "salmonella-v-miase-iz-penny-market-opasnye-partii",
@@ -17677,7 +17851,7 @@
      ]
     }
    },
-   "rank": 52.589,
+   "rank": 52.349,
    "story": [
     {
      "slug": "ushel-iz-zhizni-soosnovatel-legendarnogo-yo-yo-band-richard-tesarik",
@@ -17947,7 +18121,7 @@
      ]
     }
    },
-   "rank": 43.347,
+   "rank": 42.59,
    "thread": {
     "slug": "otvetstvennost-sudei-i-prokurorov",
     "title": {
@@ -18243,7 +18417,7 @@
      ]
     }
    },
-   "rank": 44.832,
+   "rank": 44.035,
    "thread": {
     "slug": "rozhdestvenskie-supy-i-vifleemskii-svet-v-prage",
     "title": {
@@ -18418,7 +18592,7 @@
      "body_sha256": "59fb057d1cf3c86658da470363f483e2c5cea718374e94c2df670e7a34e5014d"
     }
    },
-   "rank": 33.624,
+   "rank": 33.026,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-proverit-nakleiki-na-noutbuke-deputata-neshnery-4b6b6c4050cf9dcd.webp",
    "image_w": 1064,
    "image_h": 598
@@ -18631,7 +18805,7 @@
      "also": []
     }
    },
-   "rank": 35.202,
+   "rank": 34.564,
    "story": [
     {
      "slug": "strelba-v-chribska-geroi-ukhozhchik-poluchit-medal-za-spasenie",
@@ -18852,7 +19026,7 @@
      ]
     }
    },
-   "rank": 43.17,
+   "rank": 42.372,
    "image_url": "https://img.24n.cz/p/2026/12/patria-finance-predupredila-klientov-ob-utechke-loginov-3c244b3b26028bcf.webp",
    "image_w": 1200,
    "image_h": 674
@@ -19064,7 +19238,7 @@
      ]
     }
    },
-   "rank": 43.17
+   "rank": 42.372
   },
   {
    "id": "n10871",
@@ -19443,7 +19617,7 @@
      ]
     }
    },
-   "rank": 59.59,
+   "rank": 59.314,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -19749,7 +19923,7 @@
      ]
     }
    },
-   "rank": 71.508,
+   "rank": 71.177,
    "story": [
     {
      "slug": "minekologii-zamenit-nauchnyi-sovet-novoi-strukturoi",
@@ -20108,7 +20282,7 @@
      ]
     }
    },
-   "rank": 41.712,
+   "rank": 40.915,
    "thread": {
     "slug": "gololeditsa-i-ledianoi-dozhd-v-chekhii",
     "title": {
@@ -20417,7 +20591,7 @@
      ]
     }
    },
-   "rank": 41.712,
+   "rank": 40.915,
    "story": [
     {
      "slug": "ministerstvo-kultury-otsenilo-besplatnye-dni-v-zamkakh-v-10-12-mln-kro",
@@ -20659,7 +20833,7 @@
      "body_sha256": "cbe36191e4d3a206a0dc12b1b2e22c35a59871d8b7ee06a68b52e9fad9771b01"
     }
    },
-   "rank": 35.455,
+   "rank": 34.778,
    "image_url": "https://img.24n.cz/p/2026/12/populo-posle-provala-v-anglii-delaet-stavku-na-video-i-frans-50ae805651dcf625.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -20900,7 +21074,7 @@
      ]
     }
    },
-   "rank": 42.931,
+   "rank": 42.093,
    "image_url": "https://img.24n.cz/p/2026/12/pavilon-shkoly-v-cherchanakh-otkryli-chastichno-posle-prover-5d540f972220fdd7.webp",
    "image_w": 1174,
    "image_h": 660
@@ -21060,7 +21234,7 @@
      ]
     }
    },
-   "rank": 36.798,
+   "rank": 36.08,
    "image_url": "https://img.24n.cz/p/2026/12/praga-5-odobrila-proekt-novogo-kvartala-na-barrandove-56d1726f38f2b8ea.webp",
    "images": [
     "https://www.nasepraha.cz/wp-content/uploads/2026/12/Barrandov_tramline-820x590.jpg"
@@ -21269,7 +21443,7 @@
      ]
     }
    },
-   "rank": 20.07,
+   "rank": 19.671,
    "image_url": "https://img.24n.cz/p/2026/12/dom-prestarelykh-v-nameshti-nad-oslavou-zhdet-rodnykh-na-roz-cbe193f36d7e9e48.webp",
    "image_w": 620,
    "image_h": 349
@@ -21607,7 +21781,7 @@
      ]
     }
    },
-   "rank": 40.14,
+   "rank": 39.342,
    "image_url": "https://img.24n.cz/p/2026/12/rozhdestvenskii-uzhin-v-chekhii-podorozhal-do-821-krony-iz-z-c4b020ea5d3c278f.webp",
    "image_w": 1200,
    "image_h": 675
@@ -21841,7 +22015,7 @@
      ]
     }
    },
-   "rank": 43.234,
+   "rank": 42.357,
    "image_url": "https://img.24n.cz/p/2026/12/brnenskaia-phonexia-predstavila-sistemu-dlia-vyiavleniia-pod-791a508138f4d732.webp",
    "image_w": 1200,
    "image_h": 675
@@ -22095,7 +22269,7 @@
      ]
     }
    },
-   "rank": 23.135
+   "rank": 22.657
   },
   {
    "id": "n10860",
@@ -22337,7 +22511,7 @@
      ]
     }
    },
-   "rank": 35.921,
+   "rank": 35.164,
    "thread": {
     "slug": "reforma-zarplat-gossluzhashchikh-v-chekhii",
     "title": {
@@ -22713,7 +22887,7 @@
      ]
     }
    },
-   "rank": 39.702,
+   "rank": 38.865,
    "thread": {
     "slug": "epidemiia-grippa-v-chekhii",
     "title": {
@@ -22995,7 +23169,7 @@
      ]
     }
    },
-   "rank": 38.06,
+   "rank": 37.223,
    "thread": {
     "slug": "sekrety-dolgoletiia-ot-khirurga-shebeka",
     "title": {
@@ -23255,7 +23429,7 @@
      ]
     }
    },
-   "rank": 23.561,
+   "rank": 23.043,
    "thread": {
     "slug": "semki-finala-trilogii-vysehrad",
     "title": {
@@ -30494,7 +30668,7 @@
      ]
     }
    },
-   "rank": 58.895,
+   "rank": 58.582,
    "thread": {
     "slug": "kritika-ministra-oborony-zuny",
     "title": {
@@ -38370,8 +38544,8 @@
    ],
    "published_at": "2026-12-22T09:29:39.389587+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "22 декабря 2026, 09:29",
@@ -55634,8 +55808,8 @@
    ],
    "published_at": "2026-12-21T09:18:49.956537+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "21 декабря 2026, 09:18",
@@ -75810,338 +75984,6 @@
     "impact": ""
    },
    "rank": 28.0
-  },
-  {
-   "id": "n10651",
-   "ai_assisted": true,
-   "slug": "pochti-polovina-chekhov-v-2026-godu-tratila-sberezheniia-iz-za-tsen",
-   "source": "novinky.cz",
-   "original_url": "https://www.novinky.cz/clanek/ekonomika-skoro-polovina-cechu-se-letos-musela-uskromnovat-40614724",
-   "top": false,
-   "tags": [
-    "cesko"
-   ],
-   "published_at": "2026-12-19T09:17:52.267766+01:00",
-   "time": {
-    "ru": "5 дней назад",
-    "uk": "5 днів тому"
-   },
-   "date": {
-    "ru": "19 декабря 2026, 09:17",
-    "uk": "19 грудня 2026, 09:17"
-   },
-   "ru": {
-    "title": "Почти половина чехов в 2026 году тратила сбережения из-за цен",
-    "lede": "В 2026 году многие чешские домохозяйства испытывали финансовые затруднения, и большинство из них не ждут значительного улучшения в 2027 году.",
-    "meta_description": "В 2026 году почти половина чехов не смогла обойтись без сбережений. Ожидания на 2027 год остаются осторожными.",
-    "paras": [
-     "В 2026 году не все чешские домохозяйства имели легкую жизнь. Опрос показал, что многие ожидают трудностей в следующем году. Проблемы, такие как рост цен, беспокоят большинство, а часть людей боится потерять работу.",
-     "Согласно исследованию, 42% чехов увеличили свои сбережения. Как отметил аналитик Лукаш Рашка, \"финансовая ситуация чешских домохозяйств улучшается, но медленно. Многие всё ещё пытаются восполнить потерю покупательской способности из-за высокой инфляции\", что и объясняет, почему половине респондентов в этом году не обойтись без обращения к своим сбережениям.",
-     "На будущее чехи смотрят сдержанно. Треть опрошенных считает, что 2027 год будет лучше, а 37% не могут точно оценить ситуацию. Однако 39% надеются на улучшение своей финансовой ситуации.",
-     "Официальная инфляция в последние месяцы остаётся низкой - в ноябре она составила 2,4%, но люди хорошо помнят резкий рост цен в 2022 и 2023 годах. Например, аренда жилья за год выросла на 6,4%. \"Ощущаемая инфляция\" остаётся значительно выше официальных показателей, и большинство людей ожидает дальнейшего роста цен в 2027 году.",
-     "На рынке труда 52% чехов не боятся потерять работу, а 23% выражают опасения. Лукаш Рашка подчеркнул, что \"чешский рынок труда остаётся в хорошей форме\", но новости о массовых увольнениях в некоторых компаниях вызывают беспокойство у части населения.",
-     "Более 40% опрошенных ожидают повышения зарплат, 34% надеются сэкономить больше в следующем году, а 39% планируют увеличить инвестиции. Наибольший оптимизм - среди молодёжи 18-26 лет.",
-     "При этом финансовая подушка у многих домохозяйств очень тонкая. Почти 20% чехов не имеют никаких сбережений, а ещё 16% могут прожить на них максимум месяц. Более трети респондентов не продержались бы без дохода больше месяца. В то же время 42% опрошенных уверены, что смогут прожить на сбережения полгода и более."
-    ],
-    "faq": [
-     {
-      "q": "Какой процент чехов увеличил свои сбережения в 2026 году?",
-      "a": "42% чехов сообщили об увеличении своих сбережений."
-     },
-     {
-      "q": "Сколько людей боится потерять работу в следующем году?",
-      "a": "23% чехов выражают опасения по поводу потери работы."
-     },
-     {
-      "q": "Какова была официальная инфляция в Чехии в ноябре 2026 года?",
-      "a": "Официальная инфляция в ноябре составила 2,4%."
-     },
-     {
-      "q": "Как долго большинство чехов могут прожить на свои сбережения?",
-      "a": "42% опрошенных могут прожить на свои сбережения полгода и более."
-     }
-    ],
-    "impact": "Ситуация с финансами остаётся сложной для многих чешских домохозяйств. Ожидания на 2027 год остаются осторожными, и более 50% людей не готовы к возможной потере работы.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "42% чехов увеличили свои сбережения, но половине респондентов в этом году пришлось обращаться к накоплениям.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Официальная инфляция в ноябре составила 2,4%, но ощущаемая инфляция остаётся значительно выше.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "52% чехов не боятся потерять работу, а 23% выражают опасения.",
-       "target": {
-        "block": 5,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Почти 20% чехов не имеют никаких сбережений, а ещё 16% могут прожить на них максимум месяц.",
-       "target": {
-        "block": 7,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [
-      {
-       "term": "покупательской способности",
-       "definition": "Способность на ту же сумму денег купить определённое количество товаров и услуг; из-за высокой инфляции она снижается.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "term": "Ощущаемая инфляция",
-       "definition": "Восприятие роста цен людьми, которое может быть значительно выше официальных показателей инфляции.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      }
-     ],
-     "checklist": {
-      "title": "Что учесть в личных финансах",
-      "items": [
-       {
-        "text": "Проверьте, хватит ли ваших сбережений на месяц без дохода: у 16% чехов запас не больше месяца.",
-        "target": {
-         "block": 7,
-         "paragraph": 1
-        }
-       },
-       {
-        "text": "Учитывайте, что аренда жилья за год выросла на 6,4%, даже при низкой официальной инфляции.",
-        "target": {
-         "block": 4,
-         "paragraph": 1
-        }
-       },
-       {
-        "text": "Не ориентируйтесь только на официальную инфляцию: ощущаемая инфляция остаётся значительно выше.",
-        "target": {
-         "block": 4,
-         "paragraph": 1
-        }
-       },
-       {
-        "text": "Если планируете инвестировать, учтите, что 39% опрошенных собираются увеличить инвестиции в следующем году.",
-        "target": {
-         "block": 6,
-         "paragraph": 1
-        }
-       },
-       {
-        "text": "Оценивайте риск потери работы: 23% чехов выражают такие опасения, хотя рынок труда в хорошей форме.",
-        "target": {
-         "block": 5,
-         "paragraph": 1
-        }
-       }
-      ]
-     },
-     "body_sha256": "e4ff4eb4b32a9cacd89ddd187334d191a3f8b42f1b8fc90f4dd6d329e668c124"
-    },
-    "context": {
-     "v": 1,
-     "before": "",
-     "assessment": "",
-     "refs": [],
-     "links": [
-      {
-       "slug": "pochti-70-cheshskikh-kompanii-podnimut-zarplaty-v-sleduiushchem-godu",
-       "title": "Почти 70% чешских компаний поднимут зарплаты в следующем году",
-       "desc": "Более двух третей чешских компаний планируют повысить зарплаты в следующем году. Сколько прибавят сотрудникам и кого коснутся изменения?",
-       "date": "25 ноября 2026, 12:50",
-       "img": "https://img.24n.cz/p/2026/11/pochti-70-cheshskikh-kompanii-podnimut-zarplaty-v-sleduiushc-6239eb3a081fd894.webp",
-       "block": 5,
-       "phrase": "ожидают повышения зарплат"
-      }
-     ],
-     "also": [
-      {
-       "slug": "chekhi-nazvali-minimum-dlia-pensii-v-25-tysiach-kron",
-       "title": "Чехи назвали минимум для пенсии в 25 тысяч крон",
-       "desc": "Опрос Amundi и Kantar: чехи считают, что на пенсии нужно минимум 25 тысяч крон в месяц. Средняя пенсия в 2026 году - около 21,8 тысячи.",
-       "date": "8 декабря 2026, 00:21",
-       "img": "https://img.24n.cz/p/2026/12/chekhi-nazvali-minimum-dlia-pensii-v-25-tysiach-kron-d91c8bec6868d027.webp"
-      },
-      {
-       "slug": "dollarovye-millionery-chekhii-nazvali-sposoby-zashchity-kapitala",
-       "title": "Долларовые миллионеры Чехии назвали способы защиты капитала",
-       "desc": "J&T Banka Wealth Report 2026: 476 долларовых миллионеров из Чехии и Словакии рассказали, куда инвестируют капитал, почему верят в private equity и золото…",
-       "date": "3 декабря 2026, 07:06",
-       "img": "https://img.24n.cz/p/2026/12/dollarovye-millionery-chekhii-nazvali-sposoby-zashchity-kapi-f3f2a1bd3bb2917b.webp"
-      }
-     ]
-    }
-   },
-   "uk": {
-    "title": "Майже половина чехів у 2026 році витрачала заощадження через ціни",
-    "lede": "У 2026 році багато чеських домогосподарств відчували фінансові труднощі, і більшість із них не очікують значного покращення у 2027 році.",
-    "meta_description": "У 2026 році майже половина чехів не змогла обійтися без заощаджень. Очікування на 2027 рік залишаються обережними.",
-    "paras": [
-     "У 2026 році не всі чеські домогосподарства мали легке життя. Опитування показало, що багато хто очікує труднощів наступного року. Проблеми, як-от зростання цін, турбують більшість, а частина людей боїться втратити роботу.",
-     "Згідно з дослідженням, 42% чехів збільшили свої заощадження. Як зазначив аналітик Лукаш Рашка, \"фінансова ситуація чеських домогосподарств покращується, але повільно. Багато хто все ще намагається відновити втрачену купівельну спроможність через високу інфляцію\", що й пояснює, чому половині респондентів цього року не обійтися без звернення до своїх заощаджень.",
-     "На майбутнє чехи дивляться стримано. Третина опитаних вважає, що 2027 рік буде кращим, а 37% не можуть точно оцінити ситуацію. Однак 39% сподіваються на покращення своєї фінансової ситуації.",
-     "Офіційна інфляція останніми місяцями залишається низькою - у листопаді вона становила 2,4%, але люди добре пам'ятають різке зростання цін у 2022 і 2023 роках. Наприклад, оренда житла за рік зросла на 6,4%. \"Відчутна інфляція\" залишається значно вищою за офіційні показники, і більшість людей очікує подальшого зростання цін у 2027 році.",
-     "На ринку праці 52% чехів не бояться втратити роботу, а 23% висловлюють побоювання. Лукаш Рашка підкреслив, що \"чеський ринок праці залишається в добрій формі\", але новини про масові звільнення в деяких компаніях викликають занепокоєння у частини населення.",
-     "Понад 40% опитаних очікують підвищення зарплат, 34% сподіваються заощадити більше наступного року, а 39% планують збільшити інвестиції. Найбільший оптимізм - серед молоді 18-26 років.",
-     "Водночас фінансова подушка у багатьох домогосподарств дуже тонка. Майже 20% чехів не мають жодних заощаджень, а ще 16% можуть прожити на них щонайбільше місяць. Понад третина респондентів не протрималися б без доходу більше місяця. Водночас 42% опитаних упевнені, що зможуть прожити на заощадження пів року й більше."
-    ],
-    "faq": [
-     {
-      "q": "Який відсоток чехів збільшив свої заощадження у 2026 році?",
-      "a": "42% чехів повідомили про збільшення своїх заощаджень."
-     },
-     {
-      "q": "Скільки людей боїться втратити роботу наступного року?",
-      "a": "23% чехів висловлюють побоювання щодо втрати роботи."
-     },
-     {
-      "q": "Якою була офіційна інфляція в Чехії в листопаді 2026 року?",
-      "a": "Офіційна інфляція в листопаді становила 2,4%."
-     },
-     {
-      "q": "Як довго більшість чехів можуть прожити на свої заощадження?",
-      "a": "42% опитаних можуть прожити на свої заощадження пів року й більше."
-     }
-    ],
-    "impact": "",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "42% чехів збільшили свої заощадження, але половині респондентів цього року довелося звертатися до накопичень.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Офіційна інфляція в листопаді становила 2,4%, але відчутна інфляція залишається значно вищою.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "52% чехів не бояться втратити роботу, а 23% висловлюють побоювання.",
-       "target": {
-        "block": 5,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Майже 20% чехів не мають жодних заощаджень, а ще 16% можуть прожити на них максимум місяць.",
-       "target": {
-        "block": 7,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [
-      {
-       "term": "Відчутна інфляція",
-       "definition": "Сприйняття зростання цін людьми, яке може бути значно вищим за офіційні показники інфляції.",
-       "target": {
-        "block": 4,
-        "paragraph": 1
-       }
-      }
-     ],
-     "checklist": {
-      "title": "Що врахувати в особистих фінансах",
-      "items": [
-       {
-        "text": "Перевірте, чи вистачить ваших заощаджень на місяць без доходу: у 16% чехів запас не більше місяця.",
-        "target": {
-         "block": 7,
-         "paragraph": 1
-        }
-       },
-       {
-        "text": "Враховуйте, що оренда житла за рік зросла на 6,4%, навіть за низької офіційної інфляції.",
-        "target": {
-         "block": 4,
-         "paragraph": 1
-        }
-       },
-       {
-        "text": "Не орієнтуйтеся лише на офіційну інфляцію: відчутна інфляція залишається значно вищою.",
-        "target": {
-         "block": 4,
-         "paragraph": 1
-        }
-       },
-       {
-        "text": "Якщо плануєте інвестувати, врахуйте, що 39% опитаних збираються збільшити інвестиції наступного року.",
-        "target": {
-         "block": 6,
-         "paragraph": 1
-        }
-       },
-       {
-        "text": "Оцінюйте ризик втрати роботи: 23% чехів висловлюють такі побоювання, хоча ринок праці в хорошій формі.",
-        "target": {
-         "block": 5,
-         "paragraph": 1
-        }
-       }
-      ]
-     },
-     "body_sha256": "baae2622f2d89d6c2330cb94de6b5e400cf819f9ad00c975d0c60af7a8e003d1"
-    },
-    "context": {
-     "v": 1,
-     "before": "",
-     "assessment": "",
-     "refs": [],
-     "links": [
-      {
-       "slug": "pochti-70-cheshskikh-kompanii-podnimut-zarplaty-v-sleduiushchem-godu",
-       "title": "Майже 70% чеських компаній підвищать зарплати наступного року",
-       "desc": "Понад дві третини чеських компаній планують підвищити зарплати наступного року. Скільки додадуть співробітникам і кого торкнуться зміни?",
-       "date": "25 листопада 2026, 12:50",
-       "img": "https://img.24n.cz/p/2026/11/pochti-70-cheshskikh-kompanii-podnimut-zarplaty-v-sleduiushc-6239eb3a081fd894.webp",
-       "block": 5,
-       "phrase": "очікують підвищення зарплат"
-      }
-     ],
-     "also": [
-      {
-       "slug": "chekhi-nazvali-minimum-dlia-pensii-v-25-tysiach-kron",
-       "title": "Чехи назвали мінімум для пенсії у 25 тисяч крон",
-       "desc": "Опитування Amundi і Kantar: чехи вважають, що на пенсії потрібно мінімум 25 тисяч крон на місяць. Середня пенсія у 2026 році - близько 21,8 тисячі.",
-       "date": "8 грудня 2026, 00:21",
-       "img": "https://img.24n.cz/p/2026/12/chekhi-nazvali-minimum-dlia-pensii-v-25-tysiach-kron-d91c8bec6868d027.webp"
-      },
-      {
-       "slug": "dollarovye-millionery-chekhii-nazvali-sposoby-zashchity-kapitala",
-       "title": "Доларові мільйонери Чехії назвали способи захисту капіталу",
-       "desc": "J&T Banka Wealth Report 2026: 476 доларових мільйонерів із Чехії та Словаччини розповіли, куди інвестують капітал, чому вірять у private equity та золото…",
-       "date": "3 грудня 2026, 07:06",
-       "img": "https://img.24n.cz/p/2026/12/dollarovye-millionery-chekhii-nazvali-sposoby-zashchity-kapi-f3f2a1bd3bb2917b.webp"
-      }
-     ]
-    }
-   },
-   "rank": 38.5,
-   "image_url": "https://img.24n.cz/p/2026/12/pochti-polovina-chekhov-v-2026-godu-tratila-sberezheniia-iz-adc5503c604c1d81.webp",
-   "image_w": 1200,
-   "image_h": 675
   }
  ],
  "stories": [
