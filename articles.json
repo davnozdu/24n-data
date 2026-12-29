@@ -1,8 +1,191 @@
 {
- "updated_at": "2026-12-29T13:52:56+00:00",
+ "updated_at": "2026-12-29T14:17:14+00:00",
  "count": 300,
  "generated_by": "autopost",
  "articles": [
+  {
+   "id": "n11203",
+   "ai_assisted": true,
+   "slug": "praga-provedet-aktsiiu-s-besplatnym-vkhodom-v-muzei-1-ianvaria",
+   "source": "prazsky.denik.cz",
+   "original_url": "https://prazsky.denik.cz/zpravy-region/devet-prazskych-mist-nabidne-na-novy-rok-vstup-zdarma-nebo-za-par-korun/?utm_source=rss&utm_medium=feed-vse&utm_campaign=prazsky.denik.cz&utm_content=zpravy-region",
+   "top": false,
+   "tags": [
+    "praha",
+    "dosug"
+   ],
+   "published_at": "2026-12-29T15:17:12.801482+01:00",
+   "time": {
+    "ru": "только что",
+    "uk": "щойно"
+   },
+   "date": {
+    "ru": "29 декабря 2026, 15:17",
+    "uk": "29 грудня 2026, 15:17"
+   },
+   "ru": {
+    "title": "Прага проведет акцию с бесплатным входом в музеи 1 января",
+    "lede": "1 января 2027 года в Праге состоится акция \"Новогодний подарок для пражан\", предлагающая бесплатный или льготный вход в различные культурные учреждения города.",
+    "meta_description": "В Праге 1 января 2027 года пройдет акция с бесплатным и льготным входом в зоопарк, музеи и другие культурные учреждения.",
+    "paras": [
+     "<p>1 января 2027 года в Праге пройдет акция <strong>\"Новогодний подарок для пражан\"</strong>, которая предлагает жителям города и туристам возможность посетить культурные учреждения с бесплатным или льготным входом. Мэрия Праги устраивает эту акцию, чтобы горожане и туристы могли сходить в музеи без лишних трат.</p>",
+     "<p>В зоопарке Праги в этот день вход будет стоить <strong>100 крон</strong>, а его двери откроются с <strong>9:00 до 16:00</strong>. Ботанический сад в Трое предложит <strong>50% скидку</strong> на вход при покупке билета на кассе, его часы работы также составят с <strong>9:00 до 16:00</strong>.</p>",
+     "<p>Музей Праги будет открыт с <strong>10:00 до 18:00</strong>, и вход в главную здание на Флоренци, в Дом У Златого прстена и в замковый комплекс <strong>Ctěnice</strong> будет бесплатным. Музей <strong>MHD</strong> в Стрешовицах также откроет свои двери с <strong>11:00 до 17:00</strong>, вход составит <strong>100 крон</strong>.</p>",
+     "<p>На <strong>Староместской ратуше</strong> вход для пражан будет стоить <strong>65 крон</strong>, дети до 5 лет смогут пройти бесплатно. Часы работы ратуши - с <strong>11:00 до 20:00</strong>. организация Planetum предложит детский вход для всех посетителей, открытие с <strong>13:00 до 20:30</strong>.</p>",
+     "<p>На выставку <strong>\"Взлеты и падения Вышерада\"</strong> будет действовать акция <strong>1+1</strong>, а <strong>HW Lab</strong> будет открыт бесплатно с <strong>12:00 до 20:00</strong>, при этом необходима предварительная регистрация.</p>",
+     "<blockquote>Город Прага: «Эта акция предоставляет возможность жителям и туристам насладиться культурными достопримечательностями без значительных затрат.»</blockquote>",
+     "<h3>Что нужно знать о мероприятии</h3>",
+     "<ul><li>Акция пройдет 1 января 2027 года.</li><li>Билет в зоопарк будет стоить 100 крон.</li><li>В Музей Праги и на некоторые выставки пустят бесплатно.</li><li>В HW Lab нужно регистрироваться заранее.</li></ul>"
+    ],
+    "faq": [
+     {
+      "q": "Где можно получить бесплатный вход в Праге?",
+      "a": "В Музее Праги и на некоторых выставках."
+     }
+    ],
+    "impact": "1 января 2027 года жители Праги смогут посетить культурные учреждения с бесплатным или льготным входом. Это отличная возможность провести день без значительных затрат.",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "1 января 2027 года в Праге пройдет акция \"Новогодний подарок для пражан\", предлагающая бесплатный или льготный вход в культурные учреждения.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "В пражском зоопарке 1 января билет будет стоить 100 крон, а ботанический сад в Трое предложит 50% скидку на вход при покупке билета на кассе.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Вход в главное здание Музея Праги на Флоренци, в Дом У Златого прстена и в замковый комплекс Ctěnice будет бесплатным.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "На выставку \"Взлеты и падения Вышерада\" будет действовать акция 1+1, а в HW Lab потребуется предварительная регистрация.",
+       "target": {
+        "block": 5,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [],
+     "checklist": null,
+     "body_sha256": "85a8da2b90373a54c8a72ae80d6f3a36c021989e5c947e75158ea9b94862f81e"
+    }
+   },
+   "uk": {
+    "title": "Прага проведе акцію з безкоштовним входом до музеїв 1 січня",
+    "lede": "1 січня 2027 року у Празі відбудеться акція «Новогодний подарок для пражан», яка пропонує безкоштовний або пільговий вхід до різних культурних установ міста.",
+    "meta_description": "У Празі 1 січня 2027 року пройде акція з безкоштовним та пільговим входом до зоопарку, музеїв та інших культурних установ.",
+    "paras": [
+     "<p>1 січня 2027 року у Празі пройде акція <strong>«Новогодний подарок для пражан»</strong>, яка пропонує мешканцям міста та туристам можливість відвідати культурні установи з безкоштовним або пільговим входом. Магістрат Праги влаштовує цю акцію, щоб городяни та туристи могли сходити до музеїв без зайвих витрат.</p>",
+     "<p>У зоопарку Праги цього дня вхід коштуватиме <strong>100 крон</strong>, а його двері відкриються з <strong>9:00 до 16:00</strong>. Ботанічний сад у Трої запропонує <strong>50% знижку</strong> на вхід при купівлі квитка на касі, його години роботи також становитимуть з <strong>9:00 до 16:00</strong>.</p>",
+     "<p>Музей Праги буде відкритий з <strong>10:00 до 18:00</strong>, і вхід до головної будівлі на Флоренці, до Будинку У Златого прстена та до замкового комплексу <strong>Ctěnice</strong> буде безкоштовним. Музей <strong>MHD</strong> у Стрешовицях також відкриє свої двері з <strong>11:00 до 17:00</strong>, вхід становитиме <strong>100 крон</strong>.</p>",
+     "<p>На <strong>Староместской ратуше</strong> вхід для пражан коштуватиме <strong>65 крон</strong>, діти до 5 років зможуть пройти безкоштовно. Години роботи ратуші - з <strong>11:00 до 20:00</strong>. Організація Planetum запропонує дитячий вхід для всіх відвідувачів, відкриття з <strong>13:00 до 20:30</strong>.</p>",
+     "<p>На виставку <strong>«Взлеты и падения Вышерада»</strong> діятиме акція <strong>1+1</strong>, а <strong>HW Lab</strong> буде відкритий безкоштовно з <strong>12:00 до 20:00</strong>, при цьому необхідна попередня реєстрація.</p>",
+     "<blockquote>Місто Прага: «Ця акція надає можливість мешканцям та туристам насолодитися культурними пам'ятками без значних витрат.»</blockquote>",
+     "<h3>Що потрібно знати про захід</h3>",
+     "<ul><li>Акція пройде 1 січня 2027 року.</li><li>Квиток до зоопарку коштуватиме 100 крон.</li><li>До Музею Праги та на деякі виставки пустять безкоштовно.</li><li>У HW Lab потрібно реєструватися заздалегідь.</li></ul>"
+    ],
+    "faq": [
+     {
+      "q": "Де можна отримати безкоштовний вхід у Празі?",
+      "a": "У Музеї Праги та на деяких виставках."
+     }
+    ],
+    "impact": "1 січня 2027 року мешканці Праги зможуть відвідати культурні установи з безкоштовним або пільговим входом. Це чудова нагода провести день без значних витрат.",
+    "reading": {
+     "schema_version": 2,
+     "key_points": [
+      {
+       "text": "1 січня 2027 року в Празі пройде акція \"Новогодний подарок для пражан\", що пропонує безкоштовний або пільговий вхід до культурних установ.",
+       "target": {
+        "block": 1,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "У празькому зоопарку 1 січня квиток коштуватиме 100 крон, а ботанічний сад у Трое запропонує 50% знижку на вхід при купівлі квитка на касі.",
+       "target": {
+        "block": 2,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "Вхід до головного будівлі Музею Праги на Флоренци, в Дім У Златого прстена та в замковий комплекс Ctěnice буде безкоштовним.",
+       "target": {
+        "block": 3,
+        "paragraph": 1
+       }
+      },
+      {
+       "text": "На виставку \"Взлеты и падения Вышерада\" діятиме акція 1+1, а в HW Lab знадобиться попередня реєстрація.",
+       "target": {
+        "block": 5,
+        "paragraph": 1
+       }
+      }
+     ],
+     "glossary": [],
+     "checklist": null,
+     "body_sha256": "c13a0fd66eee87f696196724371732145291cb18126522b654f85fe7580ae429"
+    }
+   },
+   "rank": 119.0,
+   "sources": [
+    {
+     "domain": "nespechej.cz",
+     "official": false,
+     "url": "https://www.nespechej.cz/clanky/za-bezny-vstup-date-stovky-na-novy-rok-ale-tato-atraktivni-mista-v-praze-otevrou-zdarma-nebo-za-symbolickou-castku-20261228-11722.html",
+     "title": "Za běžný vstup dáte stovky. Na Nový rok ale tato atraktivní místa v Praze otevřou zdarma nebo za symbolickou částku | NESPECHEJ.cz"
+    },
+    {
+     "domain": "novinykraje.cz",
+     "official": false,
+     "url": "https://www.novinykraje.cz/praha/2026/12/29/novorocni-darek-pro-prazany-do-zoo-za-stokorunu-do-muzea-zdarma/",
+     "title": "Novoroční dárek pro Pražany: do zoo za stokorunu, do muzea zdarma"
+    }
+   ],
+   "show_sources": true,
+   "corroboration": 2,
+   "image_url": "https://img.24n.cz/p/2026/12/praga-provedet-aktsiiu-s-besplatnym-vkhodom-v-muzei-1-ianvar-7101478d8a025be9.webp",
+   "images": [
+    "https://img.24n.cz/p/2026/12/praga-provedet-aktsiiu-s-besplatnym-vkhodom-v-muzei-1-ianvar-37691753a2bcc676.jpeg",
+    "https://img.24n.cz/p/2026/12/praga-provedet-aktsiiu-s-besplatnym-vkhodom-v-muzei-1-ianvar-af07a8e5ce1c8a06.jpeg"
+   ],
+   "photo_spots": [
+    {
+     "url": "https://img.24n.cz/p/2026/12/praga-provedet-aktsiiu-s-besplatnym-vkhodom-v-muzei-1-ianvar-37691753a2bcc676.jpeg",
+     "after": 2,
+     "caption": "Петршинская башня в Праге"
+    },
+    {
+     "url": "https://img.24n.cz/p/2026/12/praga-provedet-aktsiiu-s-besplatnym-vkhodom-v-muzei-1-ianvar-af07a8e5ce1c8a06.jpeg",
+     "after": 4,
+     "caption": "Здание обсерватории в Праге зимой под снегом"
+    }
+   ],
+   "image_w": 1366,
+   "image_h": 768,
+   "images_wh": [
+    [
+     600,
+     800
+    ],
+    [
+     800,
+     450
+    ]
+   ]
+  },
   {
    "id": "n11202",
    "ai_assisted": true,
@@ -16,8 +199,8 @@
    ],
    "published_at": "2026-12-29T14:52:54.784511+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "24 минуты назад",
+    "uk": "24 хвилини тому"
    },
    "date": {
     "ru": "29 декабря 2026, 14:52",
@@ -287,8 +470,8 @@
    ],
    "published_at": "2026-12-29T14:52:54.784511+01:00",
    "time": {
-    "ru": "только что",
-    "uk": "щойно"
+    "ru": "24 минуты назад",
+    "uk": "24 хвилини тому"
    },
    "date": {
     "ru": "29 декабря 2026, 14:52",
@@ -430,8 +613,8 @@
    ],
    "published_at": "2026-12-29T14:25:54.462921+01:00",
    "time": {
-    "ru": "27 минут назад",
-    "uk": "27 хвилин тому"
+    "ru": "51 минуту назад",
+    "uk": "51 хвилину тому"
    },
    "date": {
     "ru": "29 декабря 2026, 14:25",
@@ -576,8 +759,8 @@
    ],
    "published_at": "2026-12-29T14:25:54.462921+01:00",
    "time": {
-    "ru": "27 минут назад",
-    "uk": "27 хвилин тому"
+    "ru": "51 минуту назад",
+    "uk": "51 хвилину тому"
    },
    "date": {
     "ru": "29 декабря 2026, 14:25",
@@ -719,8 +902,8 @@
    ],
    "published_at": "2026-12-29T14:25:54.462921+01:00",
    "time": {
-    "ru": "27 минут назад",
-    "uk": "27 хвилин тому"
+    "ru": "51 минуту назад",
+    "uk": "51 хвилину тому"
    },
    "date": {
     "ru": "29 декабря 2026, 14:25",
@@ -1372,8 +1555,8 @@
    ],
    "published_at": "2026-12-29T13:07:35.387999+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "29 декабря 2026, 13:07",
@@ -1497,8 +1680,8 @@
    ],
    "published_at": "2026-12-29T13:07:35.387999+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "29 декабря 2026, 13:07",
@@ -1738,8 +1921,8 @@
    ],
    "published_at": "2026-12-29T13:07:35.387999+01:00",
    "time": {
-    "ru": "1 час назад",
-    "uk": "1 годину тому"
+    "ru": "2 часа назад",
+    "uk": "2 години тому"
    },
    "date": {
     "ru": "29 декабря 2026, 13:07",
@@ -2316,8 +2499,8 @@
    ],
    "published_at": "2026-12-29T12:02:29.990499+01:00",
    "time": {
-    "ru": "2 часа назад",
-    "uk": "2 години тому"
+    "ru": "3 часа назад",
+    "uk": "3 години тому"
    },
    "date": {
     "ru": "29 декабря 2026, 12:02",
@@ -2629,8 +2812,8 @@
    ],
    "published_at": "2026-12-29T12:02:29.990499+01:00",
    "time": {
-    "ru": "2 часа назад",
-    "uk": "2 години тому"
+    "ru": "3 часа назад",
+    "uk": "3 години тому"
    },
    "date": {
     "ru": "29 декабря 2026, 12:02",
@@ -3184,7 +3367,7 @@
      ]
     }
    },
-   "rank": 112.0,
+   "rank": 111.603,
    "thread": {
     "slug": "kiberataki-na-cheshskie-finansovye-kompanii",
     "title": {
@@ -3526,7 +3709,7 @@
      ]
     }
    },
-   "rank": 56.664
+   "rank": 56.331
   },
   {
    "id": "n11186",
@@ -3540,8 +3723,8 @@
    ],
    "published_at": "2026-12-29T11:01:08.226463+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "29 декабря 2026, 11:01",
@@ -3603,7 +3786,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 83.94
+   "rank": 83.443
   },
   {
    "id": "n11185",
@@ -3619,8 +3802,8 @@
    ],
    "published_at": "2026-12-29T10:59:18.330248+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "29 декабря 2026, 10:59",
@@ -3830,7 +4013,7 @@
      ]
     }
    },
-   "rank": 71.071
+   "rank": 70.649
   },
   {
    "id": "n11184",
@@ -3845,8 +4028,8 @@
    ],
    "published_at": "2026-12-29T10:59:18.330248+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "29 декабря 2026, 10:59",
@@ -4030,7 +4213,7 @@
      ]
     }
    },
-   "rank": 76.006,
+   "rank": 75.556,
    "image_url": "https://img.24n.cz/p/2026/12/shluknov-vykupil-mikroraion-slunechnitse-za-285-mln-kron-fb48957921b70d4d.webp",
    "image_w": 620,
    "image_h": 349
@@ -4049,8 +4232,8 @@
    ],
    "published_at": "2026-12-29T10:59:18.330248+01:00",
    "time": {
-    "ru": "3 часа назад",
-    "uk": "3 години тому"
+    "ru": "4 часа назад",
+    "uk": "4 години тому"
    },
    "date": {
     "ru": "29 декабря 2026, 10:59",
@@ -4214,7 +4397,7 @@
      ]
     }
    },
-   "rank": 103.645,
+   "rank": 103.03,
    "sources": [
     {
      "domain": "ai.hn.cz",
@@ -4414,7 +4597,7 @@
      "body_sha256": "04e04827160273f131c184641598999f431673fd3b23c7565a4b6f498352932c"
     }
    },
-   "rank": 65.648
+   "rank": 65.256
   },
   {
    "id": "n11181",
@@ -4636,7 +4819,7 @@
      ]
     }
    },
-   "rank": 92.103,
+   "rank": 91.553,
    "sources": [
     {
      "domain": "ceskatelevize.cz",
@@ -4948,7 +5131,7 @@
      "body_sha256": "acccc91780b973e03b8bee61a2958984735d8c02117bbfa116348c96a0ef301c"
     }
    },
-   "rank": 71.527,
+   "rank": 71.1,
    "image_url": "https://img.24n.cz/p/2026/12/platforma-investona-za-god-privlekla-6-5-mlrd-kron-97f5d35596c0be1d.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -5142,7 +5325,7 @@
      "also": []
     }
    },
-   "rank": 73.487,
+   "rank": 73.048,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -5181,8 +5364,8 @@
    ],
    "published_at": "2026-12-29T09:54:27.737893+01:00",
    "time": {
-    "ru": "4 часа назад",
-    "uk": "4 години тому"
+    "ru": "5 часов назад",
+    "uk": "5 годин тому"
    },
    "date": {
     "ru": "29 декабря 2026, 09:54",
@@ -5424,7 +5607,7 @@
      ]
     }
    },
-   "rank": 124.349,
+   "rank": 123.601,
    "story": [
     {
      "slug": "sud-v-gradetse-kralove-prigovoril-retsidivista-k-pozhiznennomu-sroku",
@@ -5670,7 +5853,7 @@
      ]
     }
    },
-   "rank": 96.359
+   "rank": 95.774
   },
   {
    "id": "n11176",
@@ -5685,8 +5868,8 @@
    ],
    "published_at": "2026-12-29T08:14:14.303446+01:00",
    "time": {
-    "ru": "6 часов назад",
-    "uk": "6 годин тому"
+    "ru": "7 часов назад",
+    "uk": "7 годин тому"
    },
    "date": {
     "ru": "29 декабря 2026, 08:14",
@@ -5868,7 +6051,7 @@
      ]
     }
    },
-   "rank": 47.368,
+   "rank": 47.075,
    "image_url": "https://img.24n.cz/p/2026/12/proekt-jeziskova-vnoucata-podaril-bandzho-byvshemu-turistu-i-9b7e9769c92d67a8.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/proekt-jeziskova-vnoucata-podaril-bandzho-byvshemu-turistu-i-fde2907c915411e7.webp"
@@ -6124,7 +6307,7 @@
      "also": []
     }
    },
-   "rank": 83.683,
+   "rank": 83.162,
    "story": [
     {
      "slug": "oracle-zaniala-20-mlrd-na-gonku-ii-pribyl-est-tolko-u-microsoft",
@@ -6165,8 +6348,8 @@
    ],
    "published_at": "2026-12-29T07:13:27.270365+01:00",
    "time": {
-    "ru": "7 часов назад",
-    "uk": "7 годин тому"
+    "ru": "8 часов назад",
+    "uk": "8 годин тому"
    },
    "date": {
     "ru": "29 декабря 2026, 07:13",
@@ -6463,7 +6646,7 @@
      ]
     }
    },
-   "rank": 46.636,
+   "rank": 46.343,
    "thread": {
     "slug": "gololeditsa-i-ledianoi-dozhd-v-chekhii",
     "title": {
@@ -6573,8 +6756,8 @@
    ],
    "published_at": "2026-12-29T07:13:27.270365+01:00",
    "time": {
-    "ru": "7 часов назад",
-    "uk": "7 годин тому"
+    "ru": "8 часов назад",
+    "uk": "8 годин тому"
    },
    "date": {
     "ru": "29 декабря 2026, 07:13",
@@ -6818,7 +7001,7 @@
      "also": []
     }
    },
-   "rank": 97.936,
+   "rank": 97.321,
    "thread": {
     "slug": "delo-psikhoterapevta-iarkovskogo-v-prage",
     "title": {
@@ -7248,7 +7431,7 @@
      "also": []
     }
    },
-   "rank": 87.93,
+   "rank": 87.375,
    "thread": {
     "slug": "rozhdaemost-v-chekhii-na-istoricheskom-minimume",
     "title": {
@@ -7416,7 +7599,7 @@
      ]
     }
    },
-   "rank": 69.419,
+   "rank": 68.98,
    "sources": [
     {
      "domain": "ct24.ceskatelevize.cz",
@@ -7848,7 +8031,7 @@
      ]
     }
    },
-   "rank": 72.195,
+   "rank": 71.739,
    "thread": {
     "slug": "khedlainery-colours-of-ostrava-2026",
     "title": {
@@ -7914,8 +8097,8 @@
    ],
    "published_at": "2026-12-29T06:13:36.856330+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "29 декабря 2026, 06:13",
@@ -8193,7 +8376,7 @@
      ]
     }
    },
-   "rank": 81.73,
+   "rank": 81.209,
    "story": [
     {
      "slug": "prazhskii-sud-otmenil-opravdatelnyi-prigovor-eks-deputatu-dominiku-fer",
@@ -8240,8 +8423,8 @@
    ],
    "published_at": "2026-12-29T06:13:36.856330+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "29 декабря 2026, 06:13",
@@ -8543,8 +8726,8 @@
    ],
    "published_at": "2026-12-29T06:13:36.856330+01:00",
    "time": {
-    "ru": "8 часов назад",
-    "uk": "8 годин тому"
+    "ru": "9 часов назад",
+    "uk": "9 годин тому"
    },
    "date": {
     "ru": "29 декабря 2026, 06:13",
@@ -8850,7 +9033,7 @@
      ]
     }
    },
-   "rank": 93.668
+   "rank": 93.071
   },
   {
    "id": "n11166",
@@ -9134,7 +9317,7 @@
      "also": []
     }
    },
-   "rank": 75.543,
+   "rank": 75.057,
    "image_url": "https://img.24n.cz/p/2026/12/magaziny-v-chekhii-nachali-rasprodazhi-so-skidkami-do-50-32b60305ebc6e4e6.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/magaziny-v-chekhii-nachali-rasprodazhi-so-skidkami-do-50-3a7373f9383bb371.webp"
@@ -9395,7 +9578,7 @@
      ]
     }
    },
-   "rank": 80.094,
+   "rank": 79.579,
    "sources": [
     {
      "domain": "idnes.cz",
@@ -9484,8 +9667,8 @@
    ],
    "published_at": "2026-12-29T05:05:38.239550+01:00",
    "time": {
-    "ru": "9 часов назад",
-    "uk": "9 годин тому"
+    "ru": "10 часов назад",
+    "uk": "10 годин тому"
    },
    "date": {
     "ru": "29 декабря 2026, 05:05",
@@ -9675,7 +9858,7 @@
      ]
     }
    },
-   "rank": 76.666
+   "rank": 76.168
   },
   {
    "id": "n11163",
@@ -9690,8 +9873,8 @@
    ],
    "published_at": "2026-12-29T04:07:02.609241+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "29 декабря 2026, 04:07",
@@ -9987,7 +10170,7 @@
      ]
     }
    },
-   "rank": 100.326,
+   "rank": 99.665,
    "sources": [
     {
      "domain": "denik.cz",
@@ -10027,8 +10210,8 @@
    ],
    "published_at": "2026-12-29T04:07:02.609241+01:00",
    "time": {
-    "ru": "10 часов назад",
-    "uk": "10 годин тому"
+    "ru": "11 часов назад",
+    "uk": "11 годин тому"
    },
    "date": {
     "ru": "29 декабря 2026, 04:07",
@@ -10312,7 +10495,7 @@
      ]
     }
    },
-   "rank": 62.149,
+   "rank": 61.739,
    "thread": {
     "slug": "stroitelstvo-uchastka-trassy-d35",
     "title": {
@@ -10778,7 +10961,7 @@
      ]
     }
    },
-   "rank": 72.102,
+   "rank": 71.622,
    "sources": [
     {
      "domain": "koop.cz",
@@ -11036,7 +11219,7 @@
      ]
     }
    },
-   "rank": 89.764,
+   "rank": 89.15,
    "thread": {
     "slug": "iablonets-v-lige-konferentsii-i-perekhod-tekiiashki",
     "title": {
@@ -11434,7 +11617,7 @@
      ]
     }
    },
-   "rank": 81.331,
+   "rank": 80.764,
    "thread": {
     "slug": "kiberataki-na-cheshskie-finansovye-kompanii",
     "title": {
@@ -11760,7 +11943,7 @@
      ]
     }
    },
-   "rank": 62.885,
+   "rank": 62.446,
    "thread": {
     "slug": "pamiat-o-strelbe-na-filosofskom-fakultete",
     "title": {
@@ -11806,8 +11989,8 @@
    ],
    "published_at": "2026-12-29T00:10:44.939774+01:00",
    "time": {
-    "ru": "14 часов назад",
-    "uk": "14 годин тому"
+    "ru": "15 часов назад",
+    "uk": "15 годин тому"
    },
    "date": {
     "ru": "29 декабря 2026, 00:10",
@@ -12013,7 +12196,7 @@
      ]
     }
    },
-   "rank": 51.519,
+   "rank": 51.157,
    "thread": {
     "slug": "chipy-dlia-oplaty-v-nogtiakh",
     "title": {
@@ -12097,8 +12280,8 @@
    ],
    "published_at": "2026-12-29T00:10:44.939774+01:00",
    "time": {
-    "ru": "14 часов назад",
-    "uk": "14 годин тому"
+    "ru": "15 часов назад",
+    "uk": "15 годин тому"
    },
    "date": {
     "ru": "29 декабря 2026, 00:10",
@@ -12322,7 +12505,7 @@
      "body_sha256": "5a507fb39f300fd87be8fb3fd772ec77b498ac79d78ce2258b6ede3f7ca8c741"
     }
    },
-   "rank": 54.012,
+   "rank": 53.632,
    "video": {
     "kind": "iframe",
     "url": "https://www.youtube-nocookie.com/embed/kZRE7HIO3vk"
@@ -12534,7 +12717,7 @@
      ]
     }
    },
-   "rank": 58.981,
+   "rank": 58.554,
    "image_url": "https://img.24n.cz/p/2026/12/politsiia-v-letnianakh-proveriaet-versiiu-naezda-na-peshekho-68181cfcfdc068b6.webp",
    "image_w": 1200,
    "image_h": 800
@@ -12677,7 +12860,7 @@
      "body_sha256": "4b0639e4803a67c087b2cbf9bb9032110e6132ca6223f6a36e4b3f2c5966803a"
     }
    },
-   "rank": 98.57,
+   "rank": 97.857,
    "sources": [
     {
      "domain": "blesk.cz",
@@ -12763,8 +12946,8 @@
    ],
    "published_at": "2026-12-28T22:01:01.957668+01:00",
    "time": {
-    "ru": "16 часов назад",
-    "uk": "16 годин тому"
+    "ru": "17 часов назад",
+    "uk": "17 годин тому"
    },
    "date": {
     "ru": "28 декабря 2026, 22:01",
@@ -13076,7 +13259,7 @@
      "also": []
     }
    },
-   "rank": 61.579,
+   "rank": 61.129,
    "story": [
     {
      "slug": "iurist-dtest-napomnil-o-14-dniakh-na-vozvrat-internet-pokupok",
@@ -13495,7 +13678,7 @@
      ]
     }
    },
-   "rank": 76.857,
+   "rank": 76.29,
    "thread": {
     "slug": "krizis-vokrug-otmeny-media-sborov-v-chekhii",
     "title": {
@@ -13604,8 +13787,8 @@
    ],
    "published_at": "2026-12-28T21:00:24.144043+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "28 декабря 2026, 21:00",
@@ -13653,7 +13836,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 65.951
+   "rank": 65.46
   },
   {
    "id": "n11150",
@@ -13668,8 +13851,8 @@
    ],
    "published_at": "2026-12-28T21:00:08.582725+01:00",
    "time": {
-    "ru": "17 часов назад",
-    "uk": "17 годин тому"
+    "ru": "18 часов назад",
+    "uk": "18 годин тому"
    },
    "date": {
     "ru": "28 декабря 2026, 21:00",
@@ -14001,7 +14184,7 @@
      ]
     }
    },
-   "rank": 29.833,
+   "rank": 29.61,
    "thread": {
     "slug": "rozhdestvenskie-supy-i-vifleemskii-svet-v-prage",
     "title": {
@@ -14077,8 +14260,8 @@
    ],
    "published_at": "2026-12-28T19:57:03.550249+01:00",
    "time": {
-    "ru": "18 часов назад",
-    "uk": "18 годин тому"
+    "ru": "19 часов назад",
+    "uk": "19 годин тому"
    },
    "date": {
     "ru": "28 декабря 2026, 19:57",
@@ -14230,7 +14413,7 @@
      "also": []
     }
    },
-   "rank": 96.235,
+   "rank": 95.504,
    "story": [
     {
      "slug": "chekhiia-poka-ne-vyvozit-semerykh-grazhdan-s-kuby-posle-udara-ssha",
@@ -14282,8 +14465,8 @@
    ],
    "published_at": "2026-12-28T19:57:03.550249+01:00",
    "time": {
-    "ru": "18 часов назад",
-    "uk": "18 годин тому"
+    "ru": "19 часов назад",
+    "uk": "19 годин тому"
    },
    "date": {
     "ru": "28 декабря 2026, 19:57",
@@ -14551,7 +14734,7 @@
      ]
     }
    },
-   "rank": 78.528,
+   "rank": 77.931,
    "sources": [
     {
      "domain": "ct24.ceskatelevize.cz",
@@ -14738,7 +14921,7 @@
      "body_sha256": "0547de65883996004df6b832e19c7e331b3f4f5644209eb70c12835b0b4d819d"
     }
    },
-   "rank": 95.176,
+   "rank": 94.445,
    "sources": [
     {
      "domain": "plzensky.denik.cz",
@@ -14803,8 +14986,8 @@
    ],
    "published_at": "2026-12-28T18:55:21.756557+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "28 декабря 2026, 18:55",
@@ -14978,7 +15161,7 @@
      ]
     }
    },
-   "rank": 35.486,
+   "rank": 35.211,
    "story": [
     {
      "slug": "v-chekhii-prediavleno-obvinenie-po-delu-o-pozhare-v-restorane-u-kojota",
@@ -15009,8 +15192,8 @@
    ],
    "published_at": "2026-12-28T18:55:21.756557+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "28 декабря 2026, 18:55",
@@ -15362,7 +15545,7 @@
      ]
     }
    },
-   "rank": 75.503,
+   "rank": 74.918,
    "thread": {
     "slug": "kiberataki-na-cheshskie-finansovye-kompanii",
     "title": {
@@ -15457,8 +15640,8 @@
    ],
    "published_at": "2026-12-28T18:55:21.756557+01:00",
    "time": {
-    "ru": "19 часов назад",
-    "uk": "19 годин тому"
+    "ru": "20 часов назад",
+    "uk": "20 годин тому"
    },
    "date": {
     "ru": "28 декабря 2026, 18:55",
@@ -15806,7 +15989,7 @@
      ]
     }
    },
-   "rank": 77.013,
+   "rank": 76.416,
    "thread": {
     "slug": "salmonella-v-importnom-miase-ptitsy",
     "title": {
@@ -15924,7 +16107,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 61.457,
+   "rank": 60.977,
    "forecast": true
   },
   {
@@ -16113,7 +16296,7 @@
      ]
     }
    },
-   "rank": 67.175,
+   "rank": 66.649,
    "story": [
     {
      "slug": "praga-vydelit-piati-bolnitsam-11-mln-kron-na-neotlozhnuiu-pomoshch",
@@ -16295,7 +16478,7 @@
      "body_sha256": "37cfc97a81f8e016c8c0492ae429473fbaba9a22b4c4fd70ca577f10a4d38cda"
     }
    },
-   "rank": 55.381,
+   "rank": 54.943,
    "image_url": "https://img.24n.cz/p/2026/12/ambiente-otkroet-desiatyi-lokal-v-prazhskoi-pivnoi-u-sadu-c10dee67d2906c01.webp",
    "image_w": 1600,
    "image_h": 1000
@@ -16463,7 +16646,7 @@
      ]
     }
    },
-   "rank": 31.014,
+   "rank": 30.768,
    "image_url": "https://img.24n.cz/p/2026/12/dan-zharskii-uidet-s-posta-direktora-diiakonie-vo-vsetine-b6bbdeb3e7a4481a.webp",
    "image_w": 620,
    "image_h": 349
@@ -16482,8 +16665,8 @@
    ],
    "published_at": "2026-12-28T17:14:31.205296+01:00",
    "time": {
-    "ru": "21 час назад",
-    "uk": "21 годину тому"
+    "ru": "22 часа назад",
+    "uk": "22 години тому"
    },
    "date": {
     "ru": "28 декабря 2026, 17:14",
@@ -16795,7 +16978,7 @@
      ]
     }
    },
-   "rank": 63.576,
+   "rank": 63.067,
    "thread": {
     "slug": "subsidii-agrofert-i-proverka-evrokomissii",
     "title": {
@@ -16863,8 +17046,8 @@
    ],
    "published_at": "2026-12-28T17:14:31.205296+01:00",
    "time": {
-    "ru": "21 час назад",
-    "uk": "21 годину тому"
+    "ru": "22 часа назад",
+    "uk": "22 години тому"
    },
    "date": {
     "ru": "28 декабря 2026, 17:14",
@@ -17176,7 +17359,7 @@
      ]
     }
    },
-   "rank": 70.883,
+   "rank": 70.316,
    "sources": [
     {
      "domain": "znojemsky.denik.cz",
@@ -17766,7 +17949,7 @@
      ]
     }
    },
-   "rank": 76.663,
+   "rank": 76.043,
    "thread": {
     "slug": "izmeneniia-pensionnykh-pravil-v-chekhii",
     "title": {
@@ -18085,7 +18268,7 @@
      ]
     }
    },
-   "rank": 61.475,
+   "rank": 60.978,
    "sources": [
     {
      "domain": "prazsky.denik.cz",
@@ -18304,7 +18487,7 @@
      ]
     }
    },
-   "rank": 73.77,
+   "rank": 73.173,
    "sources": [
     {
      "domain": "havlickobrodsky.denik.cz",
@@ -18332,8 +18515,8 @@
    ],
    "published_at": "2026-12-28T16:07:44.467619+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "28 декабря 2026, 16:07",
@@ -18507,7 +18690,7 @@
      ]
     }
    },
-   "rank": 91.479,
+   "rank": 90.73,
    "sources": [
     {
      "domain": "denik.cz",
@@ -18547,8 +18730,8 @@
    ],
    "published_at": "2026-12-28T16:07:44.467619+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "28 декабря 2026, 16:07",
@@ -18828,7 +19011,7 @@
      ]
     }
    },
-   "rank": 53.243,
+   "rank": 52.808,
    "image_url": "https://img.24n.cz/p/2026/12/praga-razdast-2-tysiachi-portsii-rybnoi-pokhlebki-v-sochelni-6d4b9f4bc4deb7d5.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/praga-razdast-2-tysiachi-portsii-rybnoi-pokhlebki-v-sochelni-547718da90378938.webp"
@@ -18863,8 +19046,8 @@
    ],
    "published_at": "2026-12-28T16:07:44.467619+01:00",
    "time": {
-    "ru": "22 часа назад",
-    "uk": "22 години тому"
+    "ru": "23 часа назад",
+    "uk": "23 години тому"
    },
    "date": {
     "ru": "28 декабря 2026, 16:07",
@@ -19018,7 +19201,7 @@
      ]
     }
    },
-   "rank": 68.609,
+   "rank": 68.047,
    "sources": [
     {
      "domain": "irozhlas.cz",
@@ -19205,7 +19388,7 @@
      "body_sha256": "c08dcbe0bf23be0c0eb76234d4c17497ca0c75e427382469a5de334c7cd3b025"
     }
    },
-   "rank": 56.516,
+   "rank": 56.048,
    "sources": [
     {
      "domain": "novinky.cz",
@@ -19247,8 +19430,8 @@
    ],
    "published_at": "2026-12-28T15:02:29.007352+01:00",
    "time": {
-    "ru": "23 часа назад",
-    "uk": "23 години тому"
+    "ru": "1 день назад",
+    "uk": "1 день тому"
    },
    "date": {
     "ru": "28 декабря 2026, 15:02",
@@ -19698,7 +19881,7 @@
      ]
     }
    },
-   "rank": 87.371,
+   "rank": 86.64,
    "thread": {
     "slug": "kiberataki-na-elektronnye-servisy-chekhii",
     "title": {
@@ -19934,7 +20117,7 @@
      ]
     }
    },
-   "rank": 62.243,
+   "rank": 61.716,
    "sources": [
     {
      "domain": "slovacky.denik.cz",
@@ -20356,7 +20539,7 @@
      ]
     }
    },
-   "rank": 84.373,
+   "rank": 83.66,
    "thread": {
     "slug": "rasshirenie-zapreta-na-pirotekhniku-v-prage",
     "title": {
@@ -20857,7 +21040,7 @@
      ]
     }
    },
-   "rank": 87.831,
+   "rank": 87.088,
    "thread": {
     "slug": "vozvrat-eet-i-zapusk-eet-2-0",
     "title": {
@@ -21147,7 +21330,7 @@
      ]
     }
    },
-   "rank": 64.153,
+   "rank": 63.604,
    "sources": [
     {
      "domain": "denikn.cz",
@@ -21341,7 +21524,7 @@
      "also": []
     }
    },
-   "rank": 55.334,
+   "rank": 54.854,
    "sources": [
     {
      "domain": "regionplzen.cz",
@@ -21504,7 +21687,7 @@
      ]
     }
    },
-   "rank": 33.358,
+   "rank": 33.066,
    "image_url": "https://img.24n.cz/p/2026/12/studenty-uchilishcha-v-polichke-nachali-pererabatyvat-dich-a4b326783be41601.webp",
    "image_w": 620,
    "image_h": 349
@@ -21983,7 +22166,7 @@
      ]
     }
    },
-   "rank": 72.054,
+   "rank": 71.422,
    "thread": {
     "slug": "izmeneniia-pensionnykh-pravil-v-chekhii",
     "title": {
@@ -22270,7 +22453,7 @@
      "body_sha256": "99ecb498e1b302fe33770bafbc3531eeca7436b9ac6a42e2af3aa634316aad86"
     }
    },
-   "rank": 36.232,
+   "rank": 35.91,
    "sources": [
     {
      "domain": "cesky.radio.cz",
@@ -22555,7 +22738,7 @@
      ]
     }
    },
-   "rank": 75.758,
+   "rank": 75.085,
    "thread": {
     "slug": "kiberataki-na-cheshskie-finansovye-kompanii",
     "title": {
@@ -22901,7 +23084,7 @@
      "also": []
     }
    },
-   "rank": 47.561,
+   "rank": 47.134,
    "story": [
     {
      "slug": "martina-nacheradska-nazvala-pravila-zashchity-pitomtsev-ot-saliutov",
@@ -23206,7 +23389,7 @@
      ]
     }
    },
-   "rank": 63.849,
+   "rank": 63.276,
    "image_url": "https://img.24n.cz/p/2026/12/ombudsmen-nashel-narusheniia-v-piati-zhenskikh-tiurmakh-chek-b0396601948a4d0c.webp",
    "image_w": 1200,
    "image_h": 675
@@ -23526,7 +23709,7 @@
      ]
     }
    },
-   "rank": 44.304,
+   "rank": 43.906,
    "image_url": "https://img.24n.cz/p/2026/12/avtobus-321-s-ianvaria-2027-goda-sviazhet-chelakovitse-s-pra-92f92878689924d4.webp",
    "image_w": 1366,
    "image_h": 768
@@ -23769,7 +23952,7 @@
      ]
     }
    },
-   "rank": 57.91,
+   "rank": 57.384,
    "sources": [
     {
      "domain": "plzensky.denik.cz",
@@ -24089,7 +24272,7 @@
      ]
     }
    },
-   "rank": 71.423,
+   "rank": 70.773,
    "sources": [
     {
      "domain": "prazska.drbna.cz",
@@ -24310,7 +24493,7 @@
      ]
     }
    },
-   "rank": 72.066,
+   "rank": 71.411,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -24668,7 +24851,7 @@
      ]
     }
    },
-   "rank": 36.841,
+   "rank": 36.501,
    "image_url": "https://img.24n.cz/p/2026/12/zhiteli-gor-otvergli-sklady-na-referendume-krai-nachal-sogla-8c885fe5499f598c.webp",
    "image_w": 1200,
    "image_h": 674
@@ -24836,7 +25019,7 @@
      "body_sha256": "4b98472b5322504950563f03dcc3e3e2de944722d5c1c1086070002c55a260a2"
     }
    },
-   "rank": 36.206,
+   "rank": 35.872,
    "image_url": "https://img.24n.cz/p/2026/12/shkolniki-chekhii-sdali-test-po-pdd-v-srednem-na-63-protsent-f404833d245c700c.webp",
    "image_w": 1600,
    "image_h": 1067
@@ -25062,7 +25245,7 @@
      ]
     }
    },
-   "rank": 62.248,
+   "rank": 61.675,
    "image_url": "https://img.24n.cz/p/2026/12/malchik-utonul-na-gorke-v-basseine-karlovykh-var-i-popal-v-p-b1260e39d53096f9.webp",
    "image_w": 1024,
    "image_h": 576
@@ -25280,7 +25463,7 @@
      ]
     }
    },
-   "rank": 47.004,
+   "rank": 46.571,
    "sources": [
     {
      "domain": "zpravy.aktualne.cz",
@@ -25526,7 +25709,7 @@
      ]
     }
    },
-   "rank": 64.628,
+   "rank": 64.025,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -25759,7 +25942,7 @@
      ]
     }
    },
-   "rank": 54.589,
+   "rank": 54.08,
    "thread": {
     "slug": "rost-tsen-na-toplivo-v-chekhii",
     "title": {
@@ -26110,7 +26293,7 @@
      ]
     }
    },
-   "rank": 49.569,
+   "rank": 49.107,
    "sources": [
     {
      "domain": "loudavymkrokem.cz",
@@ -26435,7 +26618,7 @@
      ]
     }
    },
-   "rank": 59.608,
+   "rank": 59.053,
    "thread": {
     "slug": "spor-iz-za-ulitsy-na-krutci",
     "title": {
@@ -26632,7 +26815,7 @@
      "body_sha256": "7fdd3e0103dd42fdd68c0ff10d0348c1ec0036b20c3a41ef6516c2ac26b21e8b"
     }
    },
-   "rank": 50.732,
+   "rank": 50.252,
    "sources": [
     {
      "domain": "musicserver.cz",
@@ -26871,7 +27054,7 @@
      "body_sha256": "4542269bde9da30e1a8e87ad7d62caf2ce22001af88e7cf3981ca0bf5d63706c"
     }
    },
-   "rank": 61.075,
+   "rank": 60.49,
    "image_url": "https://img.24n.cz/p/2026/12/donory-kostnogo-mozga-v-chekhii-spasli-rekordnye-158-patsien-7c994c97b44e96d3.webp",
    "image_w": 620,
    "image_h": 349
@@ -27298,7 +27481,7 @@
      ]
     }
    },
-   "rank": 76.344,
+   "rank": 75.613,
    "thread": {
     "slug": "bonusy-i-vychety-cheshskikh-medstrakhovok",
     "title": {
@@ -27724,7 +27907,7 @@
      ]
     }
    },
-   "rank": 54.968,
+   "rank": 54.441,
    "thread": {
     "slug": "gololeditsa-i-ledianoi-dozhd-v-chekhii",
     "title": {
@@ -28245,7 +28428,7 @@
      ]
     }
    },
-   "rank": 70.513,
+   "rank": 69.829,
    "thread": {
     "slug": "vozvrat-eet-i-zapusk-eet-2-0",
     "title": {
@@ -28637,7 +28820,7 @@
      ]
     }
    },
-   "rank": 72.321
+   "rank": 71.619
   },
   {
    "id": "n11100",
@@ -28867,7 +29050,7 @@
      "body_sha256": "ee95682888317a2415d28fe63f3c68df33a542a6c8597fbf6f63524770887ed7"
     }
    },
-   "rank": 53.504,
+   "rank": 52.978,
    "image_url": "https://img.24n.cz/p/2026/12/prazhskie-spasateli-zafiksirovali-312-napadenii-za-god-b568a3d825a5bc9b.webp",
    "image_w": 620,
    "image_h": 349
@@ -29087,7 +29270,7 @@
      ]
     }
    },
-   "rank": 51.064,
+   "rank": 50.555,
    "story": [
     {
      "slug": "viktor-kubat-otstranen-ot-posta-glavy-soiuza-sotsialnykh-uslug",
@@ -29502,7 +29685,7 @@
      ]
     }
    },
-   "rank": 70.433,
+   "rank": 69.731,
    "thread": {
     "slug": "izmeneniia-pensionnykh-pravil-v-chekhii",
     "title": {
@@ -29767,7 +29950,7 @@
      ]
     }
    },
-   "rank": 34.756
+   "rank": 34.405
   },
   {
    "id": "n11096",
@@ -29927,7 +30110,7 @@
      "body_sha256": "6ccee22046d872bdfaf809bfddd8253407b555e668662deb3bb998bd539f120f"
     }
    },
-   "rank": 55.399,
+   "rank": 54.831,
    "sources": [
     {
      "domain": "novina.cz",
@@ -30193,7 +30376,7 @@
      ]
     }
    },
-   "rank": 53.731,
+   "rank": 53.157,
    "sources": [
     {
      "domain": "metro.cz",
@@ -30572,7 +30755,7 @@
      ]
     }
    },
-   "rank": 36.789,
+   "rank": 36.385,
    "sources": [
     {
      "domain": "profitonline.cz",
@@ -30864,7 +31047,7 @@
      ]
     }
    },
-   "rank": 40.412,
+   "rank": 39.961,
    "sources": [
     {
      "domain": "newstream.cz",
@@ -31059,7 +31242,7 @@
      ]
     }
    },
-   "rank": 32.539
+   "rank": 32.177
   },
   {
    "id": "n11091",
@@ -31241,7 +31424,7 @@
      ]
     }
    },
-   "rank": 46.85,
+   "rank": 46.312,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -31491,7 +31674,7 @@
      ]
     }
    },
-   "rank": 36.07,
+   "rank": 35.649,
    "sources": [
     {
      "domain": "karlovarsky.denik.cz",
@@ -31674,7 +31857,7 @@
      "body_sha256": "790ab287ec4009ff37437ee419648782b989666512a1b50190b41b0a3f2809a1"
     }
    },
-   "rank": 52.489,
+   "rank": 51.857,
    "sources": [
     {
      "domain": "prachaticky.denik.cz",
@@ -31865,7 +32048,7 @@
      ]
     }
    },
-   "rank": 48.601,
+   "rank": 48.016,
    "sources": [
     {
      "domain": "sport.ceskatelevize.cz",
@@ -32094,7 +32277,7 @@
      ]
     }
    },
-   "rank": 44.576,
+   "rank": 44.003,
    "thread": {
     "slug": "kiberataki-na-cheshskie-finansovye-kompanii",
     "title": {
@@ -32438,7 +32621,7 @@
      "also": []
     }
    },
-   "rank": 56.857,
+   "rank": 56.126,
    "image_url": "https://img.24n.cz/p/2026/12/chekhii-ne-khvataet-dvukh-tysiach-geriatrov-na-fone-rosta-zh-14bf3679b4949d22.webp",
    "image_w": 1200,
    "image_h": 675
@@ -32615,7 +32798,7 @@
      "body_sha256": "1a2d538ddd126d6f3679799252b180cab0f956028778109095eebd08e01fe558"
     }
    },
-   "rank": 32.547,
+   "rank": 32.115,
    "sources": [
     {
      "domain": "talk.youradio.cz",
@@ -32828,7 +33011,7 @@
      ]
     }
    },
-   "rank": 52.78,
+   "rank": 52.078,
    "sources": [
     {
      "domain": "idnes.cz",
@@ -33028,7 +33211,7 @@
      ]
     }
    },
-   "rank": 24.191,
+   "rank": 23.869,
    "image_url": "https://img.24n.cz/p/2026/12/priiut-v-troe-ne-otdaet-zmei-no-sovetuet-iarmarku-16-ianvari-c660a14f29919cdf.webp",
    "image_w": 1366,
    "image_h": 768
@@ -33104,7 +33287,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 36.84
+   "rank": 36.349
   },
   {
    "id": "n11081",
@@ -33327,7 +33510,7 @@
      ]
     }
    },
-   "rank": 42.488,
+   "rank": 41.903,
    "sources": [
     {
      "domain": "ceskenoviny.cz",
@@ -33687,7 +33870,7 @@
      ]
     }
    },
-   "rank": 36.472,
+   "rank": 35.952,
    "sources": [
     {
      "domain": "magazinelita.cz",
@@ -33767,7 +33950,7 @@
     "faq": [],
     "impact": ""
    },
-   "rank": 35.225
+   "rank": 34.722
   },
   {
    "id": "n11078",
@@ -33965,7 +34148,7 @@
      ]
     }
    },
-   "rank": 26.555,
+   "rank": 26.145,
    "sources": [
     {
      "domain": "forbes.cz",
@@ -34327,7 +34510,7 @@
      ]
     }
    },
-   "rank": 35.908,
+   "rank": 35.329,
    "story": [
     {
      "slug": "tabletki-dlia-pokhudeniia-poiaviatsia-v-chekhii-v-nachale-sleduiushche",
@@ -34490,7 +34673,7 @@
      "body_sha256": "d74eb1e219257616b1bde1f98bc18f35fdf135fa2cb9365fa80ce74a61f9fbd5"
     }
    },
-   "rank": 42.074,
+   "rank": 41.396,
    "sources": [
     {
      "domain": "zpravy.aktualne.cz",
@@ -35087,7 +35270,7 @@
      ]
     }
    },
-   "rank": 51.119,
+   "rank": 50.935,
    "image_url": "https://img.24n.cz/p/2026/12/indiiskii-royal-stag-prodaiut-po-137-kron-no-v-chekhii-ego-n-224c40228b4d1a02.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/indiiskii-royal-stag-prodaiut-po-137-kron-no-v-chekhii-ego-n-8bf0df98d4d4ad12.webp"
@@ -37887,7 +38070,7 @@
      ]
     }
    },
-   "rank": 64.23,
+   "rank": 63.993,
    "story": [
     {
      "slug": "prazhska-teplarenska-podnimet-tseny-na-teplo-vtoroi-raz-za-dva-mesiats",
@@ -38655,7 +38838,7 @@
      ]
     }
    },
-   "rank": 53.63,
+   "rank": 53.427,
    "story": [
     {
      "slug": "premera-seriala-o-garri-pottere-ot-hbo-sostoitsia-25-dekabria-2026-god",
@@ -44070,7 +44253,7 @@
      ]
     }
    },
-   "rank": 26.119
+   "rank": 26.006
   },
   {
    "id": "n11036",
@@ -44755,8 +44938,8 @@
    ],
    "published_at": "2026-12-26T14:56:49.333406+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "26 декабря 2026, 14:56",
@@ -44964,7 +45147,7 @@
      "body_sha256": "7181cea8546be306318473920ea3d818238d8e051c6a29f0d7e5898d238ac224"
     }
    },
-   "rank": 25.218,
+   "rank": 25.2,
    "image_url": "https://img.24n.cz/p/2026/12/pekarnia-v-khvalenitse-pod-plzeniu-proslavilas-loupakami-s-k-3cdcb3bfa1c7906e.webp",
    "images": [
     "https://img.24n.cz/p/2026/12/pekarnia-v-khvalenitse-pod-plzeniu-proslavilas-loupakami-s-k-131e27dad05b99d9.webp",
@@ -45019,8 +45202,8 @@
    ],
    "published_at": "2026-12-26T14:56:49.333406+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "26 декабря 2026, 14:56",
@@ -45243,8 +45426,8 @@
    ],
    "published_at": "2026-12-26T14:56:49.333406+01:00",
    "time": {
-    "ru": "2 дня назад",
-    "uk": "2 дні тому"
+    "ru": "3 дня назад",
+    "uk": "3 дні тому"
    },
    "date": {
     "ru": "26 декабря 2026, 14:56",
@@ -58545,8 +58728,8 @@
    ],
    "published_at": "2026-12-25T15:10:24.185647+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "25 декабря 2026, 15:10",
@@ -58734,8 +58917,8 @@
    ],
    "published_at": "2026-12-25T15:10:24.185647+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "25 декабря 2026, 15:10",
@@ -58943,8 +59126,8 @@
    ],
    "published_at": "2026-12-25T15:10:24.185647+01:00",
    "time": {
-    "ru": "3 дня назад",
-    "uk": "3 дні тому"
+    "ru": "4 дня назад",
+    "uk": "4 дні тому"
    },
    "date": {
     "ru": "25 декабря 2026, 15:10",
@@ -70417,8 +70600,8 @@
    ],
    "published_at": "2026-12-24T15:02:28.215946+01:00",
    "time": {
-    "ru": "4 дня назад",
-    "uk": "4 дні тому"
+    "ru": "5 дней назад",
+    "uk": "5 днів тому"
    },
    "date": {
     "ru": "24 декабря 2026, 15:02",
@@ -70669,8 +70852,8 @@
    ],
    "published_at": "2026-12-24T15:02:28.215946+01:00",
    "time": {
-    "ru": "4 дня назад",
-    "uk": "4 дні тому"
+    "ru": "5 дней назад",
+    "uk": "5 днів тому"
    },
    "date": {
     "ru": "24 декабря 2026, 15:02",
@@ -70816,8 +70999,8 @@
    ],
    "published_at": "2026-12-24T15:02:28.215946+01:00",
    "time": {
-    "ru": "4 дня назад",
-    "uk": "4 дні тому"
+    "ru": "5 дней назад",
+    "uk": "5 днів тому"
    },
    "date": {
     "ru": "24 декабря 2026, 15:02",
@@ -75334,231 +75517,6 @@
    "image_url": "https://img.24n.cz/p/2026/12/uchenye-iz-chekhii-vyiasnili-iz-chego-sostoiali-volokna-pred-2ae489b5dddc91e4.webp",
    "image_w": 1600,
    "image_h": 1067
-  },
-  {
-   "id": "n10902",
-   "ai_assisted": true,
-   "slug": "tolko-dva-oblastnykh-tsentra-chekhii-ustroiat-feierverki-na-novyi-god",
-   "source": "seznamzpravy.cz",
-   "original_url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-novorocni-ohnostroje-z-mest-mizi-z-krajskych-ho-usporadaji-posledni-dve-323200",
-   "top": false,
-   "tags": [
-    "cesko",
-    "kriminal"
-   ],
-   "published_at": "2026-12-24T08:04:21.391663+01:00",
-   "time": {
-    "ru": "5 дней назад",
-    "uk": "5 днів тому"
-   },
-   "date": {
-    "ru": "24 декабря 2026, 08:04",
-    "uk": "24 грудня 2026, 08:04"
-   },
-   "ru": {
-    "title": "Только два областных центра Чехии устроят фейерверки на Новый год",
-    "lede": "В последние годы новогодние фейерверки во многих чешских городах становятся редкостью. В этом году их устроят лишь в двух из тринадцати областных центров.",
-    "meta_description": "Ситуация с новогодними фейерверками в Чехии ухудшается. В этом году их проведут только в Ústí nad Labem и Zlín, а в некоторых городах планируют альтернативные празднования.",
-    "paras": [
-     "В последние годы новогодние фейерверки становятся всё менее популярными в Чехии. Многие муниципалитеты отказываются от этой традиции из-за заботы о животных и новых законодательных норм.",
-     "<p>Среди тринадцати опрошенных областных центров только в Усти-над-Лабем и Злин запланированы фейерверки на Новый год. Кроме того, праздничные программы пройдут и в некоторых районах Остравы.</p>",
-     "<p>Жители Йиглава впервые останутся без новогоднего фейерверка. Городская администрация решила отказаться от пиротехники, и Радован Данек из пресс-службы объяснил: \"Классический фейерверк уже не считается подходящей формой празднования, особенно из-за шума и негативного воздействия на окружающую среду и животных\".</p>",
-     "<p>Вместо фейерверка в Йиглаве устроят концерт и будут бесплатно наливать глинтвейн. В будущем город рассматривает возможность лазерного или дронового шоу, но стоимость этих альтернатив может значительно превышать стоимость традиционного фейерверка.</p>",
-     "<p>Ситуация также сложилась в Плзень, где фейерверк не состоится во второй раз. В прошлом году организаторы столкнулись с новыми законодательными ограничениями, которые запрещают использование пиротехники в радиусе 250 метров от больниц и других учреждений.</p>",
-     "<p>Согласно мэру Давида Прохазки из Плзени, жители очень ждут фейерверка, так как это для многих стало красивой традицией. Но из-за новых правил мэрия не смогла устроить праздник.</p>",
-     "<p>Тем не менее, в Усти-над-Лабем фейерверк пройдет, как и в предыдущие годы, с площадки Ветруше. Лукинич из пресс-службы сообщил, что подготовка к событию идет заранее, но будущее фейерверков зависит от нового руководства города.</p>",
-     "<p>В Злине будущее фейерверка также неопределенно. Местные власти запланировали его на 1 января 2027 года, но как он будет проходить в последующие годы, решит новое руководство города.</p>",
-     "<p>В Остраве фейерверки не запускают уже несколько лет, но некоторые районы, например Слезска-Острава, всё же готовят свои праздники. Катержина Кренжелокова из Слезской Остраве пояснила, что у них остался только один фейерверк на Новый год, так как жители проявляют большой интерес к этому событию.</p>",
-     "<p>Многих горожан также интересует, что будет с фейерверками в Брно, где их не проводили с 2017 года. Ведется обсуждение о будущем фестиваля Игнис Бруненсис, так как результаты исследования о воздействии на птиц и окружающую среду могут повлиять на его судьбу.</p>",
-     "<p>Исследование показало, что фестиваль негативно сказывается на восемнадцати охраняемых видах птиц. Поэтому власти Брно думают перенести фестиваль на другое время, чтобы не пугать птиц.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Почему города отказываются от новогодних фейерверков?",
-      "a": "Города отказываются от фейерверков из-за заботы о животных и новых законодательных норм."
-     },
-     {
-      "q": "Где в Чехии всё-таки будут фейерверки?",
-      "a": "Фейерверки пройдут только в Усти-над-Лабем и Злин."
-     },
-     {
-      "q": "Что планируется вместо фейерверков?",
-      "a": "Вместо фейерверков многие города предлагают музыкальные программы и другие мероприятия."
-     },
-     {
-      "q": "Как изменится судьба фестиваля Ignis Brunensis в Брно?",
-      "a": "Фестиваль может измениться в зависимости от результатов исследования о воздействии на птиц."
-     }
-    ],
-    "impact": "Отказ от новогодних фейерверков затрагивает множество городов Чехии, где жители теперь могут ожидать альтернативные мероприятия. Это решение принимается на основе новейших законодательных норм и заботы о животных.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Из тринадцати опрошенных областных центров фейерверки на Новый год запланированы только в Усти-над-Лабем и Злине.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Йиглава впервые отказывается от новогоднего фейерверка из-за шума и воздействия на окружающую среду и животных.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "В Плзени фейерверк не состоится во второй раз из-за запрета пиротехники в радиусе 250 метров от больниц и других учреждений.",
-       "target": {
-        "block": 5,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Исследование показало, что фестиваль в Брно негативно сказывается на восемнадцати охраняемых видах птиц.",
-       "target": {
-        "block": 11,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [],
-     "checklist": null,
-     "body_sha256": "729fadd1fa90db66a5b31a3a3228e974467f57fc5c1bdc1a3b6eca8484c5645c"
-    },
-    "context": {
-     "v": 1,
-     "before": "",
-     "assessment": "",
-     "refs": [],
-     "links": [
-      {
-       "slug": "v-chekhii-zapretili-feierverki-blizhe-250-metrov-ot-bolnits-i-zooparko",
-       "title": "В Чехии запретили фейерверки ближе 250 метров от больниц и зоопарков",
-       "desc": "С 1 июля 2026 года в Чехии действуют новые правила использования пиротехники, что касается и фейерверков на Новый год.",
-       "date": "21 декабря 2026, 10:58",
-       "img": "https://img.24n.cz/p/2026/12/v-chekhii-zapretili-feierverki-blizhe-250-metrov-ot-bolnits-9506147717509baa.webp",
-       "block": 4,
-       "phrase": "новыми законодательными ограничениями"
-      },
-      {
-       "slug": "martina-nacheradska-nazvala-pravila-zashchity-pitomtsev-ot-saliutov",
-       "title": "Мартина Начерадска назвала правила защиты питомцев от салютов",
-       "desc": "Ветеринар Мартина Начерадска рассказала, как подготовить собак и кошек к фейерверкам в Сильвестр: признаки паники, советы по безопасности дома и новые правила использования пиротехники в Чехии.",
-       "date": "21 декабря 2026, 01:12",
-       "img": "https://img.24n.cz/p/2026/12/martina-nacheradska-nazvala-pravila-zashchity-pitomtsev-ot-s-6fea5edfba5d43f3.webp",
-       "block": 2,
-       "phrase": "негативного воздействия на окружающую среду и животных"
-      }
-     ],
-     "also": []
-    }
-   },
-   "uk": {
-    "title": "Лише два обласні центри Чехії влаштують феєрверки на Новий рік",
-    "lede": "Останніми роками новорічні феєрверки в багатьох чеських містах стають рідкістю. Цього року їх влаштують лише у двох із тринадцяти обласних центрів.",
-    "meta_description": "Ситуація з новорічними феєрверками в Чехії погіршується. Цього року їх проведуть тільки в Ústí nad Labem і Zlín, а в деяких містах планують альтернативні святкування.",
-    "paras": [
-     "Останніми роками новорічні феєрверки стають дедалі менш популярними в Чехії. Багато муніципалітетів відмовляються від цієї традиції через турботу про тварин та нові законодавчі норми.",
-     "<p>Серед тринадцяти опитаних обласних центрів лише в Ústí nad Labem і Zlín заплановані феєрверки на Новий рік. Крім того, святкові програми пройдуть і в деяких районах Острави.</p>",
-     "<p>Жителі Йиглави вперше залишаться без новорічного феєрверку. Міська адміністрація вирішила відмовитися від піротехніки, і Радован Данєк із пресслужби пояснив: \"Класичний феєрверк уже не вважається відповідною формою святкування, особливо через шум і негативний вплив на довкілля та тварин\".</p>",
-     "<p>Замість феєрверку в Йиглаві влаштують концерт і безплатно наливатимуть глінтвейн. У майбутньому місто розглядає можливість лазерного чи дронового шоу, але вартість цих альтернатив може значно перевищувати вартість традиційного феєрверку.</p>",
-     "<p>Схожа ситуація склалася в Плзені, де феєрверк не відбудеться вдруге. Минулого року організатори зіткнулися з новими законодавчими обмеженнями, які забороняють використання піротехніки в радіусі 250 метрів від лікарень та інших установ.</p>",
-     "<p>Згідно зі словами мера Давіда Прохазки з Плзені, жителі дуже чекають на феєрверк, оскільки для багатьох це стало гарною традицією. Але через нові правила мерія не змогла влаштувати свято.</p>",
-     "<p>Проте в Ústí nad Labem феєрверк пройде, як і в попередні роки, з майданчика Větruše. Лукинич із пресслужби повідомив, що підготовка до події йде заздалегідь, але майбутнє феєрверків залежить від нового керівництва міста.</p>",
-     "<p>У Злині майбутнє феєрверку також невизначене. Місцева влада запланувала його на 1 січня 2027 року, але як він проходитиме в наступні роки, вирішить нове керівництво міста.</p>",
-     "<p>В Остраві феєрверки не запускають уже кілька років, але деякі райони, наприклад Slezská Ostrava, усе ж готують свої свята. Катержина Кренжелокова зі Slezská Ostrava пояснила, що в них залишився тільки один феєрверк на Новий рік, оскільки жителі виявляють великий інтерес до цієї події.</p>",
-     "<p>Багатьох городян також цікавить, що буде з феєрверками в Брно, де їх не проводили з 2017 року. Триває обговорення щодо майбутнього фестивалю Ignis Brunensis, оскільки результати дослідження про вплив на птахів і довкілля можуть вплинути на його долю.</p>",
-     "<p>Дослідження показало, що фестиваль негативно позначається на вісімнадцяти охоронюваних видах птахів. Тому влада Брно думає перенести фестиваль на інший час, щоб не лякати птахів.</p>"
-    ],
-    "faq": [
-     {
-      "q": "Чому міста відмовляються від новорічних феєрверків?",
-      "a": "Міста відмовляються від феєрверків через турботу про тварин і нові законодавчі норми."
-     },
-     {
-      "q": "Де в Чехії все-таки будуть феєрверки?",
-      "a": "Феєрверки пройдуть тільки в Ústí nad Labem і Zlín."
-     },
-     {
-      "q": "Що планується замість феєрверків?",
-      "a": "Замість феєрверків багато міст пропонують музичні програми та інші заходи."
-     },
-     {
-      "q": "Як зміниться доля фестивалю Ignis Brunensis у Брно?",
-      "a": "Фестиваль може змінитися залежно від результатів дослідження про вплив на птахів."
-     }
-    ],
-    "impact": "Відмова від масових піротехнічних шоу в більшості чеських регіональних центрів свідчить про системну зміну підходу до міських святкувань, де на перший план виходять екологічні норми, захист тварин та пошук сучасних технологічних альтернатив.",
-    "reading": {
-     "schema_version": 2,
-     "key_points": [
-      {
-       "text": "Із тринадцяти опитаних обласних центрів феєрверки на Новий рік заплановані лише в Усті-над-Лабем і Зліні.",
-       "target": {
-        "block": 2,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Їглава вперше відмовляється від новорічного феєрверку через шум і вплив на довкілля та тварин.",
-       "target": {
-        "block": 3,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "У Плзені феєрверк не відбудеться вдруге через заборону піротехніки в радіусі 250 метрів від лікарень та інших установ.",
-       "target": {
-        "block": 5,
-        "paragraph": 1
-       }
-      },
-      {
-       "text": "Дослідження показало, що фестиваль у Брно негативно впливає на вісімнадцять охоронюваних видів птахів.",
-       "target": {
-        "block": 11,
-        "paragraph": 1
-       }
-      }
-     ],
-     "glossary": [],
-     "checklist": null,
-     "body_sha256": "202c6c2b05c0989334c476302e2765c54ea20d6e40db3126876898bc5fa18c4f"
-    },
-    "context": {
-     "v": 1,
-     "before": "",
-     "assessment": "",
-     "refs": [],
-     "links": [
-      {
-       "slug": "v-chekhii-zapretili-feierverki-blizhe-250-metrov-ot-bolnits-i-zooparko",
-       "title": "У Чехії заборонили феєрверки ближче 250 метрів від лікарень і зоопарків",
-       "desc": "З 1 липня 2026 року в Чехії діють нові правила використання піротехніки, що стосується й феєрверків на Новий рік.",
-       "date": "21 грудня 2026, 10:58",
-       "img": "https://img.24n.cz/p/2026/12/v-chekhii-zapretili-feierverki-blizhe-250-metrov-ot-bolnits-9506147717509baa.webp",
-       "block": 4,
-       "phrase": "новими законодавчими обмеженнями"
-      },
-      {
-       "slug": "martina-nacheradska-nazvala-pravila-zashchity-pitomtsev-ot-saliutov",
-       "title": "Мартіна Начерадська назвала правила захисту домашніх тварин від салютів",
-       "desc": "Ветеринарка Мартіна Начерадська розповіла, як підготувати собак і котів до феєрверків у Сільвестр: ознаки паніки, поради щодо безпеки вдома та нові правила використання піротехніки в Чехії.",
-       "date": "21 грудня 2026, 01:12",
-       "img": "https://img.24n.cz/p/2026/12/martina-nacheradska-nazvala-pravila-zashchity-pitomtsev-ot-s-6fea5edfba5d43f3.webp",
-       "block": 2,
-       "phrase": "негативний вплив на довкілля та тварин"
-      }
-     ],
-     "also": []
-    }
-   },
-   "rank": 29.75,
-   "image_url": "https://img.24n.cz/p/2026/12/tolko-dva-oblastnykh-tsentra-chekhii-ustroiat-feierverki-na-c32ef8e43dbbf51e.webp",
-   "image_w": 1200,
-   "image_h": 675
   }
  ],
  "stories": [
